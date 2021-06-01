@@ -1,0 +1,35 @@
+<?php include ("header.html"); ?>
+<script>
+  var currentPage = "imprintPage";
+</script>
+
+<div class="box">
+  <div class="page-header">
+    <h1>Legal Notice</h1>
+  </div>
+  <div class="col-sm-12">
+    <h2 class="intro-text">Realization</h2>
+    <h4>René Apitzsch</h4>
+      <p>
+        Chemnitz University of Technology<br />
+        Professorship Circuit and System Design<br />
+        Reichenhainer Straße 70<br />
+        09126 Chemnitz<br /><br />
+
+        rene.apitzsch@mb.tu-chemnitz.de
+      </p>
+  </div>
+  <div id="imprintTarget">
+    <?php
+      include('../php/simple_html_dom.php');
+      // Create DOM from URL or file
+      $html = file_get_html('https://www.tu-chemnitz.de/tu/impressum.html.en');
+
+      // Find all images
+      foreach($html->find('main') as $element)
+        echo $element;
+    ?>
+  </div>
+</div>
+
+<?php include ("footer.html"); ?>
