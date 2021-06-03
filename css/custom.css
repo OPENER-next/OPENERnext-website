@@ -102,6 +102,7 @@ em {
 
 .brand img {
     max-width: 50%;
+    max-heigt: 150px;
 }
 
 .navbar-brand {
