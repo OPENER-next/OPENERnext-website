@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 377.9525 377.9525">
+  <defs>
+    <style>
+      .cls-1 {
+        mask: url(#mask);
+      }
+
+      .cls-2 {
+        filter: url(#luminosity-invert);
+      }
+
+      .cls-3 {
+        filter: url(#luminosity-noclip);
+      }
+
+      .cls-4 {
+        opacity: .1;
+      }
+
+      .cls-5 {
+        fill: #ffcd40;
+        filter: url(#drop-shadow-5);
+      }
+
+      .cls-6 {
+        fill: #00cc7f;
+      }
+
+      .cls-7 {
+        fill: #0f9d58;
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-9 {
+        mask: url(#mask-3);
+      }
+
+      .cls-10 {
+        mask: url(#mask-2);
+      }
+
+      .cls-11 {
+        mask: url(#mask-7);
+      }
+
+      .cls-12 {
+        mask: url(#mask-6);
+      }
+
+      .cls-13 {
+        mask: url(#mask-5);
+      }
+
+      .cls-14 {
+        mask: url(#mask-4);
+      }
+
+      .cls-15 {
+        mask: url(#mask-1);
+      }
+
+      .cls-16 {
+        mask: url(#mask-8);
+      }
+
+      .cls-17 {
+        mask: url(#mask-9);
+      }
+
+      .cls-18 {
+        fill: #fff;
+        opacity: .15;
+      }
+
+      .cls-19 {
+        opacity: .2;
+      }
+
+      .cls-20 {
+        fill: none;
+        stroke: #0f9d58;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 32.9px;
+      }
+
+      .cls-21 {
+        mask: url(#mask-10);
+      }
+    </style>
+    <filter id="luminosity-invert" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask" x="1748.0314" y="-689.7637" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-1" x="1152.8636" y="-94.4881" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-2" x="1747.9746" y="-94.5335" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-3" x="1152.5912" y="500.8499" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-4" x="528.9691" y="500.8499" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-5" x="539.9698" y="1110.2469" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-6" x="-94.6529" y="500.5219" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-7" x="-718.275" y="495.5216" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);">
+        <g style="filter: url(#luminosity-noclip);"/>
+      </g>
+    </mask>
+    <mask id="mask-8" x="-105.9875" y="-106.027" width="601.2" height="601.44" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);">
+        <g id="Circular_Mask__Pixel_" data-name="Circular Mask (Pixel)">
+          <circle cx="188.9763" cy="188.9762" r="188.9762"/>
+        </g>
+      </g>
+    </mask>
+    <filter id="drop-shadow-5" filterUnits="userSpaceOnUse">
+      <feOffset dx="5.6693" dy="5.6693"/>
+      <feGaussianBlur result="blur" stdDeviation="5.6693"/>
+      <feFlood flood-color="#000" flood-opacity=".3"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient" x1="233.1161" y1="384.9282" x2="421.4754" y2="196.5689" gradientTransform="matrix(1, 0, 0, 1, 0, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset=".1" stop-color="#000"/>
+      <stop offset=".8" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="mask-9" x="1747.9746" y="500.8499" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+    <mask id="mask-10" x="2343.358" y="500.8499" width="566.9291" height="566.9291" maskUnits="userSpaceOnUse">
+      <g style="filter: url(#luminosity-invert);"/>
+    </mask>
+  </defs>
+  <g id="Version_1"/>
+  <g id="Version_2"/>
+  <g id="Version_3"/>
+  <g style="mask: url(#mask);">
+    <g id="Version_4"/>
+  </g>
+  <g style="mask: url(#mask-1);">
+    <g id="Version_5"/>
+  </g>
+  <g style="mask: url(#mask-2);">
+    <g id="Version_6"/>
+  </g>
+  <g style="mask: url(#mask-3);">
+    <g id="Version_7"/>
+  </g>
+  <g style="mask: url(#mask-4);">
+    <g id="Version_7_1"/>
+  </g>
+  <g style="mask: url(#mask-5);">
+    <g id="Version_7_2"/>
+  </g>
+  <g style="mask: url(#mask-6);">
+    <g id="Version_7_3_1"/>
+  </g>
+  <g style="mask: url(#mask-7);">
+    <g id="Version_7_3_2"/>
+  </g>
+  <g style="mask: url(#mask-8);">
+    <g id="App_Logo_Final">
+      <rect id="Backogrund" x="-94.4883" y="-94.4883" width="566.9291" height="566.9291" style="fill: #ffcd40; filter: url(#drop-shadow-5);"/>
+      <g id="Foreground">
+        <g style="opacity: .1;">
+          <path d="M438.5643,284.9605c-39.4672,16.7854-100.704,21.3387-144.2563,11.5729l-85.819,34.7466c-7.3097,2.9596-19.1344,3.29-26.4045,.7378-7.2759-2.5542-7.2181-6.983,.1162-9.8942l86.1826-34.2076c-30.6983-14.7585-25.6573-36.6196,14.4627-51.7493,44.7615-16.8801,115.5429-20.3611,158.0964-7.7733,42.548,12.5862,41.4833,37.9127-2.3781,56.5669Z" style="fill: url(#linear-gradient);"/>
+        </g>
+        <path d="M190.9778,318.8815l-.2059-43.0713c-.0967-23.6675,13.6163-45.0577,34.9344-55.3387,27.4486-13.2376,46.2864-41.5062,45.8325-74.1252-.6068-43.6095-36.1978-79.2004-79.8072-79.8072-45.2458-.6296-82.1214,35.859-82.1214,80.9603l.0269,.2022c0,18.2698,6.051,35.1263,16.2582,48.6747" style="fill: none; stroke: #0f9d58; stroke-linecap: round; stroke-linejoin: round; stroke-width: 32.9px;"/>
+        <path d="M228.1573,57.6335c-10.3459-3.878-21.3779-5.985-32.697-6.146-.4689,0-.931-.007-1.4-.007-25.767,0-50.008,9.933-68.383,28.056-18.711,18.452-29.015,43.0849-29.015,69.363,0,.329,.007,.665,.0279,.994,.168,21.0349,6.923,40.999,19.5651,57.7779,1.3229,1.757,2.933,3.178,4.718,4.228,.196,.119,.392,.2311,.588,.336-3.395-.917-6.524-2.933-8.806-5.964-12.642-16.779-19.3971-36.743-19.5651-57.7779-.0209-.3291-.0279-.6651-.0279-.994,0-26.278,10.304-50.911,29.015-69.363,18.375-18.123,42.616-28.056,68.383-28.056,.469,0,.9311,.007,1.4,.007,12.6,.175,24.85,2.765,36.197,7.546Z" style="fill: #fff; opacity: .15;"/>
+        <path d="M287.9863,146.1205c.266,18.949-4.921,37.3939-14.994,53.34-9.786,15.491-23.667,27.8811-40.138,35.826-15.645,7.5459-25.7041,23.422-25.634,40.4599l.21,43.057c.038,8.2315-5.9737,15.0784-13.8609,16.3247h0c6.5691-2.1825,11.0946-8.3258,11.0609-15.6246l-.21-45.8572c-.0701-17.038,9.989-32.914,25.634-40.4599,16.4709-7.945,30.352-20.335,40.138-35.826,10.073-15.946,15.26-34.3909,14.994-53.347-.35-25.396-10.507-49.343-28.595-67.4311-2.912-2.9119-5.985-5.6209-9.1841-8.1129,4.221,3.045,8.232,6.461,11.9841,10.2129,18.088,18.0881,28.245,42.035,28.595,67.4381Z" style="opacity: .2;"/>
+        <g>
+          <path d="M176.9235,116.7214v25.8926h27.3105v-25.8926h14.8364v67.4727h-14.8364v-29.1064h-27.3105v29.1064h-14.8364V116.7214h14.8364Z" style="fill: #00cc7f;"/>
+          <path d="M176.9235,116.7214v25.8926h27.3105v-25.8926h14.8364v67.4727h-14.8364v-29.1064h-27.3105v29.1064h-14.8364V116.7214h14.8364Z" style="fill: #0f9d58;"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g style="mask: url(#mask-9);">
+    <g id="Version_8"/>
+  </g>
+  <g style="mask: url(#mask-10);">
+    <g id="Version_9"/>
+  </g>
+  <g id="Version_10"/>
+</svg>
