@@ -303,11 +303,11 @@ em {
 }
 
 .more_less_icon {
-  padding: 15px;
+/*  padding: 15px;
   background-color: #878787;
   border-radius: 4px;
   float: right;
-  color: #f3f3f3;
+  color: #f3f3f3; */
   transition: .3s transform ease-in-out;
 }
 
