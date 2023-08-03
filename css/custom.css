@@ -196,6 +196,10 @@ em {
   border-radius: 3px;
 }
 
+.navbar-right i.fab {
+  font-size: 26px;
+}
+
 .page-header {
   border-bottom: 1px solid #9f9f9f;
   margin: 20px 0 20px;
@@ -204,8 +208,8 @@ em {
 .navbar-default .navbar-nav > .active > a,
 .navbar-default .navbar-nav > .active > a:focus,
 .navbar-default .navbar-nav > .active > a:hover {
-    background-color: rgba(0,0,0,0.90);
-    color: #f1f1f1;
+    background-color: rgb(240,202,0);
+    border-radius: 6px;
 }
 
 .navbar-default .navbar-nav > li > a {
@@ -218,6 +222,7 @@ em {
   background-color: rgba(60,60,60,0.90);
   color: #f1f1f1;
   border: none;
+  border-radius: 6px;
 }
 
 .dropdown-menu > li > a {
