@@ -9,7 +9,47 @@
   </div>
 
   <span class="headline">
-    <span class="headline-text">Deutscher Mobilitätspreis 2022</span>
+    <span class="headline-text">Vor Fahrtantritt wissen, ob man mitkommt</span>
+    <span class="headline-date">28. Juli 2023</span>
+    <div class="headline-image">
+      <img class="img-responsive" src="../img/news/Multifunktionsfläche_hdmc.jpg" alt="Foto einer leeren Multifunktionsfläche eines Busses">
+      <div class="image_copyright">Bild: hd Management Consulting GmbH </div>
+    </div>
+  </span>
+
+  <p>
+    Überfüllte Busse und Bahnen können für Rollstuhlfahrer, Personen mit Kinderwagen oder Personen mit Rollator große Hürden sein. Im Rahmen des Forschungsprojektes OPENER next wird eine neue Technik entwickelt und in der Praxis getestet. Mit dieser Technik können mobilitätseingeschränkte Personen vor Fahrtantritt die Platzverfügbarkeit in Bussen und Bahnen erkennen. Die Informationen werden den Fahrgästen in Echtzeit bereitgestellt.
+  </p>
+  <p>
+    Ohne große Vorbereitungen den Nahverkehr nutzen, gehört für viele Personen ohne Mobilitätseinschränkungen zum Alltag. Wenn man aber mehrere Koffer mitnehmen muss, kann dies bereits schon etwas schwieriger sein. Für Personen mit Kinderwagen oder mit Rollstuhl hingegen, ist das oftmals eine sehr große Herausforderung. So müssen diese Personen sehr oft prüfen, ob es an den Haltestellen Barrieren gibt, die Ihnen das Ein- und Aussteigen erschweren oder gar unmöglich machen. Sind dann die Busse und Bahnen noch überfüllt, kann es sogar sein, dass sie gar nicht einsteigen können. Denn im ÖPNV gibt es keine Prioritäten für bestimmte Personengruppen. Ein Busfahrer oder Bahnfahrer darf die Personen die sich aktuell im Fahrzeug befinden, nicht auffordern das Fahrzeug zu verlassen, weil ein Rollstuhlfahrer oder eine Person mit Kinderwagen einsteigen möchte und das Fahrzeug bereits überfüllt ist.
+  </p>
+  <p>
+    Zur Ermittlung des aktuellen Fahrzeugfüllgrades in Bussen und Bahnen und zur Bereitstellung dieser Informationen in der Echtzeitfahrplanauskunft wird im Rahmen des Forschungsprojektes OPENER next, des Bundesministeriums für Digitales und Verkehr (BMDV), eine neue Technik entwickelt.
+  </p>
+  <p>
+    Dazu werden in den Bussen und Bahnen Sensoren eingebaut, welche die Ein- und Aussteiger zählen und diese Daten in Echtzeit an den Verkehrsverbund senden. Zusätzlich werden Sensoren in den Bereichen eingebaut, die für Rollstuhlfahrer, Personen mit Kinderwagen oder Personen mit Rollator konzipiert wurden, die sogenannten Mehrzweckflächen. Diese Sensoren erfassen, ob sich in den Mehrzweckflächen Personen aufhalten oder ob diese mit Gegenständen, wie beispielsweise Fahrräder zugestellt sind. Alle ermittelten Daten werden zum Verkehrsverbund übertragen. Mobilitätseingeschränkte Fahrgäste sowie auch alle anderen Fahrgäste können sich diese Informationen über eine App abrufen.
+  </p>
+    Die neu entwickelte Technik ist aktuell in der Pilotentwicklungsphase und wird ab dem 4. Quartal 2023 bei den Dessauer Verkehrsgesellschaft mbH, in Zusammenarbeit mit der HaCon GmbH, der Smartris Solution GmbH und der Nahverkehrsservice Sachsen-Anhalt GmbH (NASA GmbH) getestet.
+  </p>
+
+
+  <span class="headline">
+    <span class="headline-text">Gewinner - Deutscher Mobilitätspreis 2022</span>
+    <span class="headline-date">03. November 2022</span>
+    <div class="headline-image">
+    </div>
+  </span>
+
+  <p>
+    Das Verbundprojekt „OPENER next“ unter Federführung der Professur Schaltkreis- und Systementwurf (Leitung: Prof. Dr. Ulrich Heinkel) der Technischen Universität Chemnitz wurde mit dem Deutschen Mobilitätspreis 2022 in der Kategorie „Daten und Innovationen“ ausgezeichnet. Von rund 300 Einreichungen wurden über mehrere Auswahlstufen zehn Gewinnerinnen und Gewinner ausgewählt und am 27. Oktober 2022 vom Bundesministerium für Digitales und Verkehr mit dem Deutschen Mobilitätspreis, einer der wichtigsten Auszeichnungen im Bereich „Digitales und Mobilität“ in Deutschland, in Berlin geehrt.
+  </p>
+  <p>
+    <a class="tucicon-link-extern" href="https://www.tu-chemnitz.de/tu/pressestelle/aktuell/11560" target="_blank" rel="noopener">Hier geht's zur offiziellen Pressemitteilung</a>
+  </p>
+
+
+  <span class="headline">
+    <span class="headline-text">Abstimmung - Deutscher Mobilitätspreis 2022</span>
     <span class="headline-date">27. September 2022</span>
     <div class="headline-image">
       <img class="img-responsive" src="../img/news/DMP-sharepics-votingphase-32-4-1_twitter_1200.jpg" alt="Banner für Deutschen Mobilitätspreis 2022">
