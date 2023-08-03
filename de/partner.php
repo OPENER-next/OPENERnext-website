@@ -1,4 +1,4 @@
-<?php include ("header.html"); ?>
+<?php include ("header.inc"); ?>
 <script>
   var currentPage = "partnerPage";
 </script>
@@ -182,4 +182,4 @@
 
 </div> <!-- /container -->
 
-<?php include ("footer.html"); ?>
+<?php include ("footer.inc"); ?>

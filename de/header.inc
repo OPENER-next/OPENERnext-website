@@ -35,7 +35,7 @@
               <span class="icon-bar"></span>
             </button>
             <!-- navbar-brand is hidden on larger screens, but visible when the menu is collapsed -->
-            <a class="navbar-brand" href="index.html">
+            <a class="navbar-brand" href="index.php">
               <img style="display: inline-block;" alt="OPENER next-Logo" src="../img/opener_next-logo-text.svg" alt="">
             </a>
           </div>
@@ -43,36 +43,39 @@
           <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
             <ul class="nav navbar-nav">
               <li id="indexPage">
-                <a href="index.html">Start</a>
+                <a href="index.php">Start</a>
               </li>
               <li id="newsPage">
-                  <a href="news.html">Aktuelles</a>
+                  <a href="news.php">Aktuelles</a>
               </li>
               <li id="projectPage">
-                  <a href="project.html">Projekt</a>
+                  <a href="project.php">Projekt</a>
               </li>
               <li id="partnerPage">
-                <a href="partner.html">Partner</a>
+                <a href="partner.php">Partner</a>
               </li>
-              <!-- <li id="publicationsPage"><a href="publications.html">Veröffentlichungen</a></li> -->
+              <!-- <li id="publicationsPage"><a href="publications.php">Veröffentlichungen</a></li> -->
               <li class="dropdown">
                 <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Öffentlichkeitsarbeit <span class="caret"></span></a>
                 <ul class="dropdown-menu">
-                  <li id="prPressmaterialPage"><a href="pr_pressmaterial.html">Pressematerial</a></li>
-                  <li id="prMediaReviewPage"><a href="pr_mediareview.html">Medienspiegel</a></li>
+                  <li id="prPressmaterialPage"><a href="pr_pressmaterial.php">Pressematerial</a></li>
+                  <li id="prMediaReviewPage"><a href="pr_mediareview.php">Medienspiegel</a></li>
                 </ul>
               </li>
               <li id="contactPage">
-                <a href="contact.html">Kontakt</a>
+                <a href="contact.php">Kontakt</a>
               </li>
             </ul>
             <ul class="nav navbar-nav navbar-right">
               <li role="separator" class="nav-divider "></li>
               <li>
-                <a target="_blank" rel="noopener" title="OpenStop bei Google Play" href="https://play.google.com/store/apps/details?id=de.tu_chemnitz.etit.sse.openstop" ><i class="fab fa-google-play hidden-xs"></i><span class="visible-xs-inline">OpenStop bei Google Play</span></a>
+                <a target="_blank" rel="noopener" title="OpenStop bei Google Play" href="https://play.google.com/store/apps/details?id=de.tu_chemnitz.etit.sse.openstop" ><i class="fab fa-google-play"></i><span class="visible-xs-inline">OpenStop bei Google Play</span></a>
               </li>
               <li>
-                <a target="_blank" rel="noopener" title="GitHub-Repository für OpenStop" href="https://github.com/OPENER-next/OpenStop" ><i class="fab fa-github hidden-xs"></i><span class="visible-xs-inline">OpenStop bei GitHub</span></a>
+                <a target="_blank" rel="noopener" title="OpenStop im App Store" href="https://apps.apple.com/de/app/openstop/id6444187660" ><i class="fab fa-app-store-ios"></i><span class="visible-xs-inline">OpenStop im App Store</span></a>
+              </li>
+              <li>
+                <a target="_blank" rel="noopener" title="GitHub-Repository für OpenStop" href="https://github.com/OPENER-next/OpenStop" ><i class="fab fa-github"></i><span class="visible-xs-inline">OpenStop bei GitHub</span></a>
               </li>
             </ul>
 

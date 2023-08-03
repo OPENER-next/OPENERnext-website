@@ -1,4 +1,4 @@
-<?php include ("header.html"); ?>
+<?php include ("header.inc"); ?>
 <script>
   var currentPage = "prPressmaterialPage";
 </script>
@@ -60,4 +60,4 @@
     </div>
   </div>
 </div>
-<?php include ("footer.html"); ?>
+<?php include ("footer.inc"); ?>

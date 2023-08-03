@@ -1,4 +1,4 @@
-<?php include ("header.html"); ?>
+<?php include ("header.inc"); ?>
 <script>
   var currentPage = "datenschutzPage";
 </script>   
@@ -11,7 +11,7 @@
     <?php
       include('../php/simple_html_dom.php');
       // Create DOM from URL or file
-      $html = file_get_html('https://www.tu-chemnitz.de/tu/datenschutz.html');
+      $html = file_get_html('https://www.tu-chemnitz.de/tu/datenschutz.php');
 
       // Find all images
       foreach($html->find('main') as $element)
@@ -20,4 +20,4 @@
   </div>
 </div>
     
-<?php include ("footer.html"); ?>
+<?php include ("footer.inc"); ?>

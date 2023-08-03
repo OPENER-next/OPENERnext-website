@@ -1,4 +1,4 @@
-<?php include ("header.html"); ?>
+<?php include ("header.inc"); ?>
 <script>
   var currentPage = "newsPage";
 </script>
@@ -123,9 +123,9 @@
     <a class="tucicon-link-extern" href="https://www.tu-chemnitz.de/tu/pressestelle/aktuell/10664" target="_blank" rel="noopener">Offizielle Pressemitteilung</a>
   </p>
   <p>
-    <a class="tucicon-link-extern" href="https://www.bmvi.de/SharedDocs/DE/Artikel/DG/mfund-projekte/opener-next.html" target="_blank" rel="noopener">Projektsteckbrief</a>
+    <a class="tucicon-link-extern" href="https://www.bmvi.de/SharedDocs/DE/Artikel/DG/mfund-projekte/opener-next.php" target="_blank" rel="noopener">Projektsteckbrief</a>
   </p>
 
 </div>
 
-<?php include ("footer.html"); ?>
+<?php include ("footer.inc"); ?>

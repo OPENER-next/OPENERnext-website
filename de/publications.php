@@ -1,4 +1,4 @@
-<?php include ("header.html"); ?>
+<?php include ("header.inc"); ?>
 <script>
   var currentPage = "publicationsPage";
 </script>
@@ -33,4 +33,4 @@
   </div>
 </div>
 
-<?php include ("footer.html"); ?>
+<?php include ("footer.inc"); ?>
