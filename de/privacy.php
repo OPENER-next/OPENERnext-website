@@ -11,7 +11,7 @@
     <?php
       include('../php/simple_html_dom.php');
       // Create DOM from URL or file
-      $html = file_get_html('https://www.tu-chemnitz.de/tu/datenschutz.php');
+      $html = file_get_html('https://www.tu-chemnitz.de/tu/datenschutz.html');
 
       // Find all images
       foreach($html->find('main') as $element)

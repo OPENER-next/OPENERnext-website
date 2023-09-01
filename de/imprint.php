@@ -23,7 +23,7 @@
     <?php
       include('../php/simple_html_dom.php');
       // Create DOM from URL or file
-      $html = file_get_html('https://www.tu-chemnitz.de/tu/impressum.php');
+      $html = file_get_html('https://www.tu-chemnitz.de/tu/impressum.html');
 
       // Find all images
       foreach($html->find('main') as $element)

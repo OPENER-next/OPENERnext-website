@@ -5,8 +5,8 @@
               &copy; <script type="text/javascript">document.write(new Date().getFullYear());</script> Technische Universität Chemnitz
             </p>
             <p>
-              <a href="imprint.html">Impressum</a> |
-              <a href="privacy.html">Datenschutz</a>
+              <a href="imprint.php">Impressum</a> |
+              <a href="privacy.php">Datenschutz</a>
             </p>
           </div>
         </div>
