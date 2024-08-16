@@ -9,6 +9,35 @@
   </div>
 
   <span class="headline">
+    <span class="headline-text">Ankündigung: Abschlussveranstaltung</span>
+    <span class="headline-date">16. August 2024</span>
+    <div class="headline-image">
+      <img class="img-responsive" style="text-align: center;" src="../img/news/projektende.png" alt="Illustration der Erfassungs-App OpenStop. Im Hintergrund eine unscharf dargestellte Haltestelle.">
+      <div class="image_copyright">Illustration: OPENER next / TU Chemnitz </div>
+    </div>
+  </span>
+
+  <p>
+    Das Projekt OPENER next neigt sich dem Ende. Insgesamt 10 Projektpartner arbeiteten über 40 Monate daran, einen Teil dazu beizutragen, den Öffentlichen Personenverkehr barrierefreier zu machen.
+    Die erzielten Projektergebnisse sollen nun in einer Abschlussveranstaltung interessierten Bürgerinnen und Bürgern, Interessensvertretern und Organisationen präsentiert werden.
+  </p>
+  <p>
+    Wir laden alle herzlich zu folgendem Termin zur Online-Konferenz ein:
+  </p>
+  <p style="display:inline-block; margin-left:1em; padding-left:0.5em; border-left: 4px solid #e2c304;">
+    <b>Tag:</b> 29.08. <br />
+    <b>Uhrzeit:</b> 13:00 bis 16:00 <br />
+    <b>Ort:</b> Online <br />
+  </p>
+  <p>
+   Um an der Abschlusskonferenz teilzunehmen, melden Sie sich bitte unter <a class="tucicon-link-extern" href="mailto: openernext@etit.tu-chemnitz.de?subject=Anmeldung%20zur%20Abschlussveranstaltung" target="_blank" rel="noopener">openernext@etit.tu-chemnitz.de</a>  an. <br />
+   An alle Angemeldeten wird, dann vor der Veranstaltung ein Einladungs-Link zum Online-Konferenzraum geschickt.
+  </p>
+    Wir freuen uns auf Sie.
+  </p>
+
+
+  <span class="headline">
     <span class="headline-text">Vor Fahrtantritt wissen, ob man mitkommt</span>
     <span class="headline-date">28. Juli 2023</span>
     <div class="headline-image">
