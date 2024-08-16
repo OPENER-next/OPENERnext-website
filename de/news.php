@@ -31,7 +31,7 @@
   </p>
   <p>
    Um an der Abschlusskonferenz teilzunehmen, melden Sie sich bitte unter <a class="tucicon-link-extern" href="mailto: openernext@etit.tu-chemnitz.de?subject=Anmeldung%20zur%20Abschlussveranstaltung" target="_blank" rel="noopener">openernext@etit.tu-chemnitz.de</a>  an. <br />
-   An alle Angemeldeten wird, dann vor der Veranstaltung ein Einladungs-Link zum Online-Konferenzraum geschickt.
+   An alle Angemeldeten wird dann vor der Veranstaltung ein Einladungs-Link zum Online-Konferenzraum geschickt.
   </p>
     Wir freuen uns auf Sie.
   </p>
