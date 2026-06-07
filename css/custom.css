@@ -6,14 +6,6 @@
     font-style: normal;
 }
 
-@font-face {
-	font-family:TUCAL;
-	src:url(https://www.tu-chemnitz.de/static/fonts/tucal.eot?201408121333);
-	src:url(https://www.tu-chemnitz.de/static/fonts/tucal.eot?#iefix?201408121333) format('embedded-opentype'),url(https://www.tu-chemnitz.de/static/fonts/tucal.woff2?201408121333) format('woff2'),url(https://www.tu-chemnitz.de/static/fonts/tucal.ttf?201408121333) format('truetype'),url(https://www.tu-chemnitz.de/static/fonts/tucal.woff?201408121333) format('woff'),url(https://www.tu-chemnitz.de/static/fonts/tucal.svg?201408121333#tucal) format('svg');
-	font-weight:400;
-	font-style:normal
-}
-
 html {
   height:100%;
 }
@@ -22,7 +14,6 @@ body {
     font-family: "Open Sans",Helvetica,Arial,sans-serif;
     color: #f1f1f1;
     background: radial-gradient(circle at 50% 20%, rgb(0, 172, 133), rgb(9, 82, 67) 100%);
-    /* background: radial-gradient(circle at 80% 20%, rgb(96, 189, 115), rgb(22, 104, 77) 100%); */
     background-color: #00ac85;
     min-height: 100%;
     background-repeat: no-repeat;
@@ -178,6 +169,7 @@ em {
 .row_flex div {
   display: flex;
   align-items: center;
+  fill: #fff;
 }
 
 #bmdv {
@@ -352,4 +344,17 @@ em {
 
 a[aria-expanded="false"] .more_less_icon {
   transform: rotate(-90deg);
+}
+
+li a svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.svg-icon-link {
+    display: flex !important;
+    align-items: center;
+    gap: 0.5rem;
+    fill: #fff
 }

@@ -1,0 +1,2252 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Die 3 Meta-Tags oben *müssen* zuerst im head stehen; jeglicher sonstiger head-Inhalt muss *nach* diesen Tags kommen -->
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <link rel="icon" type="image/png" sizes="64x64" href="img/opener_next-favicon.png">
+
+  <title>OPENER next</title>
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="brand">
+    <img class="img-responsive center-block" src="img/opener_next-logo-text.svg" alt="">
+  </div>
+  <div class="address-bar"></div>
+
+  <div class="container"> <!-- Main Container -->
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-default" role="navigation">
+      <div class="container-fluid">
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse"
+            data-target="#bs-example-navbar-collapse-1">
+            <span class="sr-only">Toggle Navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <!-- navbar-brand is hidden on larger screens, but visible when the menu is collapsed -->
+          <a class="navbar-brand" href="index.html">
+            <img style="display: inline-block;" alt="OPENER next-Logo" src="img/opener_next-logo-text.svg">
+          </a>
+        </div>
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+          <ul class="nav navbar-nav">
+            <li id="indexPage">
+              <a href="index.html">Start</a>
+            </li>
+            <li id="newsPage">
+              <a href="news.html">Aktuelles</a>
+            </li>
+            <li id="projectPage">
+              <a href="project.html">Projekt</a>
+            </li>
+            <li id="partnerPage">
+              <a href="partner.html">Partner</a>
+            </li>
+            <!-- <li id="publicationsPage"><a href="publications.php">Veröffentlichungen</a></li> -->
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                aria-expanded="false">Öffentlichkeitsarbeit <span class="caret"></span></a>
+              <ul class="dropdown-menu">
+                <li id="prPressmaterialPage"><a href="pr_pressmaterial.html">Pressematerial</a></li>
+                <li id="prMediaReviewPage"><a href="pr_mediareview.html">Medienspiegel</a></li>
+              </ul>
+            </li>
+            <li id="contactPage">
+              <a href="contact.html">Kontakt</a>
+            </li>
+          </ul>
+          <ul class="nav navbar-nav navbar-right">
+            <li role="separator" class="nav-divider "></li>
+            <li>
+              <a class="svg-icon-link" target="_blank" rel="noopener" title="OpenStop bei Google Play"
+                href="https://play.google.com/store/apps/details?id=de.tu_chemnitz.etit.sse.openstop">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M389.6 298.3L168.9 77L449.7 238.2L389.6 298.3zM111.3 64C98.3 70.8 89.6 83.2 89.6 99.3L89.6 540.6C89.6 556.7 98.3 569.1 111.3 575.9L367.9 319.9L111.3 64zM536.5 289.6L477.6 255.5L411.9 320L477.6 384.5L537.7 350.4C555.7 336.1 555.7 303.9 536.5 289.6zM168.9 563L449.7 401.8L389.6 341.7L168.9 563z"/></svg>
+              <span class="visible-xs-inline">OpenStop bei Google Play</span>
+            </a>
+            </li>
+            <li>
+              <a class="svg-icon-link" target="_blank" rel="noopener" title="OpenStop im App Store"
+                href="https://apps.apple.com/de/app/openstop/id6740262037">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M496 96L144 96C117.5 96 96 117.5 96 144L96 496C96 522.5 117.5 544 144 544L496 544C522.5 544 544 522.5 544 496L544 144C544 117.5 522.5 96 496 96zM223 448.5C217.5 458.1 205.2 461.3 195.7 455.8C186.1 450.3 182.9 438 188.4 428.5L202.7 403.8C218.8 398.9 232 402.7 242.3 415.2L223 448.5zM361.9 394.6L180 394.6C169 394.6 160 385.6 160 374.6C160 363.6 169 354.6 180 354.6L231 354.6L296.4 241.4L275.9 206C270.4 196.4 273.7 184.2 283.2 178.7C292.8 173.2 305 176.5 310.5 186L319.4 201.4L328.3 186C333.8 176.4 346.1 173.2 355.6 178.7C365.2 184.2 368.4 196.5 362.9 206L277.1 354.6L339.2 354.6C359.4 354.6 370.7 378.3 361.9 394.6zM460 394.6L431 394.6L450.6 428.5C456.1 438.1 452.8 450.3 443.3 455.8C433.7 461.3 421.5 458 416 448.5C383.1 391.6 358.5 348.8 342 320.4C325.3 291.4 337.2 262.4 349.1 252.6C362.2 275.3 381.8 309.3 408 354.6L460 354.6C471 354.6 480 363.6 480 374.6C480 385.7 471 394.6 460 394.6z"/></svg>
+                <span class="visible-xs-inline">OpenStop im App Store</span>
+              </a>
+            </li>
+            <li>
+              <a class="svg-icon-link" target="_blank" rel="noopener" title="GitHub-Repository für OpenStop"
+                href="https://github.com/OPENER-next/OpenStop">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M237.9 461.4C237.9 463.4 235.6 465 232.7 465C229.4 465.3 227.1 463.7 227.1 461.4C227.1 459.4 229.4 457.8 232.3 457.8C235.3 457.5 237.9 459.1 237.9 461.4zM206.8 456.9C206.1 458.9 208.1 461.2 211.1 461.8C213.7 462.8 216.7 461.8 217.3 459.8C217.9 457.8 216 455.5 213 454.6C210.4 453.9 207.5 454.9 206.8 456.9zM251 455.2C248.1 455.9 246.1 457.8 246.4 460.1C246.7 462.1 249.3 463.4 252.3 462.7C255.2 462 257.2 460.1 256.9 458.1C256.6 456.2 253.9 454.9 251 455.2zM316.8 72C178.1 72 72 177.3 72 316C72 426.9 141.8 521.8 241.5 555.2C254.3 557.5 258.8 549.6 258.8 543.1C258.8 536.9 258.5 502.7 258.5 481.7C258.5 481.7 188.5 496.7 173.8 451.9C173.8 451.9 162.4 422.8 146 415.3C146 415.3 123.1 399.6 147.6 399.9C147.6 399.9 172.5 401.9 186.2 425.7C208.1 464.3 244.8 453.2 259.1 446.6C261.4 430.6 267.9 419.5 275.1 412.9C219.2 406.7 162.8 398.6 162.8 302.4C162.8 274.9 170.4 261.1 186.4 243.5C183.8 237 175.3 210.2 189 175.6C209.9 169.1 258 202.6 258 202.6C278 197 299.5 194.1 320.8 194.1C342.1 194.1 363.6 197 383.6 202.6C383.6 202.6 431.7 169 452.6 175.6C466.3 210.3 457.8 237 455.2 243.5C471.2 261.2 481 275 481 302.4C481 398.9 422.1 406.6 366.2 412.9C375.4 420.8 383.2 435.8 383.2 459.3C383.2 493 382.9 534.7 382.9 542.9C382.9 549.4 387.5 557.3 400.2 555C500.2 521.8 568 426.9 568 316C568 177.3 455.5 72 316.8 72zM169.2 416.9C167.9 417.9 168.2 420.2 169.9 422.1C171.5 423.7 173.8 424.4 175.1 423.1C176.4 422.1 176.1 419.8 174.4 417.9C172.8 416.3 170.5 415.6 169.2 416.9zM158.4 408.8C157.7 410.1 158.7 411.7 160.7 412.7C162.3 413.7 164.3 413.4 165 412C165.7 410.7 164.7 409.1 162.7 408.1C160.7 407.5 159.1 407.8 158.4 408.8zM190.8 444.4C189.2 445.7 189.8 448.7 192.1 450.6C194.4 452.9 197.3 453.2 198.6 451.6C199.9 450.3 199.3 447.3 197.3 445.4C195.1 443.1 192.1 442.8 190.8 444.4zM179.4 429.7C177.8 430.7 177.8 433.3 179.4 435.6C181 437.9 183.7 438.9 185 437.9C186.6 436.6 186.6 434 185 431.7C183.6 429.4 181 428.4 179.4 429.7z"/></svg>
+                <span class="visible-xs-inline">OpenStop bei GitHub</span></a>
+            </li>
+          </ul>
+
+          <!-- Multi-Language Support -->
+          <!-- <ul class="nav navbar-nav navbar-right">
+              <li role="separator" class="nav-divider "></li>
+              <li>
+                <a id="languageToggleElement" href="#" onclick="languageToggle()" ></a>
+              </li>
+            </ul> -->
+        </div><!-- /.navbar-collapse -->
+      </div><!-- /.container-fluid -->
+    </nav>
+    <script>
+      var currentPage = "datenschutzPage";
+    </script>
+
+    <div class="box">
+      <div class="page-header">
+        <h1>Datenschutzerklärung</h1>
+      </div>
+      <div id="datenschutzTarget">
+        <main class="col-xs-12 page-content">
+          <p>Wir freuen uns über Ihren
+            Besuch auf unserer Website. Datenschutz und Datensicherheit haben bei
+            uns oberste Priorität, deshalb und um unserer Informationspflicht Ihnen
+            gegenüber gerecht zu werden, erfahren Sie nachfolgend, inwiefern wir
+            personenbezogene Daten verarbeiten, das heißt solche Informationen, die
+            sich auf eine identifizierte oder identifizierbare natürliche Person (im
+            Weiteren „betroffene Person“) beziehen. Im Folgenden werden Sie als
+            Nutzer unserer Angebote im Einzelnen unter anderem über Art, Umfang und
+            Zweck der von uns vorgenommenen Datenverarbeitung (z. B. Datenerhebung,
+            -speicherung etc.) beispielsweise während Ihres Besuchs auf unserer
+            Website informiert. Sollten Sie Fragen bezüglich der
+            Datenschutzerklärung der Technischen Universität Chemnitz haben oder von
+            den Ihnen gewährten Rechten Gebrauch machen wollen, können Sie sich an
+            unseren Datenschutzbeauftragten (Kontaktdaten s. u.) wenden.</p>
+          <p>Aus
+            Gründen der besseren Lesbarkeit wird im Folgenden in der Regel das
+            generische Maskulinum verwendet. Sämtliche Personenbezeichnungen gelten
+            selbstverständlich für alle Geschlechter.</p>
+          <ol class="toc">
+            <li><a href="#i">I. Name und Kontaktdaten des Verantwortlichen</a></li>
+            <li><a href="#ii">II. Kontaktdaten des Datenschutzbeauftragten</a></li>
+            <li><a href="#iii">III. Technische Umsetzung der Website</a></li>
+            <li><a href="#iv">IV. Allgemeines zur Datenverarbeitung</a></li>
+            <li><a href="#v">V. Bereitstellung der Website und Erstellung von Logfiles</a></li>
+            <li><a href="#vi">VI. Newsletter</a></li>
+            <li><a href="#vii">VII. Kontaktaufnahme</a></li>
+            <li><a href="#viii">VIII. Verwendung von Cookies</a></li>
+            <li><a href="#ix">IX. Nutzung von externen Webangeboten</a></li>
+            <li><a href="#x">X. Authentifizierung und Autorisierung (Web-Trust-Center) - Single Sign On (SSO)</a></li>
+            <li><a href="#xi">XI. Rechte der betroffenen Person</a></li>
+            <li><a href="#xii">XII. Aktualität/Änderung dieser Datenschutzerklärung</a></li>
+          </ol>
+          <h2 id="i">I. Name und Kontaktdaten des Verantwortlichen</h2>
+          <p>Der
+            Verantwortliche im Sinne der EU-Datenschutzgrundverordnung (DSGVO) und
+            anderer nationaler Datenschutzgesetze der Mitgliedsstaaten der
+            Europäischen Union sowie sonstiger datenschutzrechtlicher Bestimmungen
+            ist die:</p>
+          <p>Technische Universität Chemnitz<br> vertreten durch den Rektor: Prof. Dr. Gerd Strohmeier<br> Straße der
+            Nationen 62<br> 09111 Chemnitz, Deutschland<br> E-Mail: rektor@tu-chemnitz.de<br> Telefon: +49 371
+            531-10000<br> Web: <a href="https://www.tu-chemnitz.de/">https://www.tu-chemnitz.de/</a></p>
+          <h2 id="ii">II. Kontaktdaten des Datenschutzbeauftragten</h2>
+          <p>Der Datenschutzbeauftragte der Technischen Universität Chemnitz ist:</p>
+          <p>Andreas Tews (ecoprotec GmbH Paderborn)<br> E-Mail: datenschutzbeauftragter@tu-chemnitz.de<br> Web: <a
+              href="https://www.tu-chemnitz.de/rektorat/dsb/">https://www.tu-chemnitz.de/rektorat/dsb/</a></p>
+          <h2 id="iii">III. Technische Umsetzung der Website</h2>
+          <p>Die
+            technische Umsetzung der Website erfolgt intern durch das
+            Universitätsrechenzentrum (URZ) der Technischen Universität Chemnitz,
+            welches über folgende E-Mail-Adresse zu erreichen ist:
+            webmaster@tu-chemnitz.de<br> Die Betreuung der einzelnen Webauftritte
+            erfolgt durch verschiedene Webmaster. Den jeweiligen Webmaster können
+            Sie über die Kontaktdaten in der Fußzeile der Webseite – links neben dem
+            Aktualisierungsdatum – erreichen.</p>
+          <h2 id="iv">IV. Allgemeines zur Datenverarbeitung</h2>
+          <h3 class="intro-text">1. Umfang der Verarbeitung personenbezogener Daten</h3>
+          <p>Wir
+            verarbeiten personenbezogene Daten unserer Nutzer – das heißt auch von
+            Ihnen – grundsätzlich nur, soweit dies zur Bereitstellung einer
+            funktionsfähigen Website sowie unserer Inhalte und Leistungen (u. a.
+            Veranstaltungsanmeldungen, Evaluationen, Öffentlichkeitsarbeit etc.)
+            erforderlich ist.</p>
+          <p>Betroffen sein können davon u. a.
+            Bestandsdaten (z. B. Namen, Adressen), Kontaktdaten (z. B.
+            E-Mail-Adressen, Telefonnummern, Wohnanschriften), Inhaltsdaten (z. B.
+            Texteingaben, Fotografien, Videos, Kommentare), Nutzungsdaten (z. B.
+            besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten),
+            Meta-/Kommunikationsdaten (z. B. Geräte-Informationen, IP-Adressen).</p>
+          <p>Die
+            Verarbeitung personenbezogener Daten unserer Nutzer erfolgt regelmäßig
+            nur nach deren vorheriger Einwilligung. Eine Ausnahme gilt in solchen
+            Fällen, in denen eine vorherige Einholung einer Einwilligung aus
+            tatsächlichen Gründen nicht möglich ist und/oder die Verarbeitung der
+            Daten durch gesetzliche Vorschriften gestattet ist.</p>
+          <h3 class="intro-text">2. Rechtsgrundlage für die Verarbeitung personenbezogener Daten</h3>
+          <p>Soweit
+            wir für Verarbeitungsvorgänge personenbezogener Daten eine Einwilligung
+            der betroffenen Person einholen, dient Art.&nbsp;6 Abs.&nbsp;1
+            S.&nbsp;1 lit.&nbsp;a) DSGVO als Rechtsgrundlage.</p>
+          <p>Bei der
+            Verarbeitung von personenbezogenen Daten, die zur Erfüllung eines
+            Vertrages mit der betroffenen Person als Vertragspartei erforderlich
+            sind, dient Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;b) DSGVO als
+            Rechtsgrundlage. Dies gilt auch für Verarbeitungsvorgänge, die zur
+            Durchführung vorvertraglicher Maßnahmen erforderlich sind.</p>
+          <p>Soweit
+            eine Verarbeitung personenbezogener Daten zur Erfüllung einer
+            rechtlichen Verpflichtung erforderlich ist, der die Technische
+            Universität Chemnitz unterliegt, dient Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;c) DSGVO als Rechtsgrundlage. Eine Speicherung
+            personenbezogener Daten kann danach beispielsweise erfolgen, wenn dies
+            durch den europäischen oder nationalen Gesetzgeber in unionsrechtlichen
+            Verordnungen, Gesetzen oder sonstigen Vorschriften, denen die Technische
+            Universität Chemnitz unterliegt, vorgesehen wurde.</p>
+          <p>Für den
+            Fall, dass lebenswichtige Interessen von der betroffenen Person oder
+            einer anderen natürlichen Person eine Verarbeitung personenbezogener
+            Daten erforderlich machen, dient Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;d) DSGVO als Rechtsgrundlage.</p>
+          <p>Art.&nbsp;6 Abs.&nbsp;1
+            S.&nbsp;1 lit.&nbsp;e) DSGVO wird als Rechtsgrundlage für die
+            Datenverarbeitung herangezogen, wenn die Verarbeitung für die
+            Wahrnehmung einer Aufgabe erforderlich ist, die im öffentlichen
+            Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem
+            Verantwortlichen übertragen wurde.</p>
+          <p>Ist die Verarbeitung zur
+            Wahrung eines berechtigten Interesses der Technische Universität
+            Chemnitz oder eines Dritten erforderlich und überwiegen die Interessen,
+            Grundrechte und Grundfreiheiten des Betroffenen unserem zuvor genannten
+            berechtigten Interesse nicht, so dient Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;f) DSGVO als Rechtsgrundlage für die Verarbeitung.
+            Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO gilt zwar gemäß
+            Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;2 DSGVO nicht für von Behörden in
+            Erfüllung ihrer Aufgaben vorgenommene Datenverarbeitungen. Davon umfasst
+            sind dem Wortlaut entsprechend aber nur kraft Gesetzes übertragene
+            Aufgaben, insbes. im Rahmen der Eingriffs- und Leistungsverwaltung.
+            Sofern daher Behörden im Gleichordnungsverhältnis, d. h.
+            privatrechtlich, tätig werden, ist eine Anwendung von Art.&nbsp;6
+            Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO nicht ausgeschlossen. Davon
+            betroffen ist insbesondere die Öffentlichkeitsarbeit der Technischen
+            Universität Chemnitz.</p>
+          <h3 class="intro-text">3. Speicherdauer (Datenlöschung)</h3>
+          <p>Die
+            von uns verarbeiteten personenbezogenen Daten werden gelöscht oder
+            gesperrt, sobald der Zweck der Datenverarbeitung (u. a. Speicherung)
+            entfällt, d. h. die Verarbeitung für die Zweckbestimmung nicht mehr
+            erforderlich ist und der Löschung keine gesetzlichen
+            Aufbewahrungspflichten entgegenstehen.</p>
+          <p>Erfolgt beispielsweise
+            die Datenverarbeitung aufgrund einer rechtlichen Verpflichtung im Sinne
+            von Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;c) DSGVO, werden die
+            personenbezogenen Daten gesperrt oder gelöscht, wenn eine durch die
+            genannten Normen vorgeschriebene Speicherfrist abläuft. Beispielsweise
+            zu nennen ist eine verpflichtende Aufbewahrung für 10 Jahre von
+            Handelsbüchern, Inventaren, Lageberichten, Buchungsbelegen etc. gemäß
+            §§&nbsp;147 Abs.&nbsp;1 AO, 257 Abs.&nbsp;1 Nr.&nbsp;1 und 4,
+            Abs.&nbsp;4 HGB sowie für 6 Jahre für empfangene und abgesandte
+            Handelsbriefe gemäß §&nbsp;257 Abs.&nbsp;1 Nr.&nbsp;2 und 3, Abs.&nbsp;4
+            HGB. In diesen Fällen werden die Daten nicht gelöscht, sondern die
+            Datenverarbeitung lediglich eingeschränkt, d. h. die Daten gesperrt und
+            nicht für anderweitige Zwecke verwendet.</p>
+          <p>Eine Löschung Ihrer
+            Daten erfolgt auch dann nicht, wenn eine Erforderlichkeit zur weiteren
+            Speicherung der Daten beispielsweise für einen Vertragsabschluss oder
+            eine Vertragserfüllung besteht und damit eine anderweitige
+            Rechtsgrundlage für die Datenverarbeitung (z. B. Art.&nbsp;6 Abs.&nbsp;1
+            S.&nbsp;1 lit.&nbsp;b) DSGVO) existiert.</p>
+          <h3 class="intro-text">4. Gesetzliche/vertragliche Vorschriften zur Bereitstellung von personenbezogenen Daten
+            und Folgen der Nichtbereitstellung</h3>
+          <p>Wir
+            informieren Sie, dass die Bereitstellung personenbezogener Daten zum
+            Teil gesetzlich vorgeschrieben ist oder sich auch aus vertraglichen
+            Regelungen ergeben kann. So ist es regelmäßig bei einem Vertragsschluss
+            erforderlich, dass uns die betroffene Person personenbezogene Daten zur
+            Verfügung stellt, die im Anschluss durch uns weiterverarbeitet werden
+            müssen. Dies betrifft zum Beispiel die Pflicht zur Bereitstellung
+            personenbezogener Daten im Rahmen eines Vertragsabschlusses. Das
+            Nichtbereitstellen der personenbezogenen Daten hätte andernfalls zur
+            Folge, dass der Vertrag mit der betroffenen Person nicht abgeschlossen
+            werden könnte.</p>
+          <p>Vor einer Bereitstellung personenbezogener Daten
+            durch die betroffene Person im oben genannten Sinn können Sie sich sehr
+            gerne an uns wenden, bevorzugt an unseren oben genannten
+            Datenschutzbeauftragten. Wir klären Sie dann im jeweiligen konkreten
+            Einzelfall darüber auf, ob die Bereitstellung der personenbezogenen
+            Daten gesetzlich/vertraglich vorgeschrieben oder für den
+            Vertragsabschluss erforderlich ist. Ebenso klären wir Sie darüber auf,
+            ob eine Verpflichtung besteht, die personenbezogenen Daten
+            bereitzustellen, und welche Folgen die Nichtbereitstellung der
+            personenbezogenen Daten in diesem Falle hätte.</p>
+          <h3 class="intro-text">5. Weitergabe der personenbezogenen Daten an Dritte</h3>
+          <p>Die
+            Verarbeitung personenbezogener Daten erfolgt nur durch die nachfolgend
+            genannten nat./jur. Personen: Technische Universität Chemnitz. Davon
+            umfasst sind auch solche Personen, die unter der unmittelbaren
+            Verantwortung der Technischen Universität Chemnitz befugt sind, die
+            personenbezogenen Daten zu verarbeiten, z. B. Mitarbeitende der
+            Technischen Universität Chemnitz. Eine Weitergabe der personenbezogenen
+            Daten an Dritte – d. h. natürliche oder juristische Person, Behörde,
+            Einrichtung oder andere Stelle, mit Ausnahme der betroffenen Person, des
+            Verantwortlichen und gegebenenfalls vorhandener Auftragsverarbeiter –
+            erfolgt dagegen grundsätzlich nicht, es sei denn, es besteht hierzu eine
+            rechtliche Verpflichtung, der die Technische Universität Chemnitz
+            unterliegt (z. B. Ermittlungen von Strafverfolgungs- oder
+            Staatsschutzbehörden).</p>
+          <h2 id="v">V. Bereitstellung der Website und Erstellung von Logfiles</h2>
+          <h3 class="intro-text">1. Beschreibung und Umfang der Datenverarbeitung</h3>
+          <p>Bei
+            jedem Aufruf unserer Website erfassen unsere Serversysteme
+            automatisiert Daten und Informationen vom Computersystem des
+            Nutzers/aufrufenden Rechners, das heißt auch Ihres Computers.</p>
+          <p>Grundsätzlich handelt es sich dabei um folgende Daten:</p>
+          <ul>
+            <li>IP-Adresse des aufrufenden Rechners,</li>
+            <li>Hostname des abgefragten Webservers,</li>
+            <li>Angabe, welches Dokument abgefragt wird,</li>
+            <li>genutzter Verschlüsselungsstandard und -Algorithmus,</li>
+            <li>ggf. getätigte Formulareingaben<em>*</em>,</li>
+            <li>ggf. gültige Cookies<em>*</em>.</li>
+          </ul>
+          <p>Folgende Daten können je nach Konfiguration Ihres Browser zusätzlich übertragen werden:</p>
+          <ul>
+            <li>Browsername und -version sowie Betriebssystem des Nutzers,</li>
+            <li>zu bevorzugende Sprache des Inhalts,</li>
+            <li>mögliche Datenkomprimierungsverfahren,</li>
+            <li>Webseite,
+              von der das System des Nutzers auf das abgefragte Dokument gelangt ist
+              (sog. Referrer-URL bzw. „Referer“ im HTTP-Standard).</li>
+          </ul>
+          <p>Die genannten Daten (außer die mit <em>*</em>
+            markierten) werden zudem temporär – das heißt lediglich vorübergehend –
+            in den Logfiles unserer Systeme gespeichert. In den Logfiles werden
+            dazu noch folgende Angaben aufgenommen:</p>
+          <ul>
+            <li>ggf. authentifizierter Nutzer (nach Login im Web-Trust-Center oder über anwendungsspezifisches
+              Verfahren),</li>
+            <li>Datum und Uhrzeit des Zugriffs,</li>
+            <li>Abfragestatus, -dauer und übertragene Datenmenge.</li>
+          </ul>
+          <p>Eine Speicherung oder Zusammenführung dieser Daten mit weiteren personenbezogenen Daten des Nutzers findet
+            nicht statt.</p>
+          <h3 class="intro-text">2. Rechtsgrundlage für die Datenverarbeitung</h3>
+          <p>Rechtsgrundlage
+            für die Erhebung und vorübergehenden Speicherung der Daten und der
+            Logfiles ist Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO
+            (Wahrung eines berechtigten Interesses). Zudem erlaubt auch Art.&nbsp;6
+            Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;c) DSGVO i. V. m. §&nbsp;12 TDDDG eine
+            Datenspeicherung.</p>
+          <h3 class="intro-text">3. Zweck der Datenverarbeitung</h3>
+          <p>Die
+            vorübergehende Speicherung unter anderem der IP-Adresse durch das
+            System ist notwendig, um eine Auslieferung unserer Website an den
+            Rechner des Nutzers zu ermöglichen. Hierfür muss die IP-Adresse des
+            Nutzers für die Dauer der Sitzung gespeichert bleiben.</p>
+          <p>Die
+            Speicherung in Logfiles erfolgt, um die Funktionsfähigkeit unseres
+            Webauftritts für Sie sicherzustellen. Zudem dienen uns die Daten zur
+            Optimierung der Webseiten und zur Beibehaltung der Sicherheit unserer
+            informationstechnischen Systeme. Eine Auswertung der Daten zu
+            Marketingzwecken findet in diesem Zusammenhang in keinem Fall statt.</p>
+          <p>In
+            diesen Zwecken liegt auch unser berechtigtes Interesse an der
+            Datenverarbeitung nach Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f)
+            DSGVO. Interessen oder Grundrechte und Grundfreiheiten der betroffenen
+            Person, die den Schutz personenbezogener Daten erfordern, überwiegen
+            insoweit nicht. Die Datenspeicherung zur Abwehr von Störungen der
+            Telekommunikationsanlage ist zudem ausdrücklich durch Art.&nbsp;6
+            Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;c) DSGVO i. V. m. §&nbsp;12 TDDDG
+            gestattet.</p>
+          <h3 class="intro-text">4. Sicherheit der Datenverarbeitung</h3>
+          <p>Unter
+            Berücksichtigung des Stands der Technik, der Implementierungskosten und
+            der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung
+            sowie der unterschiedlichen Eintrittswahrscheinlichkeit und Schwere des
+            Risikos für die Rechte und Freiheiten natürlicher Personen hat die
+            Technische Universität Chemnitz geeignete technische und
+            organisatorische Maßnahmen zum Schutz Ihrer personenbezogenen Daten
+            getroffen, um ein dem Risiko angemessenes Schutzniveau beim
+            Bereitstellen des Webseitenangebotes zu gewährleisten.</p>
+          <p>Zu diesem
+            Zwecke forcieren unsere Webserver Transportverschlüsselung per HTTP
+            Strict Transport Security (HSTS). Das können Sie anhand des verwendeten
+            Übermittlungsprotokolls „Hypertext Transfer Protocol Secure“ (in Ihrer
+            Adresszeile: <code>https://</code>) sowie beispielsweise am
+            Schloss-Symbol in Ihrer Browserzeile erkennen. Derzeit wird als
+            Mindeststandard TLS 1.2 vorausgesetzt. Durch die Unterstützung auch
+            älterer Verschlüsselungsstandards stellen wir sicher, dass ein möglichst
+            großer Besucherkreis unser Webseitenangebot nutzen kann. Als unsicher
+            geltende Verschlüsselungsalgorithmen sind und werden deaktiviert.</p>
+          <h3 class="intro-text">5. Dauer der Speicherung</h3>
+          <p>Die
+            Daten werden gelöscht, sobald sie für die Erreichung des Zweckes ihrer
+            Erhebung nicht mehr erforderlich sind. Im Falle der Erfassung der Daten
+            zur Bereitstellung der Website ist dies der Fall, wenn die jeweilige
+            Sitzung beendet ist. Sie beenden die Sitzung, indem Sie Ihren Browser
+            vollständig schließen, das heißt nicht lediglich nur die betreffende
+            Registerkarte beenden.</p>
+          <p>Im Falle der Speicherung der Daten in
+            Logfiles erfolgt die Löschung/Anonymisierung nach einem Monat. Eine
+            darüber hinausgehende Speicherung in nichtanonymisierter Form findet,
+            auf relevante Daten reduziert, nur zur Erfüllung von Ermittlungsanfragen
+            statt. Ferner ist eine darüber hinausgehende Speicherung möglich. In
+            diesem Fall werden die IP-Adressen der Nutzer allerdings gelöscht oder
+            verfremdet/anonymisiert, so dass eine Zuordnung des aufrufenden Clients
+            unter keinen Umständen mehr möglich ist.</p>
+          <h3 class="intro-text">6. Widerspruchs- und Beseitigungsmöglichkeit</h3>
+          <p>Im
+            Falle der Verarbeitung Sie betreffender personenbezogener Daten
+            aufgrund von Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;e)
+            (öffentliches Interesse bzw. öffentliche Gewalt) bzw. lit.&nbsp;f) DSGVO
+            (berechtigtes Interesse) haben Sie gemäß Art.&nbsp;21 DSGVO ein
+            jederzeitiges Widerspruchsrecht, aus Gründen, die sich aus Ihrer
+            besonderen Situation ergeben (siehe auch unter Widerspruchsrecht).</p>
+          <p>Die
+            Erfassung der Daten zur Bereitstellung der Website und die Speicherung
+            der Daten in Logfiles ist allerdings – wie oben beschrieben – für den
+            Betrieb des Webauftrittes der Technischen Universität Chemnitz zwingend
+            erforderlich. Sollten Sie daher Ihr Widerspruchsrecht ausüben,
+            ungeachtet dessen aber weiterhin unsere Website aufrufen, so liegen
+            zwingende schutzwürdige Gründe für die Datenverarbeitung vor, die die
+            Interessen, Rechte und Freiheiten der betroffenen Person – von Ihnen –
+            überwiegen und damit die Möglichkeit des Widerspruchs im Ergebnis
+            beschränken, so dass gemäß Art.&nbsp;21 Abs.&nbsp;1 S.&nbsp;2 DSGVO Ihre
+            personenbezogenen Daten auch weiterhin verarbeitet werden können.</p>
+          <h2 id="vi">VI. Newsletter</h2>
+          <h3 class="intro-text">1. Beschreibung und Umfang der Datenverarbeitung</h3>
+          <p>Auf
+            unserer Internetseite besteht zum Teil die Möglichkeit einen
+            kostenfreien Newsletter zu abonnieren. Dabei werden bei der Anmeldung
+            zum Newsletter die Daten aus der Eingabemaske an uns übermittelt. Dies
+            umfasst neben der E-Mail-Adresse möglicherweise auch Ihren Namen
+            (freiwillig), um eine personalisierte Ansprache im Newsletter zu
+            ermöglichen.</p>
+          <p>Zudem werden die im Rahmen der Bereitstellung der
+            Website und der Erstellung von Logfiles o. g. Daten bei der Anmeldung zu
+            einem Newsletter sowie im Rahmen der Bereitstellung des Newsletters
+            erhoben.</p>
+          <p>Für die Verarbeitung der Daten wird im Rahmen des
+            Anmeldevorgangs Ihre Einwilligung auf freiwilliger Basis eingeholt und
+            auf die Datenschutzerklärung verwiesen. Die Einwilligung erfolgt in Form
+            einer eindeutig bestätigenden Handlung, mit der die betroffene Person
+            zu verstehen gibt, dass sie mit der Verarbeitung der sie betreffenden
+            personenbezogenen Daten einverstanden ist.</p>
+          <p>Im Falle des
+            Newsletterversandes wird hierfür ein sogenanntes doppeltes
+            Opt-In-Verfahren eingesetzt, um die Nachweisbarkeit der
+            Einwilligungserklärung (Protokollierung des
+            Anmelde-/Bestätigungszeitpunktes sowie der IP-Adresse) sicherstellen zu
+            können. Hierfür ist zunächst eine Anmeldung über unsere Website (erstes
+            Opt-In) sowie eine zusätzliche Bestätigung über den Bestätigungslink in
+            der aufgrund der Anmeldung eingehenden E-Mail (zweites Opt-In)
+            erforderlich. Dasselbe Verfahren wird bei Änderungen Ihrer gespeicherten
+            Daten in Bezug auf die Newsletterbestellung eingesetzt.</p>
+          <p>Die
+            Verarbeitung personenbezogener Daten im Zusammenhang mit dem Versand des
+            Newsletters erfolgt nur durch die Personen, die unter der unmittelbaren
+            Verantwortung der den Newsletter anbietenden Struktureinheit der
+            Technischen Universität Chemnitz befugt sind, die personenbezogenen
+            Daten zu verarbeiten, z. B. Mitarbeitende der Professur XY der
+            Technischen Universität Chemnitz. Eine Weitergabe der personenbezogenen
+            Daten an Dritte – d. h. natürliche oder juristische Person, Behörde,
+            Einrichtung oder andere Stelle, mit Ausnahme der betroffenen Person, des
+            Verantwortlichen und gegebenenfalls vorhandener Auftragsverarbeiter –
+            erfolgt dagegen grundsätzlich nicht, es sei denn, es besteht hierzu eine
+            rechtliche Verpflichtung, der die Technische Universität Chemnitz
+            unterliegt (z. B. Ermittlungen von Strafverfolgungs- oder
+            Staatsschutzbehörden).</p>
+          <h3 class="intro-text">2. Rechtsgrundlage für die Datenverarbeitung</h3>
+          <p>Rechtsgrundlage
+            für die Verarbeitung der Daten nach Anmeldung zum Newsletter durch den
+            Nutzer ist eine ausdrückliche Einwilligung des Nutzers gemäß Art.&nbsp;6
+            Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a) DSGVO i. V. m. §&nbsp;7 Abs.&nbsp;2
+            Nr.&nbsp;3 UWG. Die Protokollierung Ihrer Einwilligung beruht auf
+            Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;c) DSGVO, namentlich um
+            unserer rechtlichen Verpflichtung zur Protokollierung der Einwilligung
+            nachkommen zu können, Art.&nbsp;7 Abs.&nbsp;1 DSGVO.</p>
+          <p>Abweichend
+            von der obenstehenden ausdrücklichen Einwilligungserklärung dient
+            §&nbsp;7 Abs.&nbsp;3 UWG i. V. m. Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;f) DSGVO als Rechtsgrundlage für die Datenverarbeitung im
+            Rahmen des Versandes unseres elektronischen Newsletters, da die zur
+            Wahrung unserer berechtigten Interessen am Direktmarketing (vgl. 47.
+            Erwägungsgrund der DSGVO) erforderlich ist. Ein Überwiegen Ihrer
+            Interessen oder Grundrechte und Grundfreiheiten, die den Schutz
+            personenbezogener Daten erfordern, ist in diesen Fällen nicht
+            feststellbar. Voraussetzung hierfür ist, dass die Technische Universität
+            Chemnitz im Zusammenhang mit dem Verkauf einer Ware oder Dienstleistung
+            von Ihnen Ihre elektronische Postadresse erhalten hat, die Technische
+            Universität Chemnitz die Adresse ausschließlich zur Direktwerbung für
+            eigene ähnliche Waren oder Dienstleistungen verwendet, Sie der
+            Verwendung nicht widersprochen haben und Sie bei Erhebung der Adresse
+            und bei jeder Verwendung klar und deutlich darauf hingewiesen worden
+            sind, dass Sie der Verwendung jederzeit widersprechen können, ohne dass
+            hierfür andere als die Übermittlungskosten nach den Basistarifen
+            entstehen.</p>
+          <h3 class="intro-text">3. Zweck der Datenverarbeitung</h3>
+          <p>Die
+            Erhebung der E-Mail-Adresse des Nutzers dient dazu, den Newsletter
+            zuzustellen. Die konkreten Inhalte der Newsletter entnehmen Sie bitte
+            der Beschreibung im Rahmen des Anmeldevorganges. Die Erhebung sonstiger
+            personenbezogener Daten im Rahmen des Anmeldevorgangs dient dazu, einen
+            Missbrauch der Dienste oder der verwendeten E-Mail-Adresse zu
+            verhindern.</p>
+          <h3 class="intro-text">4. Dauer der Speicherung</h3>
+          <p>Die
+            Daten werden gelöscht, sobald sie für die Erreichung des Zweckes ihrer
+            Erhebung nicht mehr erforderlich sind. Die E-Mail-Adresse des Nutzers
+            wird demnach solange gespeichert, wie das Abonnement des Newsletters
+            aktiv ist, das heißt Sie insbesondere Ihre Einwilligungserklärung nicht
+            widerrufen haben oder im Fall von §&nbsp;7 Abs.&nbsp;3 UWG solange Sie
+            der Datenverarbeitung zur Direktwerbung nicht widersprochen haben.
+            Abweichungen sind möglich, sofern andere Rechtsgrundlagen eine
+            fortwährende Speicherung erlauben, u. a. in Bezug auf die Protokolldaten
+            zur Abwehr von Ansprüchen bezogen auf die vormals erteilte
+            Einwilligungserklärung (i. d. R. beträgt die Speicherdauer in diesem
+            Falle drei Jahre).</p>
+          <p>In Bezug auf die Dauer der Speicherung der
+            sonstigen im Rahmen des Anmeldevorgangs erhobenen personenbezogenen
+            Daten kann auf die Speicherdauer im Zusammenhang mit der Bereitstellung
+            der Website und Erstellung von Logfiles verwiesen werden.</p>
+          <h3 class="intro-text">5. Widerspruchs-/Widerrufs- und Beseitigungsmöglichkeit</h3>
+          <p>Die
+            Einwilligung in die Datenverarbeitung zum Newsletterversand ist
+            freiwillig und kann jederzeit widerrufen und damit das Abonnement des
+            Newsletters gekündigt werden. Um Ihren Widerruf auszuüben, senden Sie
+            uns bitte eine entsprechende E-Mail ausgehend von dem für den
+            Newsletterversand eingetragenen E-Mailpostfach mit dem Betreff „Widerruf
+            Newsletter“ an den Webmaster für den jeweiligen Newsletter
+            (Kontaktdaten in der Fußzeile der Webseite mit dem
+            Newsletteranmeldeformular – links neben dem Aktualisierungsdatum),
+            alternativ an den Datenschutzbeauftragten der Technischen Universität
+            Chemnitz oder klicken Sie einfach auf den Abmelde-/Austragenlink, der in
+            jedem Newsletter beigefügt ist. Durch den Widerruf der Einwilligung
+            wird die Rechtmäßigkeit der aufgrund der Einwilligung bis zum Widerruf
+            erfolgten Verarbeitung jedoch nicht berührt.</p>
+          <p>Werden
+            personenbezogene Daten verarbeitet, um Direktwerbung zu betreiben, so
+            haben Sie das Recht, jederzeit Widerspruch gegen die Verarbeitung Sie
+            betreffender personenbezogener Daten zum Zwecke derartiger Werbung
+            einzulegen (Art.&nbsp;21 DSGVO, §&nbsp;7 Abs.&nbsp;3 UWG). Widersprechen
+            Sie der Verarbeitung für Zwecke der Direktwerbung, so werden Ihre
+            personenbezogenen Daten nicht mehr für diese Zwecke verarbeitet. Sie
+            wurden ausdrücklich und spätestens zum Zeitpunkt der ersten
+            Kommunikation mit Ihnen auf das soeben benannte Widerspruchsrecht in
+            einer verständlichen und von anderen Informationen getrennten Form
+            hingewiesen. Nähere Informationen zu Ihrem Widerspruchsrecht finden Sie
+            untenstehend.</p>
+          <h2 id="vii">VII. Kontaktaufnahme</h2>
+          <h3 class="intro-text">1. Beschreibung und Umfang der Datenverarbeitung</h3>
+          <p>Nimmt
+            ein Nutzer die Möglichkeit wahr, mit uns in Kontakt zu treten, u. a.
+            über die bereitgestellten E-Mail-Adressen, via Telefon oder sozialer
+            Medien, so werden die zur Verfügung gestellten personenbezogenen Daten
+            im Rahmen der Kontaktaufnahme an uns übermittelt und gegebenenfalls
+            gespeichert. Auf unserer Internetseite ist hierfür teilweise auch ein
+            Kontaktformular vorhanden, welches für die elektronische Kontaktaufnahme
+            genutzt werden kann.</p>
+          <p>Zur Bearbeitung der Kontaktaufnahme über ein Kontaktformular sind verpflichtend in der Eingabemaske
+            anzugeben:</p>
+          <ul>
+            <li>Ihre E-Mail-Adresse,</li>
+            <li>Ihre Anfrage,</li>
+            <li>Ggf. weitere Pflichtfelder: z. B. Bestätigung der Datenschutzerklärung.</li>
+          </ul>
+          <p>Zum
+            Zeitpunkt der Absendung der Nachricht werden diese Pflichtangaben sowie
+            weitere Angaben aus dem Kontaktformular sowie die bereits unter
+            „Bereitstellung der Website und Erstellung von Logfiles“ aufgezählten
+            Daten übertragen und möglicherweise in einer Datenbank abgespeichert
+            oder per E-Mail an den Urheber des Kontaktformulars versandt.</p>
+          <p>Weitere
+            Informationen zur Verarbeitung Ihrer personenbezogenen Daten im
+            Zusammenhang mit der Kontaktaufnahme per Kontaktformular erteilt Ihnen
+            der Verantwortliche des jeweiligen Kontaktformulars vor bzw. im
+            Zusammenhang mit der Absendung des jeweiligen Kontaktformulars.</p>
+          <p>Für
+            die Verarbeitung der Daten wird im Rahmen des Absendevorgangs Ihre
+            Einwilligung eingeholt und auf die Datenschutzerklärung verwiesen. Es
+            erfolgt in diesem Zusammenhang keine Weitergabe der Daten an Dritte. Die
+            Daten werden ausschließlich für die Verarbeitung der Konversation, das
+            heißt insbesondere zur Bearbeitung Ihrer Kontaktanfrage, verwendet.
+            Zusätzlich können Ihre personenbezogenen Daten in einem
+            Customer-Relationship-Management-System (CRM-System) oder einer
+            anderweitigen Datenbank gespeichert werden.</p>
+          <h3 class="intro-text">2. Rechtsgrundlage für die Datenverarbeitung</h3>
+          <p>Rechtsgrundlage
+            für die Verarbeitung der Daten ist bei Vorliegen einer Einwilligung des
+            Nutzers Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a) DSGVO.
+            Rechtsgrundlage für die Verarbeitung der Daten, die im Zuge einer
+            sonstigen Kontaktaufnahme (u. a. via E-Mail, Telefon etc.) übermittelt
+            werden, ist Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO
+            (berechtigtes Interesse). Zielt die Kontaktaufnahme auf den Abschluss
+            eines Vertrages ab, so ist Rechtsgrundlage für die Verarbeitung
+            Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;b) DSGVO.</p>
+          <h3 class="intro-text">3. Zweck der Datenverarbeitung</h3>
+          <p>Die
+            Verarbeitung der personenbezogenen Daten aus der Kommunikation dient
+            uns allein zur Bearbeitung Ihrer Kontaktaufnahme. Regelmäßig liegt
+            hierin auch das erforderliche berechtigte Interesse an der Verarbeitung
+            der Daten im Sinne von Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f)
+            DSGVO. Eine Weitergabe Ihrer personenbezogenen Daten an Dritte findet
+            ohne Ihre Einwilligung nicht statt.</p>
+          <p>Die sonstigen während des
+            Absendevorgangs des Kontaktformulars verarbeiteten personenbezogenen
+            Daten dienen dazu, einen Missbrauch des Kontaktformulars zu verhindern
+            und die Sicherheit unserer informationstechnischen Systeme
+            sicherzustellen.</p>
+          <h3 class="intro-text">4. Dauer der Speicherung</h3>
+          <p>Die
+            Daten werden gelöscht, sobald sie für die Erreichung des Zweckes ihrer
+            Erhebung nicht mehr erforderlich sind. Für die personenbezogenen Daten
+            aus der Kommunikation mit uns ist dies in der Regel dann der Fall, wenn
+            die jeweilige Konversation mit dem Nutzer beendet ist. Beendet ist die
+            Konversation dann, wenn sich aus den Umständen entnehmen lässt, dass der
+            betroffene Sachverhalt abschließend geklärt ist. Darüber hinausgehend
+            können anderweitige Verarbeitungszwecke eine längere Verarbeitung
+            rechtfertigen, u. a. die Speicherung in einem
+            Customer-Relationship-Management-System (CRM-System) zur fortlaufenden
+            Kontaktpflege, Speicherung aufgrund prüfungsrechtlicher Relevanz etc.</p>
+          <p>Die
+            Daten werden ebenfalls gelöscht, wenn Sie Ihr Löschungsrecht geltend
+            machen oder Ihre Einwilligung widerrufen, sofern die Datenverarbeitung
+            auf einer Einwilligung beruht. Vorstehend Gesagtes gilt nur, sofern
+            keine zwingenden gesetzlichen Bestimmungen auch zukünftig eine
+            Datenverarbeitung rechtfertigen. In diesen Fällen gelten die
+            gesetzlichen Löschungs-/Aufbewahrungsfristen.</p>
+          <p>In Bezug auf die
+            Dauer der Speicherung der sonstigen im Rahmen des Anmeldevorgangs
+            erhobenen personenbezogenen Daten kann auf die Speicherdauer im
+            Zusammenhang mit der Bereitstellung der Website und Erstellung von
+            Logfiles verwiesen werden. Eine darüber hinausgehende Speicherung in
+            nichtanonymisierter Form findet, auf relevante Daten reduziert, nur zur
+            Erfüllung von Ermittlungsanfragen statt. Ferner ist eine darüber
+            hinausgehende Speicherung möglich. In diesem Fall werden die IP-Adressen
+            der Nutzer allerdings gelöscht oder verfremdet/anonymisiert, so dass
+            eine Zuordnung des aufrufenden Clients unter keinen Umständen mehr
+            möglich ist.</p>
+          <h3 class="intro-text">5. Widerspruchs-/Widerrufs- und Beseitigungsmöglichkeit</h3>
+          <p>Die
+            gegebenenfalls erfolgte Einwilligung ist freiwillig, d. h. frei von
+            Zwang und Druck, und kann jederzeit insgesamt oder getrennt und ohne
+            unangemessene Nachteile mit Wirkung für die Zukunft widerrufen werden.
+            Um Ihren Widerruf auszuüben, senden Sie uns bitte beispielsweise eine
+            E-Mail an die E-Mail-Adresse unseres Datenschutzbeauftragten. Durch den
+            Widerruf der Einwilligung und der damit erfolgten Löschung aller
+            personenbezogenen Daten, die im Zuge der Kontaktaufnahme gespeichert
+            wurden, wird die Rechtmäßigkeit der aufgrund der Einwilligung bis zum
+            Widerruf erfolgten Verarbeitung jedoch nicht berührt.</p>
+          <p>Erfolgt
+            die Datenverarbeitung für die Wahrnehmung einer Aufgabe, die im
+            öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt, die
+            dem Verantwortlichen übertragen wurde (Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;e) DSGVO) oder aufgrund eines berechtigten Interesses im
+            Sinne des Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO haben Sie
+            gemäß Art.&nbsp;21 DSGVO ein jederzeitiges Widerspruchsrecht, aus
+            Gründen, die sich aus Ihrer besonderen Situation ergeben (siehe auch
+            unter Widerspruchsrecht). Die Technische Universität Chemnitz
+            verarbeitet die personenbezogenen Daten in diesem Falle nicht mehr, es
+            sei denn, sie kann zwingende schutzwürdige Gründe für die Verarbeitung
+            nachweisen, die die Interessen, Rechte und Freiheiten von Ihnen als
+            betroffene Person überwiegen, oder die Verarbeitung dient der
+            Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.</p>
+          <p>Im
+            Falle eines Widerrufes oder Widerspruches kann die Konversation mit
+            Ihnen nicht fortgeführt werden, da in der Regel alle personenbezogenen
+            Daten, die im Zuge der Kontaktaufnahme gespeichert wurden, gelöscht
+            werden.</p>
+          <h2 id="viii">VIII. Verwendung von Cookies</h2>
+          <h3 class="intro-text">1. Beschreibung und Umfang der Datenverarbeitung</h3>
+          <p>Unsere
+            Website verwendet ggf. Cookies. Bei Cookies handelt es sich um
+            textuelle Informationen, die in Ihrem Browser gespeichert werden, um
+            nutzerbezogene Angaben auch zu einem späteren Zeitpunkt noch wie
+            gewünscht verarbeiten zu können. Ruft ein Nutzer eine bestimmte Webseite
+            auf, so kann vom Webserver ein Cookie mitgeschickt werden. Dieser
+            Cookie enthält neben der zu speichernden Information noch den
+            Gültigkeitsbereich (Webserver und Pfadangabe) und die Gültigkeitsdauer.
+            Diese Information wird beim Aufruf von Adressen im Gültigkeitsbereich
+            vom Browser an den entsprechenden Webserver mitgeschickt. Die DSGVO
+            behandelt Cookie-Kennungen als personenbezogene Daten (vgl. 30.
+            Erwägungsgrund der DSGVO). In Bezug auf die personenbezogene
+            Verarbeitung in Verbindung mit der Bereitstellung öffentlich
+            zugänglicher elektronischer Kommunikationsdienste in öffentlichen
+            Kommunikationsnetzen in der Union sind die Regelungen der DSGVO
+            allerdings nachrangig, vgl. Art.&nbsp;95 DSGVO.</p>
+          <p>Zum näheren
+            Verständnis der Arbeitsweise von Cookies muss allerdings unterschieden
+            werden zwischen verschiedenen Arten von Cookies. In Bezug auf die
+            „Lebensdauer“ von Cookies werden sog. Sitzungscookies (temporäre
+            Cookies, Session-Cookies, transiente Cookies) und sog.
+            persistente/permanente Cookies – z. T. auch als Dauercookies bezeichnet –
+            unterschieden. Die Erstgenannten werden mit Schließen des Browsers
+            automatisch gelöscht, die Letztgenannten bleiben auf dem Endgerät des
+            Benutzers für die gesetzte Zeitdauer erhalten. Darüber hinausgehend
+            unterscheidet man aufgrund der Zugehörigkeit der Cookies zu einem
+            bestimmten Server zwischen sog. First-Party-Cookies und sog.
+            Third-Party-Cookies. Die Erstgenannten werden von dem Webserver gesetzt,
+            von dem auch die besuchte Seite abgerufen wird. Die Letztgenannten
+            werden dagegen von einem anderen Webserver, von dem Inhalte auf der
+            besuchten Seite genutzt bzw. eingebunden werden, gesetzt und sind für
+            die Verwendung unseres Webangebots irrelevant.</p>
+          <h3 class="intro-text">2. Rechtsgrundlage für die Datenverarbeitung</h3>
+          <p>Die
+            Rechtsgrundlage für die Verarbeitung personenbezogener Daten unter
+            Verwendung von Cookies – insbes. permanenten Cookies, ganz gleich ob es
+            sich um First-Party oder Third-Party-Cookies handelt – ist grundsätzlich
+            §&nbsp;25 Abs.&nbsp;1 TDDDG i. V. m. Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;a) DSGVO (Einwilligung der betroffenen Person).</p>
+          <p>Beim
+            Aufruf unserer Website werden die Nutzer durch ein Pop-up (sog.
+            Cookie-Overlay) über die Verwendung von Cookies zu Analysezwecken
+            informiert und erhalten einen Verweis auf diese Datenschutzerklärung.
+            Zugleich werden sie aufgefordert, ihre Einwilligung zur Verwendung von
+            Cookies in dem oben beschriebenen Umfang in Form einer eindeutig
+            bestätigenden Handlung zu geben, mit der die betroffene Person zu
+            verstehen gibt, dass sie mit der Verarbeitung der sie betreffenden
+            personenbezogenen Daten einverstanden ist (Opt-In). Die Einwilligung ist
+            freiwillig und kann jederzeit widerrufen werden.</p>
+          <p>Die
+            Rechtsgrundlage für die Verarbeitung personenbezogener Daten unter
+            Verwendung von sog. First-Party-Cookies ist dagegen §&nbsp;25
+            Abs.&nbsp;2 Nr.&nbsp;2 TDDDG i. V. m. Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;e), Abs.&nbsp;3 DSGVO i. V. m. §&nbsp;3 SächsDSDG, wenn die
+            Speicherung der Informationen im Endgerät des Nutzers oder der Zugriff
+            auf bereits im Endgerät des Nutzers gespeicherte Informationen unbedingt
+            erforderlich ist, damit die TU Chemnitz einen vom Nutzer ausdrücklich
+            gewünschten digitalen Dienst – bspw. diese Website – technisch
+            fehlerfrei und reibungslos zur Verfügung stellen kann. Letzteres gilt
+            beispielsweise, um von Ihnen ausgewählte Funktionen (z. B.
+            Spracheinstellung, Anmeldestatus etc.) zur Verfügung stellen zu können.</p>
+          <h3 class="intro-text">3. Zweck der Datenverarbeitung</h3>
+          <p>Der
+            Zweck der Verwendung technisch notwendiger Sitzungscookies ist, die
+            Nutzung von Webseiten für die Nutzer zu vereinfachen. Einige Funktionen
+            unserer Internetseite können ohne den Einsatz von Cookies nicht
+            angeboten werden. Für diese ist es erforderlich, dass der Browser auch
+            nach einem Seitenwechsel wiedererkannt wird. Die durch technisch
+            notwendige Cookies erhobenen Nutzerdaten werden dabei jedoch nicht zur
+            Erstellung von Nutzerprofilen verwendet, auch wenn sie das Verhalten der
+            betroffenen Person nachvollziehbar machen könnten. Sollten Sie deshalb
+            der Verwendung dieser Cookies widersprochen haben, so steht Ihnen die
+            Nutzung unserer Website in Zukunft möglicherweise nur eingeschränkt oder
+            beispielsweise erst nach einer Neuanmeldung wieder vollumfänglich zur
+            Verfügung.</p>
+          <h3 class="intro-text">4. Dauer der Speicherung, Widerspruchs-/Widerrufs- und Beseitigungsmöglichkeit</h3>
+          <p>Cookies
+            werden auf dem Rechner des Nutzers gespeichert und von diesem an unsere
+            Seite übermittelt. Daher haben Sie als Nutzer auch die volle Kontrolle
+            über die Verwendung bzw. Speicherung von Cookies. Die Speicherdauer der
+            Cookies, d. h. bevor diese automatisch gelöscht werden, ist dabei
+            abhängig von den jeweiligen Voreinstellungen des Cookies. Nähere
+            Informationen zur Speicherdauer können Sie deshalb der nachfolgenden
+            Tabelle entnehmen.</p>
+          <p>Werden Cookies für unsere Website jedoch
+            z. B. aufgrund der fehlenden/widerrufenen Einwilligung oder
+            entsprechenden Browservoreinstellungen deaktiviert oder später gelöscht,
+            können möglicherweise nicht mehr alle Funktionen der Website
+            vollumfänglich genutzt werden, so dass eine eingeschränkte
+            Funktionalität unserer Website die Folge sein kann.</p>
+          <h4>a) Widerrufsmöglichkeit</h4>
+          <p>Die
+            Einwilligung in die Verwendung von Cookies ist freiwillig und kann
+            jederzeit widerrufen werden. Um Ihren Widerruf auszuüben, senden Sie uns
+            bitte eine entsprechende E-Mail oder löschen Sie die Cookies
+            selbständig in Ihrem Browser oder via Cookie-Übersicht unter <a
+              href="https://www.tu-chemnitz.de/tu/datenschutz_cookies.html">https://www.tu-chemnitz.de/tu/datenschutz_cookies.html</a>.
+            Eine hilfreiche Anleitung zum Löschen von Cookies in den verschiedenen
+            Browsern erhalten Sie z. B. von der Verbraucherzentrale NRW e. V. (<a class="linkextern"
+              href="https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/cookies-im-browser-einstellen-11996">https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/cookies-im-browser-einstellen-11996</a>).
+            Durch den Widerruf der Einwilligung und der damit erfolgten Löschung
+            bereits gespeicherter Cookies wird die Rechtmäßigkeit der aufgrund der
+            Einwilligung bis zum Widerruf erfolgten Verarbeitung jedoch nicht
+            berührt.</p>
+          <h4>b) Widerspruchsmöglichkeit</h4>
+          <p>Verwenden wir
+            Cookies aufgrund von Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;e)
+            (öffentliches Interesse oder in Ausübung öffentlicher Gewalt) oder
+            lit.&nbsp;f) DSGVO (berechtigter Interessen) haben Sie das Recht, aus
+            Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit
+            gegen die Verarbeitung der Sie betreffenden personenbezogenen Daten
+            Widerspruch einzulegen; dies gilt auch für ein auf diese Bestimmungen
+            gestütztes Profiling. Um Ihren Widerspruch auszuüben, senden Sie bitte
+            eine entsprechende E-Mail an den Webmaster der jeweiligen Webseite
+            (Kontaktdaten in der Fußzeile der Webseite – links neben dem
+            Aktualisierungsdatum), alternativ an den Datenschutzbeauftragten der
+            Technischen Universität Chemnitz oder löschen Sie die Cookies
+            selbständig in Ihrem Browser. Eine hilfreiche Anleitung zum Löschen von
+            Cookies in den verschiedenen Browsern erhalten Sie z. B. von der
+            Verbraucherzentrale NRW e. V. (<a class="linkextern"
+              href="https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/cookies-im-browser-einstellen-11996">https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/cookies-im-browser-einstellen-11996</a>).
+            Der Verantwortliche verarbeitet die Sie betreffenden personenbezogenen
+            Daten dann nicht mehr, es sei denn, er kann zwingende schutzwürdige
+            Gründe für die Verarbeitung nachweisen, die Ihre Interessen, Rechte und
+            Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung,
+            Ausübung oder Verteidigung von Rechtsansprüchen.</p>
+          <p>Werden die Sie
+            betreffenden personenbezogenen Daten verarbeitet, um Direktwerbung zu
+            betreiben, haben Sie das Recht, jederzeit Widerspruch gegen die
+            Verarbeitung der Sie betreffenden personenbezogenen Daten zum Zwecke
+            derartiger Werbung einzulegen; dies gilt auch für das Profiling, soweit
+            es mit solcher Direktwerbung in Verbindung steht. Widersprechen Sie der
+            Verarbeitung für Zwecke der Direktwerbung, so werden die Sie
+            betreffenden personenbezogenen Daten nicht mehr für diese Zwecke
+            verarbeitet.</p>
+          <p>Sie haben die Möglichkeit, im Zusammenhang mit der
+            Nutzung von Diensten der Informationsgesellschaft – ungeachtet der
+            Richtlinie 2002/58/EG – Ihr Widerspruchsrecht mittels automatisierter
+            Verfahren auszuüben, bei denen technische Spezifikationen verwendet
+            werden. Näheres hierzu lesen Sie sogleich unter „Allgemeine
+            Beseitigungsmöglichkeit“.</p>
+          <h4>c) Allgemeine Beseitigungsmöglichkeit</h4>
+          <p>Zusätzlich
+            können Sie in Ihrem Browser das Speichern von Cookies überwachen und
+            reglementieren, so dass Sie beispielsweise das automatische Löschen
+            aller Cookies am Sitzungsende (Schließen des Browsers) oder das
+            generelle Blockieren von Cookies jeglicher Art definieren können. Mit
+            dem Senden des „Do-Not-Track“-Flags („Nicht-folgen“-Wunsch) werden
+            keinerlei Profildaten auf Seiten erhoben, die ein lokales Tracking
+            durchführen. Diese Einstellungen finden grundsätzlich aber nur
+            browser-/gerätespezifisch Anwendung, so dass Sie diese für alle Ihre
+            Endgeräte vornehmen müssen. Bitte beachten Sie zudem, dass das
+            Blockieren jeglicher Cookies zum teilweisen Verlust des vollständigen
+            Funktionsumfanges unseres Webangebotes führen kann.</p>
+          <p>Zusätzlich
+            gibt es bei verschiedenen Dienstleistern die Möglichkeit, einen
+            generellen Widerspruch gegen den Einsatz von Cookies zu Marketingzwecken
+            im Internet einzulegen: <a class="linkextern"
+              href="http://www.aboutads.info/choices/">http://www.aboutads.info/choices/ (USA)</a> bzw. <a
+              class="linkextern" href="https://www.youronlinechoices.com/">https://www.youronlinechoices.com/ (EU)</a>.
+            Wir möchten ausdrücklich darauf hinweisen, dass ein solcher
+            Cookieeinsatz für nutzerbasierte Online-Werbung durch die Technische
+            Universität Chemnitz selbst nicht stattfindet, jedoch unter anderem für
+            untenstehende externe Webangebote nicht ausgeschlossen werden kann.</p>
+          <h3 class="intro-text">5. Verwendung von Cookies im Einzelnen</h3>
+          <p>Im Einzelnen werden zum Abrufen unseres Webangebotes u. a. die folgenden Cookies verwendet:</p>
+          <table class="zeile">
+            <tbody>
+              <tr>
+                <th>Cookie-Name</th>
+                <th>Kategorie</th>
+                <th>Gültig­keits­dauer</th>
+                <th>Erläuterung</th>
+              </tr>
+              <tr>
+                <td>csrftoken​_<em>[…]</em></td>
+                <td>Sicherheit</td>
+                <td>1 Jahr</td>
+                <td>Formular­schutz für Django-basierte Web­anwendung</td>
+              </tr>
+              <tr>
+                <td>_saml​_sp</td>
+                <td>Authenti­fizierung<br> <small>nur auf wtc.tu-chemnitz.de</small></td>
+                <td>10 Tage</td>
+                <td>SP-Kennung für Web-Trust-Center</td>
+              </tr>
+              <tr>
+                <td>_redirection​_state</td>
+                <td>Authenti­fizierung<br> <small>nur auf wtc.tu-chemnitz.de</small></td>
+                <td>100 Tage</td>
+                <td>Weiterleitungs­status für Web-Trust-Center</td>
+              </tr>
+              <tr>
+                <td>_saml​_idp</td>
+                <td>Authenti­fizierung<br> <small>nur auf wtc.tu-chemnitz.de</small></td>
+                <td>100 Tage</td>
+                <td>IdP-Kennung für Web-Trust-Center</td>
+              </tr>
+              <tr>
+                <td>sessionid​_<em>[…]</em></td>
+                <td>Anwendung</td>
+                <td>14 Tage</td>
+                <td>Sitzungs­kennung für Django-basierte Web­anwendung</td>
+              </tr>
+              <tr>
+                <td>tuc​_lang</td>
+                <td>Nutzer­präferenz</td>
+                <td>14 Tage</td>
+                <td>gewünschte Dokument­sprache – wird gesetzt, wenn auf Webseite Sprach­wechsel gewählt wird</td>
+              </tr>
+              <tr>
+                <td>tuc​_accepted​_search</td>
+                <td>Nutzer­präferenz für externe Such­maschine</td>
+                <td>dauerhaft</td>
+                <td>Speicherung Opt-In für die externe Such­maschine</td>
+              </tr>
+              <tr>
+                <td>tuc​_accepted​_<em>[…]</em></td>
+                <td>Nutzer­präferenz</td>
+                <td>7 Tage</td>
+                <td>Speicherung Opt-In für Einbindung externer Web­angebote</td>
+              </tr>
+              <tr>
+                <td>_redirect​_user​_idp</td>
+                <td>Authenti­fizierung<br> <small>nur auf wtc.tu-chemnitz.de</small></td>
+                <td>Sitzung</td>
+                <td>IdP-Auswahl für Web-Trust-Center</td>
+              </tr>
+              <tr>
+                <td>_shibsession​_<em>[…]</em></td>
+                <td>Authenti­fizierung</td>
+                <td>Sitzung</td>
+                <td>Sitzungs­kennung nach Anmeldung mit Single Sign On (Web-Trust-Center)</td>
+              </tr>
+              <tr>
+                <td>PHPSESSID</td>
+                <td>Anwendung</td>
+                <td>Sitzung</td>
+                <td>Sitzungs­kennung für PHP-basierte Web­anwendung</td>
+              </tr>
+              <tr>
+                <td>Shib​Auth​Token</td>
+                <td>Authenti­fizierung<br> <small>nur auf wtc.tu-chemnitz.de</small></td>
+                <td>Sitzung</td>
+                <td>Authenti­fizierungs­kennung beim IdP für Web-Trust-Center</td>
+              </tr>
+              <tr>
+                <td>Shib​Session​ID</td>
+                <td>Authenti­fizierung<br> <small>nur auf wtc.tu-chemnitz.de</small></td>
+                <td>Sitzung</td>
+                <td>Sitzungs­kennung beim IdP für Web-Trust-Center</td>
+              </tr>
+              <tr>
+                <td>WTC_​AUTHENTI​CATED und WTC_​SESSION</td>
+                <td>Authenti­fizierung</td>
+                <td>Sitzung</td>
+                <td>Login-Kennung eines authenti­fizierten Nutzers</td>
+              </tr>
+            </tbody>
+          </table>
+          <h2 id="ix">IX. Nutzung von externen Webangeboten</h2>
+          <h3 class="intro-text">1. Beschreibung und Umfang der Datenverarbeitung</h3>
+          <h4>a) Social Media</h4>
+          <p>Kommunikation
+            verändert sich; und mit ihr verändern sich auch die Kommunikationswege
+            und -möglichkeiten, Zielgruppen zu erreichen. Seit einigen Jahren hat es
+            sich die Technische Universität Chemnitz daher zur Aufgabe gemacht,
+            interne und externe Zielgruppen wie Studierende, Mitarbeiterinnen und
+            Mitarbeiter, Angehörige, Alumni und Alumnae, Studieninteressierte und
+            Interessierte an Wissenschaft, Forschung, Campus- und
+            Hochschulentwicklung auch über Soziale Medien (Social Media) zu
+            erreichen und zu informieren.</p>
+          <h4>b) Nutzerfreundliche Websitegestaltung</h4>
+          <p>Ferner
+            bieten wir auf unserer Website die Suchdienste Duck Duck Go, Ecosia,
+            Google sowie Startpage.com zum Durchsuchen unserer Webangebote an. Mit
+            deren Verwendung gewährleisten wir eine größtmöglich strukturierte und
+            umfassende Suche im Sinne der Nutzer- und Bedienerfreundlichkeit unserer
+            Website, die mittels einer eigenständigen Suche derzeit nicht
+            verhältnismäßig gewährleistet werden könnte. Wir sind jedoch auch
+            weiterhin bemüht, in Zukunft vergleichbare Alternativsuchen zu finden
+            und Ihnen anbieten zu können.</p>
+          <p>Ebenso binden wir auf unserer
+            Website verschiedene externe Kartendienste (Google Maps und
+            OpenStreetMap) ein, u. a. um die Wegbeschreibung (inkl. Routenplanung)
+            zur Kontaktaufnahme möglichst nutzer- und bedienerfreundlich zu
+            gestalten. Hierfür stehen derzeit unter Beachtung eines
+            verhältnismäßigen Aufwandes leider keine vergleichbaren Angebote zur
+            Verfügung, wobei auch dies von uns fortlaufend evaluiert und neu
+            bewertet wird.</p>
+          <p>Über das Studentenwerk Chemnitz-Zwickau können
+            auf unserer Webseite direkt Abbildungen zu Speiseplänen der
+            unterschiedlichen Standorte eingebunden werden.</p>
+          <h4>c) Einbindung multimedialer Inhalte – Videocampus Sachsen</h4>
+          <p>Für die Einbindung multimedialer Inhalte (speziell Videos) wird die Plattform Videocampus Sachsen (<a
+              class="linkextern" href="https://videocampus.sachsen.de/">https://videocampus.sachsen.de/</a>)
+            genutzt. Diese Plattform wird von der BPS Bildungsportal Sachsen GmbH
+            im Rahmen eines mit der TU Chemnitz abgeschlossenen
+            Auftragsverarbeitungsvertrages nach Art.&nbsp;28 DSGVO betrieben, so
+            dass keine Datenübermittlung an Dritte im datenschutzrechtlichen Sinne
+            stattfindet.</p>
+          <h4>d) Externe Datenverarbeitungsvorgänge</h4>
+          <p>Im
+            Zusammenhang Ihres Besuches unserer externen Web-/Social-Media-Angebote
+            werden verschiedene personenbezogene Daten von uns, aber primär auch von
+            den externen Anbietern verarbeitet. Nähere Informationen hierzu können
+            Sie den Datenschutzbestimmungen der jeweiligen Anbieter entnehmen:</p>
+          <ul>
+            <li>BPS Bildungsportal Sachsen GmbH (Bahnhofstraße 6, 09111 Chemnitz): <a class="linkextern"
+                href="https://www.bps-system.de/datenschutz/">https://www.bps-system.de/datenschutz/</a>;</li>
+            <li>Deezer (Deezer Limited Company, 12 rue d’Athènes 75009 Paris, Frankreich): <a class="linkextern"
+                href="https://www.deezer.com/legal/personal-datas">https://www.deezer.com/legal/personal-datas</a>;</li>
+            <li>Duck Duck Go (Duck Duck Go Inc., 190 Country Lane Phoenixville, PA 19460 United States): <a
+                class="linkextern" href="https://duckduckgo.com/privacy">https://duckduckgo.com/privacy</a>;</li>
+            <li>Ecosia (Ecosia GmbH, Gerichtstraße 23, 13347 Berlin): <a class="linkextern"
+                href="https://info.ecosia.org/privacy">https://info.ecosia.org/privacy</a>;</li>
+            <li>Facebook (Facebook Ireland Limited, 4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Irland): <a
+                class="linkextern"
+                href="https://www.facebook.com/about/privacy/">https://www.facebook.com/about/privacy/</a>;</li>
+            <li>Google (Maps)/YouTube (Google, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA): <a
+                class="linkextern" href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
+              bzw. <a class="linkextern"
+                href="https://www.youtube.com/t/privacy_guidelines">https://www.youtube.com/t/privacy_guidelines</a>;
+            </li>
+            <li>Instagram (Instagram Inc., 1601 Willow Road, Menlo Park, CA, 94025, USA): <a class="linkextern"
+                href="https://privacycenter.instagram.com/policy/">https://privacycenter.instagram.com/policy/</a>;</li>
+            <li>iTunes, Apple Podcast (Apple Inc., One Apple Park Way, Cupertino, California, USA, 95014): <a
+                class="linkextern"
+                href="https://www.apple.com/legal/privacy/de-ww/">https://www.apple.com/legal/privacy/de-ww/</a>;</li>
+            <li>LinkedIn (LinkedIn Ireland Unlimited Company Wilton Place, Dublin 2, Irland): <a class="linkextern"
+                href="https://www.linkedin.com/legal/privacy-policy">https://www.linkedin.com/legal/privacy-policy</a>;
+            </li>
+            <li>OpenStreetMap (Openstreetmap Foundation, St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS,
+              United Kingdom): <a class="linkextern"
+                href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">https://wiki.osmfoundation.org/wiki/Privacy_Policy</a>;
+            </li>
+            <li>Spotify (Spotify AB, Regeringsgatan 19, 11153 Stockholm, Schweden): <a class="linkextern"
+                href="https://www.spotify.com/de/legal/privacy-policy/plain/">https://www.spotify.com/de/legal/privacy-policy/plain/</a>
+              und <a class="linkextern"
+                href="https://www.spotify.com/de/legal/cookies-policy/plain/">https://www.spotify.com/de/legal/cookies-policy/plain/</a>
+              sowie <a class="linkextern"
+                href="https://www.spotify.com/de/privacy">https://www.spotify.com/de/privacy</a>;</li>
+            <li>Startpage.com (Startpage B. V., Wilhelmina van Pruisenweg 104, 2595 AN Den Haag, The Netherlands): <a
+                class="linkextern"
+                href="https://www.startpage.com/en/search/privacy-policy.html">https://www.startpage.com/en/search/privacy-policy.html</a>;
+            </li>
+            <li>Studentenwerk Chemnitz-Zwickau, (Studentenwerk Chemnitz-Zwickau, Thüringer Weg 3, 09126 Chemnitz,
+              Deutschland): <a class="linkextern"
+                href="https://www.swcz.de/datenschutz/">https://www.swcz.de/datenschutz</a>;</li>
+            <li>StudyCheck (OAK – Online Akademie GmbH, Zollstockgürtel 63, 50969 Köln): <a class="linkextern"
+                href="https://www.studycheck.de/datenschutz">https://www.studycheck.de/datenschutz</a>.</li>
+            <li>Twitter (Twitter Inc., 1355 Market Street, Suite 900, San Francisco, CA 94103, USA): <a
+                class="linkextern" href="https://twitter.com/de/privacy">https://twitter.com/de/privacy</a>;</li>
+            <li>Wakelet (Wakelet Limited, 76 Quay Street, Manchester, M3 4PR, United Kingdom): <a class="linkextern"
+                href="https://wakelet.com/privacy.html">https://wakelet.com/privacy.html</a>;</li>
+            <li>Xing (XING AG, Dammtorstraße 29–32, 20354 Hamburg, Deutschland): <a class="linkextern"
+                href="https://privacy.xing.com/de/datenschutzerklaerung">https://privacy.xing.com/de/datenschutzerklaerung</a>.
+            </li>
+          </ul>
+          <h3 class="intro-text">2. Rechtsgrundlage für die Datenverarbeitung</h3>
+          <h4>a) Social Media</h4>
+          <p>Zur
+            Presse- und Öffentlichkeitsarbeit der Technischen Universität Chemnitz
+            gehört es, möglichst viele Zielgruppen passgenau zu erreichen, so dass
+            die Nutzung verschiedener Kommunikationswege und -möglichkeiten und
+            insbesondere auch neuerer Kommunikationskanäle (Social Media)
+            unabdingbar ist. Genau hierin liegen auch unsere berechtigten
+            Interessen, um Ihre personenbezogenen Daten in diesem Zusammenhang
+            verarbeiten zu dürfen, Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f)
+            DSGVO.</p>
+          <p>Die Plattform Videocampus Sachsen dient der
+            ressourcenschonenden und barrierearmen Einbindung von Videoinhalten;
+            darin liegt unser berechtigtes Interesse zur Verarbeitung Ihrer
+            personenbezogenen Daten nach Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+            lit.&nbsp;f) DSGVO.</p>
+          <h4>b) Einwilligungserklärung</h4>
+          <p>Im Falle
+            dessen, dass Sie zuvor gegenüber uns oder einem der o. g. externen
+            Anbieter eine Einwilligung in die Datenverarbeitung erklären mussten,
+            z. B. mittels vorheriger Zustimmung zu einem Webtracking durch
+            Bestätigung eines Popups oder bei Weiterleitung auf unsere externen
+            Suchanbieter oder Kartendienste, erfolgt die Datenverarbeitung auf
+            Grundlage von Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a) DSGVO,
+            namentlich aufgrund Ihrer Einwilligung.</p>
+          <h3 class="intro-text">3. Zweck der Datenverarbeitung</h3>
+          <h4>a) Social Media</h4>
+          <p>Die
+            Verarbeitung der personenbezogenen Daten aus der Kommunikation über
+            externe Web-/Social-Media-Angebote dient uns allein zur Bearbeitung
+            Ihrer Kontaktaufnahme zur Technischen Universität Chemnitz. Regelmäßig
+            liegt hierin unabhängig von einer erteilten Einwilligung auch ein
+            berechtigtes Interesse an der Verarbeitung der Daten im Sinne von
+            Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO. Eine proaktive
+            Kontaktaufnahme unsererseits über Social Media erfolgt in der Regel
+            nicht. Ausnahmen können Nachfragen unsererseits zu Kommentaren unter
+            Beiträgen bzw. deren Beantwortung oder die Bitte um Feedback sein.</p>
+          <p>Darüber
+            hinausgehend werden Ihre personenbezogenen Daten in der Regel von den
+            o. g. externen Anbietern auch für Marktforschungszwecke und
+            Werbeangebote verarbeitet. Regelmäßig verarbeiten die o. g. externen
+            Anbieter personenbezogene Daten, indem Ihr Verhalten als Nutzer der
+            Angebote beobachtet wird. Mit anderen Worten werden in einer Vielzahl
+            von Fällen Ihre Internetaktivitäten bei der Nutzung nachvollzogen, um
+            nachfolgend die gewonnenen Daten mittels verschiedenster Techniken so zu
+            verarbeiten, dass dadurch von Ihnen ein Nutzerprofil erstellt werden
+            kann. Dieses wiederum bildet regelmäßig die Grundlage für Sie
+            betreffende zukünftige Entscheidungen oder wird dazu genutzt, anhand
+            dessen Ihre persönlichen Vorlieben, Verhaltensweisen oder
+            Gepflogenheiten zu analysieren oder vorhersagen zu können, vgl. 24.
+            Erwägungsgrund der DSGVO. Die gewonnenen Ergebnisse können dann
+            beispielsweise – auch von der Technischen Universität Chemnitz – dazu
+            eingesetzt werden, Ihnen individualisierte Online-Werbeanzeigen zu
+            präsentieren, in Abhängigkeit von den ermittelten bzw. vorhergesagten
+            persönlichen Interessen. Darüber hinausgehend kann nicht ausgeschlossen
+            werden, dass durch die o. g. externen Anbieter weitere Daten über die
+            verwendeten Geräte gespeichert und verarbeitet werden, insbesondere wenn
+            Sie im Rahmen der jeweiligen (Social-Media-)Plattform einen Account
+            betreiben und als registrierter Nutzer eingeloggt sind. Details hierzu
+            können Sie den oben verlinkten Datenschutzbestimmungen der externen
+            Anbieter entnehmen.</p>
+          <h4>b) Nutzerfreundliche Websitegestaltung</h4>
+          <p>Die
+            Datenverarbeitung im Zusammenhang mit der Einbindung der externen
+            Suchanbieter/Kartendienste auf unserer Website hat ausschließlich den
+            Zweck, Ihnen die Durchsuchbarkeit unserer Webangebote sowie die Weg- und
+            Routenplanung so effizient und nutzerfreundlich wie möglich zu
+            gestalten. Regelmäßig liegt hierin unabhängig von einer erteilten
+            Einwilligung auch ein berechtigtes Interesse an der Verarbeitung der
+            Daten im Sinne von Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO.</p>
+          <h4>c) Einbindung multimedialer Inhalte – Videocampus Sachsen</h4>
+          <p>Ein
+            berechtigtes Interesse an der Verarbeitung von Daten im Sinne von
+            Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;f) DSGVO liegt auch beim
+            Abruf von Video- und Webinhalten von der Plattform Videocampus Sachsen
+            vor.</p>
+          <h4>d) Gemeinsame Verantwortlichkeit</h4>
+          <p>Verantwortlich
+            für die dahingehende Datenverarbeitung im Sinne der DSGVO und anderer
+            nationaler Datenschutzgesetze der Mitgliedsstaaten der Europäischen
+            Union sowie sonstiger datenschutzrechtlicher Bestimmungen ist damit in
+            diesem Falle primär der externe Dienstanbieter. Detaillierte
+            Informationen zu den Zwecken der Datenverarbeitungen durch die o. g.
+            externen Anbieter entnehmen Sie deshalb bitte den o. g. Verlinkungen auf
+            die Datenschutzerklärungen der externen Anbieter.</p>
+          <h3 class="intro-text">4. Empfänger&nbsp;/ Kategorien von Empfängern</h3>
+          <p>Die
+            Verarbeitung der personenbezogenen Daten erfolgt im Zusammenhang mit
+            der Nutzung von externen Webangeboten (u. a. Social Media, Suchdienste
+            etc.) grundsätzlich nur durch die nachfolgend genannten nat./jur.
+            Personen: Technische Universität Chemnitz, insbes. Mitarbeitende des
+            Universitätsrechenzentrums sowie der Pressestelle und
+            Crossmedia-Redaktion. In Abhängigkeit des von Ihnen gewählten/genutzten
+            externen Angebotes erfolgt zudem eine Verarbeitung Ihrer
+            personenbezogenen Daten durch die o. g. externen Anbieter.</p>
+          <p>Eine
+            Weitergabe der personenbezogenen Daten durch uns an andere – hier nicht
+            benannte – Dritte erfolgt nicht, ebenso wenig wie eine Übermittlung an
+            ein anderes EU-Land bzw. an ein Drittland oder an eine internationale
+            Organisation, sofern nicht nachfolgend etwas Abweichendes bezeichnet.</p>
+          <h3 id="ix_Drittland" class="intro-text">5. Übermittlung an ein Drittland</h3>
+          <p>Die
+            Übermittlung personenbezogener Daten an ein Drittland oder eine
+            internationale Organisation darf nur vorgenommen werden, wenn unter
+            anderem die Europäische Kommission beschlossen hat, dass das betreffende
+            Drittland, ein Gebiet oder ein oder mehrere spezifische Sektoren in
+            diesem Drittland oder die betreffende internationale Organisation ein
+            angemessenes Schutzniveau bietet. Eine solche Datenübermittlung bedarf
+            in diesem Falle keiner besonderen Genehmigung. In Bezug auf die oben
+            genannten Unternehmen wird derzeit ein angemessenes Schutzniveau
+            aufgrund des US-EU Privacy Shields sichergestellt. Danach wird ein
+            solches Schutzniveau bei allen Unternehmen zunächst vermutet, die sich
+            nach den Vorgaben des US-EU Privacy Shields zertifizieren haben lassen:</p>
+          <ul>
+            <li>Facebook Ireland Limited (USA, Kalifornien, San Jose): <a class="linkextern"
+                href="https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&amp;status=Active#participation">https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&amp;status=Active#participation</a>;
+            </li>
+            <li>Google Ireland Limited (USA, Kalifornien, Mountain View): <a class="linkextern"
+                href="https://www.privacyshield.gov/participant?id=a2zt000000001L5AAI&amp;status=Active#participation">https://www.privacyshield.gov/participant?id=a2zt000000001L5AAI&amp;status=Active#participation</a>;
+            </li>
+            <li>Instagram Inc.&nbsp;/ Facebook Inc. (USA, Kalifornien, San Jose): <a class="linkextern"
+                href="https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&amp;status=Active#participation">https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&amp;status=Active#participation</a>;
+            </li>
+            <li>LinkedIn Corporation (USA, Kalifornien, Sunnyvale): <a class="linkextern"
+                href="https://www.privacyshield.gov/participant?id=a2zt0000000L0UZAA0&amp;status=Active">https://www.privacyshield.gov/participant?id=a2zt0000000L0UZAA0&amp;status=Active</a>;
+            </li>
+            <li>Twitter International Company (USA, Kalifornien, San Francisco): <a class="linkextern"
+                href="https://www.privacyshield.gov/participant?id=a2zt0000000TORzAAO&amp;status=Active#participation">https://www.privacyshield.gov/participant?id=a2zt0000000TORzAAO&amp;status=Active#participation</a>.
+            </li>
+          </ul>
+          <p>Betreffend
+            die Übermittlung personenbezogener Daten nach Großbritannien
+            (Openstreetmap Foundation, St John’s Innovation Centre, Cowley Road,
+            Cambridge, CB4 0WS, United Kingdom sowie Wakelet Limited 76 Quay Street,
+            Manchester, M3 4PR, United Kingdom) hat die Kommission beschlossen,
+            dass das betreffende Drittland ein angemessenes Schutzniveau bietet
+            (Angemessenheitsbeschluss: <a class="linkextern"
+              href="https://commission.europa.eu/system/files/2021-06/decision_on_the_adequate_protection_of_personal_data_by_the_united_kingdom_-_general_data_protection_regulation_en.pdf">https://commission.europa.eu/system/files/2021-06/decision_on_the_adequate_protection_of_personal_data_by_the_united_kingdom_-_general_data_protection_regulation_en.pdf</a>).
+          </p>
+          <p>Die
+            Voraussetzungen von Art.&nbsp;45 DSGVO (Datenübermittlung auf der
+            Grundlage eines Angemessenheitsbeschlusses) sind damit für die genannten
+            Übermittlungsvorgänge an ein Drittland gewahrt. Die Übermittlung
+            personenbezogener Daten an die o. g. externen Anbieter und damit an
+            Drittländer ist deshalb zulässig, da der Verantwortliche und der
+            Auftragsverarbeiter die in Art.&nbsp;44&nbsp;ff. DSGVO niedergelegten
+            Bedingungen und auch die sonstigen Bestimmungen der DSGVO einhalten.
+            Damit ist sichergestellt, dass das durch die DSGVO gewährleistete
+            Schutzniveau für natürliche Personen nicht untergraben wird.</p>
+          <p>Rein
+            vorsorglich weisen wir Sie aber darauf hin, dass eine Übermittlung
+            personenbezogener Daten an ein Drittland oder an eine internationale
+            Organisation aufgrund des US-EU Privacy Shields derzeit z. T. kritisch
+            gesehen wird. Gemäß Art.&nbsp;49 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a)
+            DSGVO ist eine Datenübermittlung dennoch – auch ohne Zertifizierung nach
+            den Vorgaben des US-EU Privacy Shields – zulässig, wenn Sie vorher
+            ausdrücklich in die vorgeschlagene Datenübermittlung eingewilligt haben,
+            nachdem Sie über die für Sie bestehenden möglichen Risiken derartiger
+            Datenübermittlungen ohne Vorliegen eines Angemessenheitsbeschlusses und
+            ohne geeignete Garantien unterrichtet worden sind. Diese Risiken
+            bestehen insbesondere darin, dass das betreffende Drittland, ein Gebiet
+            oder ein oder mehrere spezifische Sektoren in diesem Drittland oder die
+            betreffende internationale Organisation kein angemessenes
+            Datenschutzniveau bietet. Für Sie nachteilige Auswirkungen kann dies
+            insbesondere in den nachfolgend genannten Punkten haben:</p>
+          <ul class="quad">
+            <li>
+              <p>die
+                Rechtsstaatlichkeit, die Achtung der Menschenrechte und
+                Grundfreiheiten, die in dem betreffenden Land bzw. bei der betreffenden
+                internationalen Organisation geltenden einschlägigen Rechtsvorschriften
+                sowohl allgemeiner als auch sektoraler Art – auch in Bezug auf
+                öffentliche Sicherheit, Verteidigung, nationale Sicherheit und
+                Strafrecht sowie Zugang der Behörden zu personenbezogenen Daten – sowie
+                die Anwendung dieser Rechtsvorschriften, Datenschutzvorschriften,
+                Berufsregeln und Sicherheitsvorschriften einschließlich der
+                Vorschriften für die Weiterübermittlung personenbezogener Daten an ein
+                anderes Drittland bzw. eine andere internationale Organisation, die
+                Rechtsprechung sowie wirksame und durchsetzbare Rechte der betroffenen
+                Person und wirksame verwaltungsrechtliche und gerichtliche
+                Rechtsbehelfe für betroffene Personen, deren personenbezogene Daten
+                übermittelt werden,</p>
+            </li>
+            <li>
+              <p>die Existenz und die wirksame
+                Funktionsweise einer oder mehrerer unabhängiger Aufsichtsbehörden in
+                dem betreffenden Drittland oder denen eine internationale Organisation
+                untersteht und die für die Einhaltung und Durchsetzung der
+                Datenschutzvorschriften, einschließlich angemessener
+                Durchsetzungsbefugnisse, für die Unterstützung und Beratung der
+                betroffenen Personen bei der Ausübung ihrer Rechte und für die
+                Zusammenarbeit mit den Aufsichtsbehörden der Mitgliedstaaten zuständig
+                sind, und</p>
+            </li>
+            <li>
+              <p>die von dem betreffenden Drittland bzw. der
+                betreffenden internationalen Organisation eingegangenen internationalen
+                Verpflichtungen oder andere Verpflichtungen, die sich aus
+                rechtsverbindlichen Übereinkünften oder Instrumenten sowie aus der
+                Teilnahme des Drittlands oder der internationalen Organisation an
+                multilateralen oder regionalen Systemen insbesondere in Bezug auf den
+                Schutz personenbezogener Daten ergeben.</p>
+            </li>
+          </ul>
+          <h3 class="intro-text">6. Dauer der Speicherung</h3>
+          <p>Personenbezogene
+            Daten, die von uns in diesem Zusammenhang verarbeitet werden, werden
+            gelöscht, sobald sie für die Erreichung der o. g. Zwecke ihrer Erhebung
+            nicht mehr erforderlich sind. Näheres zur Datenlöschung bei den o. g.
+            externen Anbietern können Sie wiederum den oben verlinkten
+            Datenschutzerklärungen der externen Anbieter entnehmen.</p>
+          <h3 class="intro-text">7. Widerspruchs-/Widerrufs- und Beseitigungsmöglichkeit</h3>
+          <p>Eine
+            im Zusammenhang mit der Nutzung von externen Webangeboten
+            gegebenenfalls erteilte Einwilligung ist freiwillig, d. h. frei von
+            Zwang und Druck, hat folglich keinerlei Relevanz für Ihre Teilnahme an
+            Angeboten der TUC, und kann jederzeit insgesamt oder getrennt und ohne
+            unangemessene Nachteile mit Wirkung für die Zukunft widerrufen werden.
+            Um Ihren Widerruf betreffend der von der Technischen Universität
+            Chemnitz genutzten Social-Media-Kanälen auszuüben, senden Sie uns bitte
+            eine E-Mail an pressestelle@tu-chemnitz.de oder nutzen Sie die
+            Cookie-Übersicht unter <a
+              href="https://www.tu-chemnitz.de/tu/datenschutz_cookies.html">https://www.tu-chemnitz.de/tu/datenschutz_cookies.html</a>.
+            Bitte beachten Sie jedoch, dass durch den Widerruf der Einwilligung die
+            Rechtmäßigkeit der aufgrund der Einwilligung bis zum Widerruf erfolgten
+            Verarbeitung nicht berührt wird.</p>
+          <p>Werden Ihre personenbezogenen
+            Daten aufgrund von Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;e)
+            (öffentliches Interesse oder in Ausübung öffentlicher Gewalt) oder
+            lit.&nbsp;f) DSGVO (berechtigter Interessen) verarbeitet, haben Sie das
+            Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben,
+            jederzeit gegen die Verarbeitung der Sie betreffenden personenbezogenen
+            Daten Widerspruch einzulegen; dies gilt auch für ein auf diese
+            Bestimmungen gestütztes Profiling. Um Ihren Widerspruch in Bezug auf die
+            genutzten externen Anbieter auszuüben, folgen Sie bitte den nachfolgend
+            verlinkten Opt-Out-Möglichkeiten:</p>
+          <ul>
+            <li>Deezer (Deezer Limited Company, 12 rue d’Athènes 75009 Paris, Frankreich): <a class="linkextern"
+                href="https://www.deezer.com/legal/personal-datas">https://www.deezer.com/legal/personal-datas</a>;</li>
+            <li>Duck Duck Go (Duck Duck Go Inc., 190 Country Lane Phoenixville, PA 19460 United States): <a
+                class="linkextern" href="https://duckduckgo.com/privacy">https://duckduckgo.com/privacy</a>;</li>
+            <li>Ecosia (Ecosia GmbH, Gerichtstraße 23, 13347 Berlin): <a class="linkextern"
+                href="https://info.ecosia.org/privacy">https://info.ecosia.org/privacy</a>;</li>
+            <li>Facebook (Facebook Ireland Limited, 4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Irland): <a
+                class="linkextern"
+                href="https://www.facebook.com/about/privacy/">https://www.facebook.com/about/privacy/</a>;</li>
+            <li>Google (Maps)/YouTube (Google, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA): <a
+                class="linkextern" href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
+              bzw. <a class="linkextern"
+                href="https://www.youtube.com/t/privacy_guidelines">https://www.youtube.com/t/privacy_guidelines</a>;
+            </li>
+            <li>Instagram (Instagram Inc., 1601 Willow Road, Menlo Park, CA, 94025, USA): <a class="linkextern"
+                href="https://privacycenter.instagram.com/policy/">https://privacycenter.instagram.com/policy/</a>;</li>
+            <li>iTunes, Apple Podcast (Apple Inc., One Apple Park Way, Cupertino, California, USA, 95014): <a
+                class="linkextern"
+                href="https://www.apple.com/legal/privacy/de-ww/">https://www.apple.com/legal/privacy/de-ww/</a>;</li>
+            <li>LinkedIn (LinkedIn Ireland Unlimited Company Wilton Place, Dublin 2, Irland): <a class="linkextern"
+                href="https://www.linkedin.com/legal/privacy-policy">https://www.linkedin.com/legal/privacy-policy</a>;
+            </li>
+            <li>OpenStreetMap (Openstreetmap Foundation, St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS,
+              United Kingdom): <a class="linkextern"
+                href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">https://wiki.osmfoundation.org/wiki/Privacy_Policy</a>;
+            </li>
+            <li>Spotify (Spotify AB, Regeringsgatan 19, 11153 Stockholm, Schweden): <a class="linkextern"
+                href="https://www.spotify.com/de/legal/privacy-policy/plain/">https://www.spotify.com/de/legal/privacy-policy/plain/</a>
+              und <a class="linkextern"
+                href="https://www.spotify.com/de/legal/cookies-policy/plain/">https://www.spotify.com/de/legal/cookies-policy/plain/</a>
+              sowie <a class="linkextern"
+                href="https://www.spotify.com/de/privacy">https://www.spotify.com/de/privacy</a>;</li>
+            <li>Startpage.com (Startpage B. V., Wilhelmina van Pruisenweg 104, 2595 AN Den Haag, The Netherlands): <a
+                class="linkextern"
+                href="https://www.startpage.com/en/search/privacy-policy.html">https://www.startpage.com/en/search/privacy-policy.html</a>;
+            </li>
+            <li>Twitter (Twitter Inc., 1355 Market Street, Suite 900, San Francisco, CA 94103, USA): <a
+                class="linkextern" href="https://twitter.com/de/privacy">https://twitter.com/de/privacy</a>;</li>
+            <li>Wakelet (Wakelet Limited, 76 Quay Street, Manchester, M3 4PR, United Kingdom): <a class="linkextern"
+                href="https://wakelet.com/privacy.html">https://wakelet.com/privacy.html</a>;</li>
+            <li>Xing (XING AG, Dammtorstraße 29–32, 20354 Hamburg, Deutschland): <a class="linkextern"
+                href="https://privacy.xing.com/de/datenschutzerklaerung">https://privacy.xing.com/de/datenschutzerklaerung</a>.
+            </li>
+          </ul>
+          <p>Bitte
+            beachten Sie in diesem Zusammenhang auch die o. g. Hinweise zur
+            Widerspruchs-/Widerrufs- und Beseitigungsmöglichkeit in Bezug auf den
+            Einsatz von Cookies auf unserer Website bzw. auf den Angeboten der
+            genutzten externen Dienste.</p>
+          <h3 class="intro-text">8. Einbinden und Darstellen externer Inhalte auf unserer Website</h3>
+          <p>Auf
+            unseren Webseiten werden zum Teil externe Inhalte (z. B. Videos über
+            YouTube, Graphiken, Karten etc.) von o. g. Drittanbietern eingebunden
+            und dargestellt, u. a. von Facebook, Google, Twitter, YouTube, Xing etc.
+            Auch in diesem Zusammenhang ist uns der Schutz Ihrer Daten wichtig.
+            Deshalb erfolgt die Einbindung derartiger Dienste regelmäßig über die
+            nach dem aktuellen Stand der Technik datenschutzkonforme Lösung aus dem
+            c´t-Projekt Shariff (<a class="linkextern"
+              href="https://www.heise.de/ct/artikel/Shariff-Social-Media-Buttons-mit-Datenschutz-2467514.html">https://www.heise.de/ct/artikel/Shariff-Social-Media-Buttons-mit-Datenschutz-2467514.html</a>)
+            bzw. ähnlichen technischen Verfahrensweisen.</p>
+          <p>Damit
+            stellen wir sicher, dass beim Aufrufen unserer Website keinerlei
+            (personenbezogene) Daten an die externen Anbieter übertragen werden.
+            Andernfalls würde die Einbindung derartiger externer Inhalte direkt beim
+            Besuchen der Website zum Verbindungsaufbau mit dem externen Server
+            führen und damit auch zur Übermittlung Ihrer (personenbezogenen) Daten,
+            u. a. Ihrer IP-Adresse, Ihres verwendeten Browsertyps und Ihres
+            Betriebssystems, der Webseiten, von denen Ihr System auf die externen
+            eingebetteten Angebotsseiten gelangt, Ihrer Besuchszeit etc., an
+            denselben, so dass Ihre Aktivitäten im Internet vom externen Anbieter
+            protokolliert und für statistische oder Marketingzwecke nachverfolgt
+            werden können. Diese automatische und ohne Ihr Zutun im Hintergrund
+            hergestellte Verbindung zu den externen Servern wird durch die o. g.
+            Lösungen zunächst unterbunden. Sie können damit selbst im Rahmen einer
+            Einwilligung gem. Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a) DSGVO
+            entscheiden, ob Sie Daten an die externen Server, die sich
+            gegebenenfalls im außereuropäischen Ausland (z. B. USA, siehe oben)
+            befinden, übertragen. Eine einmal erteilte Einwilligung wird sodann –
+            wenn dies von Ihnen gewünscht und ausdrücklich angewählt wird – in einem
+            technisch erforderlichen Cookie für eine Laufzeit von sieben Tagen, bei
+            der Suchmaschinenauswahl unbefristet, gespeichert.</p>
+          <p>Erst indem
+            Sie aktiv, eigenverantwortlich und freiwillig, d. h. frei von Zwang und
+            Druck, auf den („Shariff“) Button zur Herstellung der Verbindung zum
+            externen Server klicken, übermitteln Sie (personenbezogene) Daten, u. a.
+            Ihre IP-Adresse, an den externen Server. Aus diesem Grunde haben wir
+            keinerlei Einfluss auf die erhobenen Daten und
+            Datenverarbeitungsvorgänge bei dem externen Serviceanbieter, so dass wir
+            auch keinerlei Auskunft über den Zweck und Umfang der Datenverarbeitung
+            oder der Speicherdauer/Löschung geben können. Auch an dieser Stelle
+            möchten wir Sie daher zunächst auf die o. g. Datenschutzerklärungen,
+            Widerspruchs-/Widerrufs- und Beseitigungsmöglichkeiten etc. der von uns
+            genutzten o. g. externen Anbieter verweisen.</p>
+          <p>Für die Einbindung
+            von Facebook (Facebook Ireland Limited, 4 Grand Canal Square, Grand
+            Canal Harbour, Dublin 2, Irland) verwenden wir sog. Facebook Social
+            Plug-Ins. Näheres zur Darstellung derartiger Plug-Ins können Sie unter
+            folgendem Link abrufen: <a class="linkextern"
+              href="https://developers.facebook.com/docs/plugins/">https://developers.facebook.com/docs/plugins/</a>.
+            Ein direkter Verbindungsaufbau mit dem Server von Facebook findet – wie
+            oben beschrieben – allerdings nicht statt, sondern verlangt Ihre
+            Einwilligung gemäß Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a) DSGVO.
+            Erst im Anschluss werden aufgrund der Einbindung des Plug-Ins sowie
+            einer gegebenenfalls durch Sie vorgenommenen Interaktion mit dem Plug-In
+            (z. B. Klicken, um einen Beitrag zu liken)
+            Informationen/personenbezogene Daten von Ihnen an Facebook übertragen,
+            dort weiterverarbeitet/gespeichert und – sofern Sie ein registrierter
+            und eingeloggter Facebook-Nutzer sind – auch mit Ihrem Facebook-Account
+            verbunden. Erteilen Sie Ihre Einwilligung im oben genannten Sinne,
+            obgleich Sie kein registrierter Facebook-Nutzer sind, werden dennoch
+            personenbezogene Daten an Facebook übertragen und u. a. dort Ihre
+            IP-Adresse verarbeitet/gespeichert. Nähere Informationen hierzu
+            entnehmen Sie bitte den oben verlinkten Datenschutzbestimmungen von
+            Facebook.</p>
+          <p>Um als registrierter Facebook-Nutzer die oben
+            beschriebene Datenübermittlung und Verknüpfung mit Ihrem
+            Facebook-Account zu vermeiden, loggen Sie sich bitte aus und löschen Sie
+            Ihre Cookies. Weitere Informationen hierzu entnehmen Sie bitte den
+            obigen Ausführungen zur Verwendung von Cookies sowie zu den vorhandenen
+            Widerrufs-/Widerspruchs und allgemeinen Beseitigungsmöglichkeiten.</p>
+          <p>Das
+            oben zur Einbindung von Facebook Gesagte betrifft im Übrigen in
+            entsprechender Form auch – nicht abschließend – die Einbindungen von
+            Inhalten von Google (Maps)/YouTube, Twitter, Instagram, Xing, LinkedIn,
+            Wakelet.</p>
+          <h3 class="intro-text">9. Gemeinsame Verantwortlichkeit, Art.&nbsp;26 DSGVO</h3>
+          <p>Es
+            soll an dieser Stelle ungeachtet der voranstehenden Ausführungen darauf
+            hingewiesen werden, dass der EuGH – das höchste europäische Gericht –
+            am 5. Juni 2018 die gemeinsame Verantwortung von Facebook und
+            Facebook-Fanpage-Betreibern für die Einhaltung des Datenschutzes
+            gegenüber den Nutzenden der Fanpage bejaht hat (Az.: C-210/16). Die
+            unabhängigen Datenschutzbehörden des Bundes und der Länder haben am 6.
+            Juni 2018 (<a class="linkextern"
+              href="https://www.saechsdsb.de/100-datenschutzkonferenzen/umlaufentschliessungen/575-die-zeit-der-verantwortungslosigkeit-ist-vorbei-eugh-bestaetigt-gemeinsame-verantwortung-von-facebook-und-fanpage-betreibern">https://www.saechsdsb.de/100-datenschutzkonferenzen/umlaufentschliessungen/575-die-zeit-der-verantwortungslosigkeit-ist-vorbei-eugh-bestaetigt-gemeinsame-verantwortung-von-facebook-und-fanpage-betreibern</a>)
+            deshalb darauf hingewiesen, „dass nach dem Urteil des EuGH dringender
+            Handlungsbedarf für die Betreiber von Fanpages besteht“, ohne diesen
+            Handlungsbedarf allerdings weiter, beispielsweise im Hinblick auf das
+            sofortige Abschalten bestehender Facebook-Fanpages oder das
+            Ergänzen/Vorschalten einer eigenen/gesonderten Datenschutzerklärung, zu
+            konkretisieren. Dies ist am 5. September 2018 im Beschluss der DSK zu
+            Facebook-Fanpages (<a class="linkextern"
+              href="https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/2018/2018-DSK-Facebook_Fanpages.pdf">https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/2018/2018-DSK-Facebook_Fanpages.pdf</a>)
+            geschehen, der im Ergebnis acht Prüfkriterien einführt, die beim
+            Betreiben einer Facebook-Fanpage beachtet werden müssen und auf die
+            nachfolgend aus Transparenzgründen kurz eingegangen werden soll, auch
+            wenn in einer neueren Positionierung der DSK vom 1. April 2019 (<a class="linkextern"
+              href="https://www.datenschutzkonferenz-online.de/media/dskb/20190405_positionierung_facebook_fanpages.pdf">https://www.datenschutzkonferenz-online.de/media/dskb/20190405_positionierung_facebook_fanpages.pdf</a>)
+            ein datenschutzkonformes Betreiben einer Facebook-Fanpage erneut
+            kritisch gesehen wurde und das Bundesverwaltungsgericht mit Urteil vom
+            11. September 2019 (BVerwG&nbsp;6 C&nbsp;15.18) bestätigt hat, dass eine
+            aufsichtsbehördliche „Deaktivierungsanordnung ein verhältnismäßiges
+            Mittel“ darstellt, wenn „sich die bei Aufruf der Fanpage ablaufenden
+            Datenverarbeitungen als rechtswidrig“ erweisen (<a class="linkextern"
+              href="https://www.bverwg.de/pm/2019/62">https://www.bverwg.de/pm/2019/62</a>):</p>
+          <ul class="quad">
+            <li>
+              <p>Durch
+                die Seiten-Insights-Ergänzung von Facebook wurde festgelegt, in
+                welcher Art und Weise welche Verpflichtungen aus der DSGVO erfüllt
+                werden, Art.&nbsp;26 Abs.&nbsp;1 DSGVO.</p>
+            </li>
+            <li>
+              <p>Die
+                Seiten-Insights-Ergänzung stellt grundsätzlich eine wirksame Grundlage
+                in Bezug auf die Informationspflichten nach Art.&nbsp;13 und 14 DSGVO
+                dar, auch wenn Art.&nbsp;14 DSGVO dort nicht explizit erwähnt wird,
+                insoweit aber nur von „u. a.“ – d. h. von einer beispielhaften –
+                Aufzählung gesprochen wird. Problematischer ist dagegen, dass diese
+                Verpflichtungen etc. nur für die Verarbeitung von Insights-Daten
+                übernommen werden, im Übrigen also weiterhin eine gewisse
+                Rechtsunsicherheit vorhanden sein dürfte, wie sich die
+                Verantwortlichkeiten im Übrigen verteilen lassen.</p>
+            </li>
+            <li>
+              <p>Die Vereinbarung wird betroffenen Personen online zur Verfügung gestellt: <a class="linkextern"
+                  href="https://www.facebook.com/legal/terms/page_controller_addendum">https://www.facebook.com/legal/terms/page_controller_addendum</a>.
+              </p>
+            </li>
+            <li>
+              <p>Von
+                Seiten des neben Facebook agierenden Verantwortlichen (z. B.
+                Technische Universität Chemnitz) kann allerdings derzeit aufgrund der
+                Seiten-Insights-Ergänzung nicht sichergestellt werden, dass die
+                Betroffenenrechte durch Facebook erfüllt werden. Konkrete Angaben
+                hierzu sind in der Seiten-Insights-Ergänzung nicht vorhanden.</p>
+            </li>
+            <li>
+              <p>Wir
+                haben für unsere Facebook-Fanpage im Rahmen einer
+                Datenschutzfolgenabschätzung (Art.&nbsp;35 DSGVO) u. a. geklärt, ob
+                eine hinreichende Rechtsgrundlage für die Verarbeitung von
+                Insights-Daten vorhanden ist und eine eigene Datenschutzerklärung für
+                das Betreiben der Facebook-Fanpage zur Verfügung gestellt.</p>
+            </li>
+            <li>
+              <p>Facebook
+                selbst klärt in seiner Datenschutzerklärung grundsätzlich umfassend
+                auf, welche personenbezogenen Daten, insbesondere über Cookies,
+                IP-Adressen etc., gespeichert werden. Ob dies vollständig ist und ob
+                die Angaben richtig sind, kann allerdings nicht nachgeprüft werden.
+                Dass auch Nicht-Facebook-Nutzer „unbemerkt“ registriert werden, ist
+                datenschutzrechtlich allerdings bedenklich, weshalb nochmals
+                ausdrücklich auf o. g. Information hingewiesen werden soll.</p>
+            </li>
+            <li>
+              <p>Die
+                konkreten Verwendungszwecke der einzelnen Facebook-Cookies kann nur
+                z. T. geklärt und nachgewiesen werden, da Facebook selbst hierüber nur
+                begrenzt Auskunft gibt.</p>
+            </li>
+            <li>
+              <p>Auch wenn in der
+                Seiten-Insights-Ergänzung eine Vereinbarung i. S. d. Art.&nbsp;26 DSGVO
+                gesehen werden kann, bleiben die Vereinbarungen zur Erfüllung der
+                Verpflichtungen leider derzeit sehr unbestimmt, da diese nur
+                vollumfänglich auf Facebook übertragen werden.</p>
+            </li>
+            <li>
+              <p>Die
+                LinkedIn Corporation bzw. LinkedIn Ireland Unlimited Company stellt vor
+                dem Hintergrund der EuGH-Rechtsprechung ein „Page Insights Joint
+                Controller Addendum“ (<a class="linkextern"
+                  href="https://legal.linkedin.com/pages-joint-controller-addendum">https://legal.linkedin.com/pages-joint-controller-addendum</a>)
+                zur Verfügung.</p>
+            </li>
+          </ul>
+          <p>Wir
+            weisen Sie deshalb darauf hin, dass wir die untenstehenden Rechte der
+            betroffenen Personen möglicherweise ohne Unterstützung der o. g.
+            externen Anbieter nicht bzw. nicht vollständig erfüllen können. Wie
+            bereits ausgeführt, erfolgt die Datenverarbeitung größtenteils
+            ausschließlich in der Verantwortung der externen Anbieter, so dass auch
+            nur diese Zugriff auf die entsprechenden Informationen und
+            personenbezogenen Daten haben. Wir empfehlen Ihnen daher, sofern
+            derartige personenbezogene Daten betroffen sind, Ihre Rechte aus den
+            datenschutzrechtlichen Bestimmungen direkt bei den o. g. externen
+            Anbietern geltend zu machen. Ungeachtet dessen und der Einzelheiten der
+            Vereinbarung gemäß Art.&nbsp;26 Abs.&nbsp;1 DSGVO sind wir uns darüber
+            bewusst, dass Sie als betroffene Person auch das Recht haben, Ihre
+            Rechte bei und gegenüber jedem einzelnen der Verantwortlichen geltend zu
+            machen, so dass Sie sich selbstverständlich auch jederzeit an uns
+            wenden können.</p>
+          <h2 id="x">X. Authentifizierung und Autorisierung (Web-Trust-Center) - Single Sign On (SSO)</h2>
+          <h3 class="intro-text">1. Beschreibung, Umfang und Zweck der Datenverarbeitung</h3>
+          <p>Als
+            zentrale Authentifizierungsplattform setzt die TU Chemnitz einen
+            eigenen Identity Provider (IdP) ein. Dieser autorisiert und
+            authentifiziert verschlüsselt über das SAML-Protokoll (Security
+            Assertion Markup Language) gegenüber bekannten lokalen Diensten
+            (Diensteanbieter&nbsp;/ Service Provider) – Webserver und
+            Web-Applikationen (Identitäts- und Zugangskontrolle). Die Menge der
+            beteiligten Systeme wird als Web-Trust-Center bezeichnet. Sie müssen
+            sich darin nur einmal lokal mit Ihrem URZ-Nutzerkürzel und Ihrem
+            Passwort anmelden und können dann zugriffsbeschränkte Inhalte aufrufen
+            bzw. webbasierte Anwendungen oder sonstige Diensteanbieter nutzen
+            („Single Sign On“).</p>
+          <p>Die Authentifizierung und anschließende
+            Autorisierung samt Attributübermittlung erfolgt ausschließlich zur
+            Ermöglichung des Zugriffs auf nicht öffentliche Inhalte sowie zur
+            Bereitstellung von webbasierten, personalisierten Diensten.</p>
+          <p>Der
+            IdP kann – durch die Teilnahme an Föderationen (Föderiertes
+            Identitätsmanagement) – auch zur Authentifizierung und Autorisierung von
+            betroffenen Personen der TU Chemnitz für nationale (<a class="linkextern"
+              href="https://www.aai.dfn.de/">DFN-AAI</a>) und internationale (<a class="linkextern"
+              href="https://edugain.org/">eduGAIN</a>)
+            Webdienste genutzt werden. Die Infrastruktur für die Authentifizierung
+            und Autorisierung im Rahmen der DFN-AAI wird vom Verein zur Förderung
+            eines Deutschen Forschungsnetzes (DFN) als Vertrauens- und
+            Vermittlungsstelle technisch sowie vertragsrechtlich verwaltet und
+            softwareseitig mittels SAML-konformer Software realisiert. Weitere
+            Informationen zum Datenschutz im Rahmen der DFN-AAI finden Sie auf der
+            Webseite des DFN unter <a class="linkextern"
+              href="https://doku.tid.dfn.de/de:aai:dataprotection">https://doku.tid.dfn.de/de:aai:dataprotection</a>.
+            Damit wird ermöglicht, sich als Mitglied bzw. Angehöriger der TU
+            Chemnitz gegenüber anderen teilnehmenden Einrichtungen (bspw.
+            Hochschulen) im Rahmen der DFN-AAI ausschließlich über den lokalen IdP
+            der TU Chemnitz zu authentifizieren und zu autorisieren, ohne eine
+            gesonderte Anmeldung außerhalb des IdP der TU Chemnitz durchführen bzw.
+            das URZ-Nutzerkürzel und das Passwort an die Diensteanbieter übertragen
+            zu müssen. Hierfür ist es gegebenenfalls erforderlich („Discovery
+            Service“), bei Dienstenutzung im Rahmen der DFN-AAI die TU Chemnitz als
+            Heimatorganisation auszuwählen, um auf den IdP der TU Chemnitz
+            weitergeleitet zu werden.</p>
+          <p>Die Kommunikation zwischen IdP und
+            Service Providern erfolgt ausschließlich nach dem aktuellen Stand der
+            Technik verschlüsselt. Die dafür verwendete Public-Key-Kryptografie
+            basiert auf Zertifikaten ausgewählter Certificate Authoritys.</p>
+          <h4>a) Lokale Dienste an der TU Chemnitz</h4>
+          <p>Für
+            Autorisierungsentscheidungen und die Weiterverarbeitung von Daten
+            überträgt der IdP verschlüsselt folgende Attribute an Server der TU
+            Chemnitz:</p>
+          <div class="table-responsive">
+            <table class="zeile">
+              <tbody>
+                <tr>
+                  <th>Attribut(e)</th>
+                  <th>Technische(r) Name(n)</th>
+                  <th>Beispiel(e)</th>
+                </tr>
+                <tr>
+                  <td>Vorname und Nachname</td>
+                  <td>givenName, sn, cn</td>
+                  <td>Otto, Normalverbraucher, Otto Normalverbraucher</td>
+                </tr>
+                <tr>
+                  <td>E-Mail-Adresse</td>
+                  <td>mail, emailAddress</td>
+                  <td>otto.normalverbraucher@hrz.tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>Telefonnummer (wenn dienstlich vergeben)</td>
+                  <td>telephoneNumber</td>
+                  <td>35555</td>
+                </tr>
+                <tr>
+                  <td>URZ-Nutzerkürzel</td>
+                  <td>eduPersonPrincipalName, eduPersonUnscopedPrincipalName</td>
+                  <td>otto@tu-chemnitz.de, otto</td>
+                </tr>
+                <tr>
+                  <td>Berechtigungen(en)</td>
+                  <td>eduPersonEntitlement</td>
+                  <td>urn:mace:dir:entitlement:common-lib-terms</td>
+                </tr>
+                <tr>
+                  <td>Organisation, Strukturzugehörigkeit(en) und -nummer(n)</td>
+                  <td>o, ou, ouNumber</td>
+                  <td>TU Chemnitz, Philosophische Fakultät, 270000</td>
+                </tr>
+                <tr>
+                  <td>Art(en) der Organisationszugehörigkeit</td>
+                  <td>eduPersonAffiliation, eduPersonScopedAffiliation</td>
+                  <td>member/student, member/student@tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>IdM-Gruppen-Zugehörigkeit</td>
+                  <td>afsgroup, idmgroup</td>
+                  <td>urz:sw_tu-studenten, grp:test_phil</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>b) Nationale und internationale Anbieter (Service Provider)</h4>
+          <p>Für
+            Autorisierungsentscheidungen und die Weiterverarbeitung von Daten
+            erfragen auch externe Service Provider Attribute. Eine Übersicht der
+            Attribute für alle Anwendungen können Sie der Webseite des DFN unter <a class="linkextern"
+              href="https://doku.tid.dfn.de/de:attributes">https://doku.tid.dfn.de/de:attributes</a>
+            entnehmen. Der IdP überträgt verschlüsselt eine Auswahl folgender
+            Attribute des authentifizierten Nutzers an die anfragenden externen
+            Service Provider:</p>
+          <div class="table-responsive">
+            <table class="zeile">
+              <tbody>
+                <tr>
+                  <th>Attribut(e)</th>
+                  <th>technische(r) Name(n)</th>
+                  <th>Beispiel(e)</th>
+                </tr>
+                <tr>
+                  <td>Vorname und Nachname</td>
+                  <td>givenName, sn, cn/displayName</td>
+                  <td>Otto, Normalverbraucher, Otto Normalverbraucher</td>
+                </tr>
+                <tr>
+                  <td>E-Mail-Adresse</td>
+                  <td>mail</td>
+                  <td>otto.normalverbraucher@hrz.tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>URZ-Nutzerkürzel und persistentes Pseudonym</td>
+                  <td>eduPersonPrincipalName, Subject-ID/​eduPersonUniqueID/​eduPersonPersistentID</td>
+                  <td>otto@tu-chemnitz.de, 499<em>[…]</em>1c5@tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>Dienstspezifisches Pseudonym</td>
+                  <td>Pairwise-ID/​eduPersonTargetedID</td>
+                  <td>e10<em>[…]</em>5bc@tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>Berechtigungen(en)</td>
+                  <td>eduPersonEntitlement</td>
+                  <td>urn:mace:dir:entitlement:common-lib-terms</td>
+                </tr>
+                <tr>
+                  <td>Organisation</td>
+                  <td>o, schacHomeOrganization</td>
+                  <td>TU Chemnitz, tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>Art(en) der Organisationszugehörigkeit</td>
+                  <td>eduPersonAffiliation, eduPersonScopedAffiliation</td>
+                  <td>member/student, member/student@tu-chemnitz.de</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Für
+            die Benutzung föderierter Dienste im Rahmen der DFN-AAI – eine
+            vollständige Liste aller Service Provider im Rahmen der DFN-AAI finden
+            Sie auf der Webseite des DFN unter <a class="linkextern"
+              href="https://tools.aai.dfn.de/entities/">https://tools.aai.dfn.de/entities/</a>
+            – findet die Datenübertragung nur mit obligatorischer
+            Nutzerbestätigung/Einwilligung für jeden einzelnen Diensteanbieter
+            statt. Die Nutzung des Dienstes sowie die Einwilligung zur
+            Datenübermittlung sind freiwillig. Die TU Chemnitz trägt die
+            Verantwortung dafür, dass nur die personenbezogenen Daten (Attribute)
+            übermittelt werden können (sog. Attribut-Filterregeln im IdP), die für
+            die Leistungserbringung des Diensteanbieters erforderlich sind. Im
+            Föderationsverzeichnis unter <a class="linkextern"
+              href="https://www.aai.dfn.de/verzeichnis/">https://www.aai.dfn.de/verzeichnis/</a>
+            ist aufgelistet, welche Attribute ein Dienst erwartet, wobei regelmäßig
+            bereits die anonyme Identifikation mittels einer einmaligen für den
+            Service Provider nicht auf eine konkrete natürliche Person beziehbaren
+            ID (transientID) hinreichend ist. Anderenfalls wird bevorzugt ein
+            dienstspezifisches Pseudonym verwendet, damit der Dienstanbieter einen
+            Nutzer ohne unmittelbaren Personenbezug wiedererkennen kann.</p>
+          <p>Die
+            Website der TU Chemnitz kann zur Bereitstellung zugangsbeschränkter
+            Inhalte auch mit der Autorisierung von IdP anderer Einrichtungen
+            innerhalb der DFN-AAI-Föderation aufgerufen werden. Dafür werden
+            folgende Attribute erwartet: Art(en) der Organisationszugehörigkeit
+            (eduPersonScopedAffiliation) und Nutzer-ID (eduPersonPrincipalName).</p>
+          <h4>c) Sonderfall: Lernplattform OPAL (BPS Bildungsportal Sachsen GmbH)</h4>
+          <p>Zur
+            Erfüllung der Aufgaben im Rahmen der Lehre ist die Übermittlung
+            spezieller persönlicher Attribute an die Lernplattform notwendig. Der
+            IdP überträgt verschlüsselt die für den authentifizierten Benutzer
+            verfügbare (Teil-)Menge folgender Attribute:</p>
+          <div class="table-responsive">
+            <table class="zeile">
+              <tbody>
+                <tr>
+                  <th>Attribut(e)</th>
+                  <th>technische(r) Name(n)</th>
+                  <th>Beispiel(e)</th>
+                </tr>
+                <tr>
+                  <td>Vorname und Nachname</td>
+                  <td>givenName, sn</td>
+                  <td>Otto, Normalverbraucher</td>
+                </tr>
+                <tr>
+                  <td>Geburtsdatum</td>
+                  <td>schacDateOfBirth</td>
+                  <td>19121212</td>
+                </tr>
+                <tr>
+                  <td>E-Mail-Adresse</td>
+                  <td>mail</td>
+                  <td>otto.normalverbraucher@hrz.tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>URZ-Nutzerkürzel und dienstspezifisches Pseudonym</td>
+                  <td>eduPersonPrincipalName, eduPersonTargetedID</td>
+                  <td>otto@tu-chemnitz.de, <em>[…]</em>@tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>Berechtigungen(en)</td>
+                  <td>eduPersonEntitlement</td>
+                  <td>urn:mace:dir:entitlement:common-lib-terms</td>
+                </tr>
+                <tr>
+                  <td>Organisation, Strukturzugehörigkeit(en) und -nummer(n)</td>
+                  <td>o, ou, eduPersonOrgUnitDN</td>
+                  <td>TU Chemnitz, Philosophische Fakultät, 270000</td>
+                </tr>
+                <tr>
+                  <td>Art(en) der Organisationszugehörigkeit</td>
+                  <td>eduPersonAffiliation, eduPersonScopedAffiliation</td>
+                  <td>member/student, member/student@tu-chemnitz.de</td>
+                </tr>
+                <tr>
+                  <td>Studiengang und Fachsemester</td>
+                  <td>dfnEduPersonFieldOfStudyString, fachsemester</td>
+                  <td>Bachelor Romanistik, 8</td>
+                </tr>
+                <tr>
+                  <td>Matrikelnummer und akademischer Titel</td>
+                  <td>schacPersonalUniqueCode, title</td>
+                  <td>111111111, Dr.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="intro-text">2. Rechtsgrundlage für die Datenverarbeitung</h3>
+          <p>Die
+            Verarbeitung personenbezogener Daten zur Authentifizierung und
+            Autorisierung erfolgt gemäß §&nbsp;15 Abs.&nbsp;1 S.&nbsp;1 Nr.&nbsp;1
+            SächsHSG zum Zwecke des Zugangs zum Studium und der Durchführung des
+            Studiums bzw. gemäß §&nbsp;11 Abs.&nbsp;1 SächsDSDG zum Zwecke der
+            Durchführung des Dienst- oder Arbeitsverhältnisses. Näheres bestimmen
+            die Benutzungsordnung des Universitätsrechenzentrums (URZ) der
+            Technischen Universität Chemnitz vom 29. Mai 2002 sowie die
+            Rahmenordnung für die Nutzung der Informations- und
+            Kommunikationsdienste und die Informationssicherheit an der Technischen
+            Universität Chemnitz (IuK-Rahmenordnung) vom 10. Februar 2017.</p>
+          <p>Für
+            die freiwillige Benutzung der lokalen und föderierten Dienste und für
+            die damit im Zusammenhang stehende Datenübermittlung (Übermittlung
+            verschiedener Attribute) außerhalb der zuvor genannten Erforderlichkeit
+            ist dagegen eine freiwillig erteilte Einwilligungserklärung der
+            betroffenen Person (Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a)
+            DSGVO) erforderlich. Das bedeutet, dass Sie nach erfolgreicher
+            Authentifizierung gegenüber dem IdP der TU Chemnitz zunächst lediglich
+            angezeigt bekommen, welche konkreten personenbezogenen Daten (Attribute)
+            an den Diensteanbieter (Service Provider) übermittelt werden sollen.
+            Erst nachdem Sie der Übermittlung zugestimmt haben (Einwilligung)
+            erfolgt die eigentliche Übermittlung an den Diensteanbieter und damit
+            die eigentliche Autorisierung gegenüber diesem. Als Alternative steht es
+            Ihnen frei, auf die freiwillige Benutzung der lokalen und föderierten
+            Dienste zu verzichten.</p>
+          <h3 class="intro-text">3. Empfänger der personenbezogenen Daten</h3>
+          <p>Die
+            Verarbeitung der personenbezogenen Daten erfolgt lokal durch die
+            juristische Person Technische Universität Chemnitz. Eine
+            Weitergabe/Übermittlung der Daten an Dritte erfolgt nicht.</p>
+          <p>Mit
+            individuell genehmigter, ausdrücklicher und freiwilliger
+            Attributweitergabe an föderierte Dienste (national und international)
+            erfolgt die Verarbeitung jeweils durch die entsprechenden externen
+            Anbieter in der Regel und sofern nicht anderweitig kommuniziert in
+            eigener datenschutzrechtlicher Verantwortlichkeit.</p>
+          <h3 class="intro-text">4. Gesetzliche/vertragliche Vorschriften zur Bereitstellung von personenbezogenen Daten
+            und Folgen der Nichtbereitstellung</h3>
+          <h4>a) Lokale Dienste an der TU Chemnitz</h4>
+          <p>Ohne
+            die Authentifizierung gegenüber dem IdP können Sie auf
+            zugriffsbeschränkte Inhalte und Dienste nicht zugreifen. Für bestimmte
+            Angebote kann dies aber studien- oder dienstrelevant sein, so dass die
+            Nichtbereitstellung der personenbezogenen Daten zur Konsequenz hätte,
+            dass das Studium bzw. das Dienst-/Arbeitsverhältnis nicht durchgeführt
+            werden könnte. Mitglieder und Angehörige der Hochschule sind in diesem
+            Falle verpflichtet, ihre personenbezogenen Daten anzugeben, soweit dies
+            zur Erfüllung der Aufgaben nach §&nbsp;15 Abs.&nbsp;1 SächsHSG bzw.
+            §&nbsp;11 SächsDSDG erforderlich ist. Darüber hinausgehend ist die
+            Bereitstellung und Benutzung der lokalen Dienste freiwillig, so dass die
+            Nichtbereitstellung Ihrer personenbezogenen Daten im Rahmen der
+            Authentifizierung und Autorisierung keinerlei Konsequenzen für Sie hat.</p>
+          <h4>b) Nationale und internationale Anbieter (Service Provider)</h4>
+          <p>Die
+            Nutzung der Dienste der nationalen oder internationalen Föderationen
+            ist grundsätzlich freiwillig. Die Datenübermittlung erfolgt nur durch
+            persönliche Einwilligung.</p>
+          <h4>c) Sonderfall: Lernplattform OPAL (BPS Bildungsportal Sachsen GmbH)</h4>
+          <p>Der
+            datenschutzkonforme Einsatz der Lernplattform OPAL unterfällt aufgrund
+            der Freiheit der Lehre (§&nbsp;4 S.&nbsp;3 SächsHSG) der
+            verantwortlichen Lehrkraft im konkreten Einzelfall. Die Autorisierung
+            für OPAL erfolgt innerhalb der DFN-AAI-Föderation. Da es zwischen der TU
+            Chemnitz und der BPS Bildungsportal Sachsen GmbH einen
+            Auftragsverarbeitungsvertrag im Sinne des Art.&nbsp;28 DSGVO gibt, ist
+            die Lernplattform OPAL den lokalen Diensten gleichgestellt. Es kommt
+            dabei im datenschutzrechtlichen Sinne zu keiner Übermittlung
+            personenbezogener Daten an Dritte. Unabhängig davon ist die BPS
+            Bildungsportal Sachsen GmbH aber Empfänger personenbezogener Daten im
+            Sinne von Art.&nbsp;4 Nr.&nbsp;9 DSGVO.</p>
+          <h3 class="intro-text">5. Dauer der Speicherung</h3>
+          <p>Die
+            notwendigen personenbezogenen Daten werden zur Anwendungszeit gelesen
+            und übertragen. Der IdP initiiert eine zwölf Stunden gültige Sitzung; in
+            dieser Zeit können Dienste ohne erneute Authentifizierung autorisiert
+            werden. Ihre Attribute sind in dieser Zeit nur im lokalen
+            Arbeitsspeicher vorhanden. Davor und danach halten weder der IdP noch
+            die Service Provider Daten vor. Ausnahme sind Einträge in Logfiles, die <a href="#v">im Abschnitt V</a>
+            beschrieben werden.</p>
+          <p>Für
+            einzelne lokale und föderierte Dienste kann eine längere Speicherung
+            (bspw. für persönliche Einstellungen) notwendig sein. Details finden Sie
+            in den speziellen Datenschutzerklärungen der Diensteanbieter.</p>
+          <h3 class="intro-text">6. Widerspruchs-/Widerrufs- und Beseitigungsmöglichkeit</h3>
+          <p>Sie
+            haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation
+            ergeben, jederzeit gegen die Verarbeitung der Sie betreffenden
+            personenbezogenen Daten, die aufgrund von Art.&nbsp;6 Abs.&nbsp;1
+            S.&nbsp;1 lit.&nbsp;e) DSGVO erfolgt, Widerspruch einzulegen. Der
+            Verantwortliche verarbeitet in diesem Falle die Sie betreffenden
+            personenbezogenen Daten nicht mehr, es sei denn, er kann zwingende
+            schutzwürdige Gründe für die Verarbeitung nachweisen, die Ihre
+            Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung
+            dient der Geltendmachung, Ausübung oder Verteidigung von
+            Rechtsansprüchen.</p>
+          <p>Sie haben das Recht, Ihre
+            datenschutzrechtliche Einwilligungserklärung jederzeit insgesamt oder
+            getrennt, ohne Angabe von Gründen und ohne unangemessene Nachteile mit
+            Wirkung für die Zukunft zu widerrufen. Durch den Widerruf der
+            Einwilligung wird die Rechtmäßigkeit der aufgrund der Einwilligung bis
+            zum Widerruf erfolgten Verarbeitung nicht berührt. Der Widerruf der
+            Einwilligung ist so einfach wie die Erteilung der Einwilligung möglich.
+            Im Falle des Widerrufs werden sie betreffende personenbezogene Daten
+            unverzüglich gelöscht, sofern es an einer anderweitigen Rechtsgrundlage
+            für die Verarbeitung fehlt (Art.&nbsp;17 Abs.&nbsp;1 lit.&nbsp;b)
+            DSGVO).</p>
+          <h4>a) Lokale Dienste an der TU Chemnitz</h4>
+          <p>Ihren
+            Widerspruch bzw. Widerruf richten Sie bitte an die für das jeweilige
+            Verfahren zuständigen Ansprechpartner der TU Chemnitz, welche im
+            konkreten Einzelfall die Authentifizierung und Autorisierung über das
+            Web-Trust-Center einsetzen. Im Zweifel oder bei Rückfragen wenden Sie
+            sich gerne im Voraus an den Datenschutzbeauftragten der TU Chemnitz.</p>
+          <h4>b) Nationale und internationale Anbieter (Service Provider)</h4>
+          <p>Haben
+            Sie der Übermittlung personenbezogener Daten nach der Authentifizierung
+            und Autorisierung über das Web-Trust-Center der TU Chemnitz an einen
+            externen Service Provider zugestimmt und wollen Ihre Einwilligung
+            widerrufen, wenden Sie sich bitte bevorzugt unmittelbar an den
+            entsprechenden externen Diensteanbieter.</p>
+          <p>Die TU Chemnitz ist
+            gemäß Art.&nbsp;19 DSGVO im Falle der Offenlegung von personenbezogenen
+            Daten zwar verpflichtet, allen Empfängern jede Berichtigung oder
+            Löschung der personenbezogenen Daten oder eine Einschränkung der
+            Verarbeitung (vgl. Art.&nbsp;16 bis 18 DSGVO) mitzuteilen. Sie ist
+            jedoch zugleich nicht verpflichtet, zur bloßen Einhaltung dieser
+            Bestimmung zusätzliche Informationen aufzubewahren, einzuholen oder zu
+            verarbeiten, um die betroffene Person zu identifizieren (Art.&nbsp;11
+            Abs.&nbsp;1 DSGVO). Vor diesem Hintergrund erweist sich die Erfüllung
+            der Mitteilungspflicht aus Art.&nbsp;19 DSGVO in diesem Zusammenhang für
+            die TU Chemnitz als unmöglich, sofern und soweit Sie zur Ausübung Ihrer
+            Rechte keine zusätzlichen Informationen bereitstellen, da das URZ der
+            TU Chemnitz als Betreiber des Web-Trust-Centers im Sinne der
+            Datenminimierung (Art.&nbsp;5 Abs.&nbsp;1 lit.&nbsp;c) DSGVO) gerade
+            nicht speichert, an welche externen Diensteanbieter im Einzelfall
+            personenbeziehbare Daten nach der Authentifizierung übermittelt worden
+            sind.</p>
+          <h2 id="xi">XI. Rechte der betroffenen Person</h2>
+          <p>Werden
+            personenbezogene Daten von Ihnen verarbeitet, sind Sie betroffene
+            Person im Sinne der DSGVO, so dass Ihnen die nachfolgenden Rechte
+            gegenüber der Technischen Universität Chemnitz (Verantwortlichen)
+            zustehen. Zur Geltendmachung Ihrer Rechte gegenüber der Technischen
+            Universität Chemnitz oder bei weiteren Rückfragen zum Datenschutz können
+            Sie sich jederzeit an unseren Datenschutzbeauftragten wenden.</p>
+          <p>Alle
+            Mitteilungen und Maßnahmen gemäß den Art.&nbsp;15 bis 22 (u. a.
+            Auskunfts-, Berichtigungs-, Löschungs-, Verarbeitungseinschränkungs-,
+            Mitteilungs-, Datenübertragbarkeits-, Widerspruchsrecht) und
+            Art.&nbsp;34 DSGVO (Benachrichtigungsrecht bei Datenschutzverletzungen)
+            werden unentgeltlich zur Verfügung gestellt. Bei offenkundig
+            unbegründeten oder – insbesondere im Fall von häufiger Wiederholung –
+            exzessiven Anträgen einer betroffenen Person kann der Verantwortliche
+            jedoch entweder ein angemessenes Entgelt verlangen, bei dem die
+            Verwaltungskosten für die Unterrichtung oder die Mitteilung oder die
+            Durchführung der beantragten Maßnahme berücksichtigt werden, oder sich
+            weigern, aufgrund des Antrags tätig zu werden. Für diese Fälle hat
+            allerdings die Technische Universität Chemnitz den Nachweis für den
+            offenkundig unbegründeten oder exzessiven Charakter des Antrags zu
+            erbringen.</p>
+          <p>Ergänzend wird darauf hingewiesen, dass
+            Beschränkungen der Rechte der betroffenen Person gemäß §§&nbsp;7–10
+            SächsDSDG existieren. Davon betroffen sind u. a. das Löschungs- und
+            Auskunftsrecht sowie die Informationspflichten gegenüber den betroffenen
+            Personen.</p>
+          <h3 class="intro-text">1. Auskunftsrecht</h3>
+          <p>Sie
+            können von dem Verantwortlichen eine Bestätigung darüber verlangen, ob
+            personenbezogene Daten, die Sie betreffen, von ihm verarbeitet werden.
+            Liegt eine solche Verarbeitung vor, können Sie von dem Verantwortlichen
+            über folgende Informationen Auskunft verlangen:</p>
+          <ul>
+            <li>die Verarbeitungszwecke;</li>
+            <li>die Kategorien personenbezogener Daten, die verarbeitet werden;</li>
+            <li>die
+              Empfänger oder Kategorien von Empfängern, gegenüber denen die
+              personenbezogenen Daten offengelegt worden sind oder noch offengelegt
+              werden, insbesondere bei Empfängern in Drittländern oder bei
+              internationalen Organisationen;</li>
+            <li>falls möglich die geplante
+              Dauer, für die die personenbezogenen Daten gespeichert werden, oder,
+              falls dies nicht möglich ist, die Kriterien für die Festlegung dieser
+              Dauer;</li>
+            <li>das Bestehen eines Rechts auf Berichtigung oder
+              Löschung der Sie betreffenden personenbezogenen Daten oder auf
+              Einschränkung der Verarbeitung durch den Verantwortlichen oder eines
+              Widerspruchsrechts gegen diese Verarbeitung;</li>
+            <li>das Bestehen eines Beschwerderechts bei einer Aufsichtsbehörde;</li>
+            <li>wenn
+              die personenbezogenen Daten nicht bei Ihnen, das heißt der betroffenen
+              Person erhoben werden, alle verfügbaren Informationen über die
+              Herkunft der Daten;</li>
+            <li>das Bestehen einer automatisierten
+              Entscheidungsfindung einschließlich Profiling gemäß Art.&nbsp;22
+              Abs.&nbsp;1 und 4 DSGVO und – zumindest in diesen Fällen –
+              aussagekräftige Informationen über die involvierte Logik sowie die
+              Tragweite und die angestrebten Auswirkungen einer derartigen
+              Verarbeitung für die betroffene Person.</li>
+          </ul>
+          <p>Die Technische
+            Universität Chemnitz als Verantwortliche verarbeitet jedoch naturgemäß
+            eine große Menge von Informationen über betroffene Personen, so dass von
+            Ihnen verlangt wird, dass Sie als betroffene Person im Rahmen der
+            Geltendmachung Ihres Auskunftsrechts präzisieren, auf welche
+            Informationen oder welche Verarbeitungsvorgänge sich Ihr
+            Auskunftsersuchen bezieht, bevor Ihnen Auskunft erteilt wird, vgl.
+            S.&nbsp;7 des 63. Erwägungsgrundes der DSGVO.</p>
+          <p>Werden
+            personenbezogene Daten an ein Drittland oder an eine internationale
+            Organisation übermittelt, so haben Sie als betroffene Person zudem das
+            Recht, über die geeigneten Garantien gemäß Art.&nbsp;46 DSGVO im
+            Zusammenhang mit der Übermittlung unterrichtet zu werden.</p>
+          <h3 class="intro-text">2. Recht auf Berichtigung</h3>
+          <p>Sie
+            haben das Recht, von dem Verantwortlichen unverzüglich die Berichtigung
+            Sie betreffender unrichtiger personenbezogener Daten zu verlangen.
+            Unter Berücksichtigung der Zwecke der Verarbeitung haben Sie als
+            betroffene Person zudem das Recht, die Vervollständigung unvollständiger
+            personenbezogener Daten – auch mittels einer ergänzenden Erklärung – zu
+            verlangen.</p>
+          <h3 class="intro-text">3. Recht auf Löschung</h3>
+          <h4>a) Löschungspflicht, Art.&nbsp;17 DSGVO („Recht auf Vergessenwerden“)</h4>
+          <p>Sie
+            können von dem Verantwortlichen verlangen, dass die Sie betreffenden
+            personenbezogenen Daten unverzüglich gelöscht werden. Der
+            Verantwortliche ist außerdem verpflichtet, diese Daten unverzüglich zu
+            löschen, sofern einer der folgenden Gründe zutrifft:</p>
+          <ul>
+            <li>Die
+              Sie betreffenden personenbezogenen Daten sind für die Zwecke, für die
+              sie erhoben oder auf sonstige Weise verarbeitet wurden, nicht mehr
+              notwendig.</li>
+            <li>Sie widerrufen Ihre Einwilligung, auf die sich die
+              Verarbeitung gem. Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1 lit.&nbsp;a) DSGVO
+              oder Art.&nbsp;9 Abs.&nbsp;2 lit.&nbsp;a) DSGVO stützte, und es fehlt
+              an einer anderweitigen Rechtsgrundlage für die Verarbeitung.</li>
+            <li>Sie
+              legen gem. Art.&nbsp;21 Abs.&nbsp;1 DSGVO Widerspruch gegen die
+              Verarbeitung ein und es liegen keine vorrangigen berechtigten Gründe
+              für die Verarbeitung vor, oder Sie legen gem. Art.&nbsp;21 Abs.&nbsp;2
+              DSGVO Widerspruch gegen die Verarbeitung ein.</li>
+            <li>Die Sie betreffenden personenbezogenen Daten wurden unrechtmäßig verarbeitet.</li>
+            <li>Die
+              Löschung der Sie betreffenden personenbezogenen Daten ist zur
+              Erfüllung einer rechtlichen Verpflichtung nach dem Unionsrecht oder dem
+              Recht der Mitgliedstaaten erforderlich, dem der Verantwortliche
+              unterliegt.</li>
+            <li>Die Sie betreffenden personenbezogenen Daten
+              wurden in Bezug auf angebotene Dienste der Informationsgesellschaft
+              gemäß Art.&nbsp;8 Abs.&nbsp;1 DSGVO erhoben.</li>
+          </ul>
+          <h4>b) Information an Dritte</h4>
+          <p>Hat
+            der Verantwortliche die Sie betreffenden personenbezogenen Daten
+            öffentlich gemacht und ist er gem. Art.&nbsp;17 Abs.&nbsp;1 DSGVO zu
+            deren Löschung verpflichtet, so trifft er unter Berücksichtigung der
+            verfügbaren Technologie und der Implementierungskosten angemessene
+            Maßnahmen, auch technischer Art, um für die Datenverarbeitung
+            Verantwortliche, die die personenbezogenen Daten verarbeiten, darüber zu
+            informieren, dass Sie als betroffene Person von ihnen – den weiteren
+            Verantwortlichen – die Löschung aller Links zu diesen personenbezogenen
+            Daten oder von Kopien oder Replikationen dieser personenbezogenen Daten
+            verlangt haben.</p>
+          <h4>c) Ausnahmen vom Recht auf Löschung</h4>
+          <p>Das Recht auf Löschung besteht nicht, soweit die Verarbeitung erforderlich ist</p>
+          <ul>
+            <li>zur Ausübung des Rechts auf freie Meinungsäußerung und Information;</li>
+            <li>zur
+              Erfüllung einer rechtlichen Verpflichtung, die die Verarbeitung nach
+              dem Recht der Union oder der Mitgliedstaaten, dem der Verantwortliche
+              unterliegt, erfordert, oder zur Wahrnehmung einer Aufgabe, die im
+              öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt
+              erfolgt, die dem Verantwortlichen übertragen wurde;</li>
+            <li>aus
+              Gründen des öffentlichen Interesses im Bereich der öffentlichen
+              Gesundheit gemäß Art.&nbsp;9 Abs.&nbsp;2 lit.&nbsp;h) und lit.&nbsp;i)
+              sowie Art.&nbsp;9 Abs.&nbsp;3 DSGVO;</li>
+            <li>für im öffentlichen
+              Interesse liegende Archivzwecke, wissenschaftliche oder historische
+              Forschungszwecke oder für statistische Zwecke gem. Art.&nbsp;89
+              Abs.&nbsp;1 DSGVO, soweit das oben genannte „Recht auf Vergessenwerden“
+              voraussichtlich die Verwirklichung der Ziele dieser Verarbeitung
+              unmöglich macht oder ernsthaft beeinträchtigt, oder</li>
+            <li>zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.</li>
+          </ul>
+          <h3 class="intro-text">4. Recht auf Einschränkung der Verarbeitung</h3>
+          <p>Unter
+            den folgenden Voraussetzungen können Sie die Einschränkung der
+            Verarbeitung der Sie betreffenden personenbezogenen Daten verlangen:</p>
+          <ul>
+            <li>wenn
+              Sie die Richtigkeit der Sie betreffenden personenbezogenen für eine
+              Dauer bestreiten, die es dem Verantwortlichen ermöglicht, die
+              Richtigkeit der personenbezogenen Daten zu überprüfen;</li>
+            <li>die
+              Verarbeitung unrechtmäßig ist und Sie die Löschung der
+              personenbezogenen Daten ablehnen und stattdessen die Einschränkung der
+              Nutzung der personenbezogenen Daten verlangen;</li>
+            <li>der
+              Verantwortliche die personenbezogenen Daten für die Zwecke der
+              Verarbeitung nicht länger benötigt, Sie diese jedoch zur
+              Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen
+              benötigen, oder</li>
+            <li>wenn Sie Widerspruch gegen die Verarbeitung
+              gemäß Art.&nbsp;21 Abs.&nbsp;1 DSGVO eingelegt haben und noch nicht
+              feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber
+              Ihren Gründen überwiegen.</li>
+          </ul>
+          <p>Wurde die Verarbeitung der Sie
+            betreffenden personenbezogenen Daten in dem oben beschriebenen Sinne
+            eingeschränkt, dürfen diese Daten – von ihrer Speicherung abgesehen –
+            nur mit Ihrer Einwilligung oder zur Geltendmachung, Ausübung oder
+            Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer
+            anderen natürlichen oder juristischen Person oder aus Gründen eines
+            wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats
+            verarbeitet werden.</p>
+          <p>Wurde die Verarbeitung nach den oben
+            genannten Voraussetzungen eingeschränkt, werden Sie von dem
+            Verantwortlichen unterrichtet, bevor die Einschränkung aufgehoben wird.</p>
+          <h3 class="intro-text">5. Recht auf Unterrichtung</h3>
+          <p>Der
+            Verantwortliche ist Ihnen gegenüber verpflichtet allen Empfängern,
+            denen Ihre personenbezogenen Daten offengelegt wurden, jede Berichtigung
+            oder Löschung der personenbezogenen Daten oder eine Einschränkung der
+            Verarbeitung nach Art.&nbsp;16, 17 Abs.&nbsp;1 und Art.&nbsp;18 DSGVO
+            mitzuteilen, es sei denn, dies erweist sich als unmöglich oder ist mit
+            einem unverhältnismäßigen Aufwand verbunden. Der Verantwortliche
+            unterrichtet die betroffene Person über diese Empfänger, wenn die
+            betroffene Person dies verlangt.</p>
+          <h3 class="intro-text">6. Recht auf Datenübertragbarkeit</h3>
+          <p>Sie
+            haben das Recht, die Sie betreffenden personenbezogenen Daten, die Sie
+            dem Verantwortlichen bereitgestellt haben, in einem strukturierten,
+            gängigen und maschinenlesbaren Format (u. a. pdf, csv) zu erhalten.
+            Außerdem haben Sie das Recht, diese Daten einem anderen Verantwortlichen
+            ohne Behinderung durch den Verantwortlichen, dem die personenbezogenen
+            Daten bereitgestellt wurden, zu übermitteln, sofern</p>
+          <ul>
+            <li>die
+              Verarbeitung auf einer Einwilligung gem. Art.&nbsp;6 Abs.&nbsp;1
+              S.&nbsp;1 lit.&nbsp;a) DSGVO oder Art.&nbsp;9 Abs.&nbsp;2 lit.&nbsp;a)
+              DSGVO oder auf einem Vertrag gem. Art.&nbsp;6 Abs.&nbsp;1 S.&nbsp;1
+              lit.&nbsp;b) DSGVO beruht und</li>
+            <li>die Verarbeitung mithilfe automatisierter Verfahren erfolgt.</li>
+          </ul>
+          <p>In
+            Ausübung dieses Rechts haben Sie insbesondere das Recht, zu erwirken,
+            dass die Sie betreffenden personenbezogenen Daten direkt von einem
+            Verantwortlichen einem anderen Verantwortlichen übermittelt werden,
+            soweit dies technisch machbar ist. Freiheiten und Rechte anderer
+            Personen dürfen hierdurch nicht beeinträchtigt werden.</p>
+          <p>Das Recht
+            auf Datenübertragbarkeit lässt Art.&nbsp;17 DSGVO („Recht auf
+            Vergessenwerden“) unberührt. Es gilt im Übrigen nicht für eine
+            Verarbeitung personenbezogener Daten, die für die Wahrnehmung einer
+            Aufgabe erforderlich ist, die im öffentlichen Interesse liegt oder in
+            Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen
+            übertragen wurde.</p>
+          <h3 class="intro-text">7. Widerspruchsrecht</h3>
+          <p>Sie
+            haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation
+            ergeben, jederzeit gegen die Verarbeitung der Sie betreffenden
+            personenbezogenen Daten, die aufgrund von Art.&nbsp;6 Abs.&nbsp;1
+            S.&nbsp;1 lit.&nbsp;e) (öffentliches Interesse oder in Ausübung
+            öffentlicher Gewalt) oder lit.&nbsp;f) DSGVO (berechtigter Interessen)
+            erfolgt, Widerspruch einzulegen; dies gilt auch für ein auf diese
+            Bestimmungen gestütztes Profiling.</p>
+          <p>Der Verantwortliche
+            verarbeitet die Sie betreffenden personenbezogenen Daten nicht mehr, es
+            sei denn, er kann zwingende schutzwürdige Gründe für die Verarbeitung
+            nachweisen, die Ihre Interessen, Rechte und Freiheiten überwiegen, oder
+            die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung
+            von Rechtsansprüchen.</p>
+          <p>Werden die Sie betreffenden
+            personenbezogenen Daten verarbeitet, um Direktwerbung zu betreiben,
+            haben Sie das Recht, jederzeit Widerspruch gegen die Verarbeitung der
+            Sie betreffenden personenbezogenen Daten zum Zwecke derartiger Werbung
+            einzulegen; dies gilt auch für das Profiling, soweit es mit solcher
+            Direktwerbung in Verbindung steht.</p>
+          <p>Widersprechen Sie der
+            Verarbeitung für Zwecke der Direktwerbung, so werden die Sie
+            betreffenden personenbezogenen Daten nicht mehr für diese Zwecke
+            verarbeitet.</p>
+          <p>Sie haben die Möglichkeit, im Zusammenhang mit der
+            Nutzung von Diensten der Informationsgesellschaft – ungeachtet der
+            Richtlinie 2002/58/EG – Ihr Widerspruchsrecht mittels automatisierter
+            Verfahren auszuüben, bei denen technische Spezifikationen verwendet
+            werden.</p>
+          <h3 class="intro-text">8. Recht auf Widerruf der datenschutzrechtlichen Einwilligungserklärung</h3>
+          <p>Sie
+            haben das Recht, Ihre datenschutzrechtliche Einwilligungserklärung
+            jederzeit zu widerrufen. Der Widerruf der Einwilligung ist so einfach
+            wie die Erteilung der Einwilligung möglich, insbesondere was
+            Formanforderungen betrifft, so dass grundsätzlich eine formlose
+            Mitteilung per E-Mail genügt. Durch den Widerruf der Einwilligung wird
+            die Rechtmäßigkeit der aufgrund der Einwilligung bis zum Widerruf
+            erfolgten Verarbeitung nicht berührt.</p>
+          <h3 class="intro-text">9. Automatisierte Entscheidung im Einzelfall einschließlich Profiling</h3>
+          <p>Sie
+            haben das Recht, nicht einer ausschließlich auf einer automatisierten
+            Verarbeitung – einschließlich Profiling – beruhenden Entscheidung
+            unterworfen zu werden, die Ihnen gegenüber rechtliche Wirkung entfaltet
+            oder Sie in ähnlicher Weise erheblich beeinträchtigt. Dies gilt nicht,
+            wenn die Entscheidung</p>
+          <ul>
+            <li>für den Abschluss oder die Erfüllung eines Vertrags zwischen Ihnen und dem Verantwortlichen erforderlich
+              ist,</li>
+            <li>aufgrund
+              von Rechtsvorschriften der Union oder der Mitgliedstaaten, denen der
+              Verantwortliche unterliegt, zulässig ist und diese Rechtsvorschriften
+              angemessene Maßnahmen zur Wahrung Ihrer Rechte und Freiheiten sowie
+              Ihrer berechtigten Interessen enthalten oder</li>
+            <li>mit Ihrer ausdrücklichen Einwilligung erfolgt.</li>
+          </ul>
+          <p>Allerdings
+            dürfen diese Entscheidungen nicht auf besonderen Kategorien
+            personenbezogener Daten nach Art.&nbsp;9 Abs.&nbsp;1 DSGVO beruhen,
+            sofern nicht Art.&nbsp;9 Abs.&nbsp;2 lit.&nbsp;a) oder lit.&nbsp;g)
+            DSGVO gilt und angemessene Maßnahmen zum Schutz der Rechte und
+            Freiheiten sowie Ihrer berechtigten Interessen getroffen wurden.</p>
+          <p>Hinsichtlich
+            der zuvor in Pkt.&nbsp;1 und Pkt.&nbsp;3 genannten Fälle trifft der
+            Verantwortliche angemessene Maßnahmen, um Ihre Rechte und Freiheiten
+            sowie Ihre berechtigten Interessen zu wahren, wozu mindestens das Recht
+            auf Erwirkung des Eingreifens einer Person seitens des Verantwortlichen,
+            auf Darlegung des eigenen Standpunkts und auf Anfechtung der
+            Entscheidung gehört.</p>
+          <h3 class="intro-text">10. Recht auf Beschwerde bei einer Aufsichtsbehörde</h3>
+          <p>Unbeschadet
+            eines anderweitigen verwaltungsrechtlichen oder gerichtlichen
+            Rechtsbehelfs steht Ihnen das Recht auf Beschwerde bei einer
+            Aufsichtsbehörde, insbesondere in dem Mitgliedstaat Ihres
+            Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen
+            Verstoßes, zu, wenn Sie der Ansicht sind, dass die Verarbeitung der Sie
+            betreffenden personenbezogenen Daten gegen datenschutzrechtliche
+            Bestimmungen verstößt.</p>
+          <p>Zuständige Aufsichtsbehörde im Freistaat Sachsen ist gem. Art.&nbsp;51 DSGVO i. V. m. §§&nbsp;14&nbsp;ff.
+            SächsDSDG:</p>
+          <p>Sächsische Datenschutz- und Transparenzbeauftragte<br> Dr. Juliane Hundert<br> Devrientstraße 5<br> 01067
+            Dresden<br> E-Mail: post@sdtb.sachsen.de<br> Telefon: +49 351 85471-101<br> Telefax: +49 351 85471-109<br>
+            Web: <a class="linkextern" href="https://www.datenschutz.sachsen.de/">https://www.datenschutz.sachsen.de</a>
+          </p>
+          <p>Die
+            Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde,
+            unterrichtet den Beschwerdeführer über den Stand und die Ergebnisse der
+            Beschwerde einschließlich der Möglichkeit eines gerichtlichen
+            Rechtsbehelfs nach Art.&nbsp;78 DSGVO.</p>
+          <h2 id="xii">XII. Aktualität/Änderung dieser Datenschutzerklärung</h2>
+          <p>Diese Datenschutzerklärung ist aktuell gültig und hat den Stand Oktober 2025.</p>
+          <p>Durch
+            die Weiterentwicklung unserer Website und Angebote oder aufgrund
+            geänderter gesetzlicher beziehungsweise behördlicher Vorgaben kann es
+            notwendig werden, diese Datenschutzerklärung zu ändern/zu aktualisieren.
+            Eine gesonderte Zustimmung/Einwilligung Ihrerseits ist hierfür
+            gesetzlich grundsätzlich nicht vorgesehen.</p>
+          <p>Die jeweils aktuelle Datenschutzerklärung kann jederzeit auf der Webseite unter <a
+              href="https://www.tu-chemnitz.de/tu/datenschutz.html">https://www.tu-chemnitz.de/tu/datenschutz.html</a>
+            von Ihnen abgerufen, ausgedruckt und gespeichert werden.</p>
+        </main>
+      </div>
+    </div>
+
+    <div class="container-fluid">
+      <div class="row footer">
+        <div class="col-xs-12 text-center">
+          <p>
+            ©
+            <script type="text/javascript">document.write(new Date().getFullYear());</script> Technische Universität
+            Chemnitz
+          </p>
+          <p>
+            <a href="imprint.html">Impressum</a> |
+            <a href="privacy.html">Datenschutz</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- Main Container -->
+
+  <div class="container-fluid funding">
+    <div class="row_flex">
+      <div class="col-xs-6">
+        <img id="bmdv" class="img-responsive" src="img/funding/BMDV_Fz_2021_WebSVG_de.svg" alt="">
+      </div>
+      <div class="col-xs-6">
+        <img id="mfund" class="img-responsive" src="img/funding/mFUND_Logo_Claim_CMYK.svg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap-JavaScript ================================================== -->
+  <!-- Am Ende des Dokuments platziert, damit Seiten schneller laden -->
+  <script src="js/jquery-3.5.1.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/js.cookie.js"></script>
+  <script src="js/custom.js"></script>
+
+</body>
+
+</html>
