@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Die 3 Meta-Tags oben *müssen* zuerst im head stehen; jeglicher sonstiger head-Inhalt muss *nach* diesen Tags kommen -->
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <link rel="icon" type="image/png" sizes="64x64" href="img/opener_next-favicon.png">
+
+  <title>OPENER next</title>
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="brand">
+    <img class="img-responsive center-block" src="img/opener_next-logo-text.svg" alt="">
+  </div>
+  <div class="address-bar"></div>
+
+  <div class="container"> <!-- Main Container -->
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-default" role="navigation">
+      <div class="container-fluid">
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse"
+            data-target="#bs-example-navbar-collapse-1">
+            <span class="sr-only">Toggle Navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <!-- navbar-brand is hidden on larger screens, but visible when the menu is collapsed -->
+          <a class="navbar-brand" href="index.html">
+            <img style="display: inline-block;" alt="OPENER next-Logo" src="img/opener_next-logo-text.svg">
+          </a>
+        </div>
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+          <ul class="nav navbar-nav">
+            <li id="indexPage">
+              <a href="index.html">Start</a>
+            </li>
+            <li id="newsPage" class="active">
+              <a href="news.html">Aktuelles</a>
+            </li>
+            <li id="projectPage">
+              <a href="project.html">Projekt</a>
+            </li>
+            <li id="partnerPage">
+              <a href="partner.html">Partner</a>
+            </li>
+            <!-- <li id="publicationsPage"><a href="publications.php">Veröffentlichungen</a></li> -->
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                aria-expanded="false">Öffentlichkeitsarbeit <span class="caret"></span></a>
+              <ul class="dropdown-menu">
+                <li id="prPressmaterialPage"><a href="pr_pressmaterial.html">Pressematerial</a></li>
+                <li id="prMediaReviewPage"><a href="pr_mediareview.html">Medienspiegel</a></li>
+              </ul>
+            </li>
+            <li id="contactPage">
+              <a href="contact.html">Kontakt</a>
+            </li>
+          </ul>
+          <ul class="nav navbar-nav navbar-right">
+            <li role="separator" class="nav-divider "></li>
+            <li>
+              <a class="svg-icon-link" target="_blank" rel="noopener" title="OpenStop bei Google Play"
+                href="https://play.google.com/store/apps/details?id=de.tu_chemnitz.etit.sse.openstop">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M389.6 298.3L168.9 77L449.7 238.2L389.6 298.3zM111.3 64C98.3 70.8 89.6 83.2 89.6 99.3L89.6 540.6C89.6 556.7 98.3 569.1 111.3 575.9L367.9 319.9L111.3 64zM536.5 289.6L477.6 255.5L411.9 320L477.6 384.5L537.7 350.4C555.7 336.1 555.7 303.9 536.5 289.6zM168.9 563L449.7 401.8L389.6 341.7L168.9 563z"/></svg>
+              <span class="visible-xs-inline">OpenStop bei Google Play</span>
+            </a>
+            </li>
+            <li>
+              <a class="svg-icon-link" target="_blank" rel="noopener" title="OpenStop im App Store"
+                href="https://apps.apple.com/de/app/openstop/id6740262037">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M496 96L144 96C117.5 96 96 117.5 96 144L96 496C96 522.5 117.5 544 144 544L496 544C522.5 544 544 522.5 544 496L544 144C544 117.5 522.5 96 496 96zM223 448.5C217.5 458.1 205.2 461.3 195.7 455.8C186.1 450.3 182.9 438 188.4 428.5L202.7 403.8C218.8 398.9 232 402.7 242.3 415.2L223 448.5zM361.9 394.6L180 394.6C169 394.6 160 385.6 160 374.6C160 363.6 169 354.6 180 354.6L231 354.6L296.4 241.4L275.9 206C270.4 196.4 273.7 184.2 283.2 178.7C292.8 173.2 305 176.5 310.5 186L319.4 201.4L328.3 186C333.8 176.4 346.1 173.2 355.6 178.7C365.2 184.2 368.4 196.5 362.9 206L277.1 354.6L339.2 354.6C359.4 354.6 370.7 378.3 361.9 394.6zM460 394.6L431 394.6L450.6 428.5C456.1 438.1 452.8 450.3 443.3 455.8C433.7 461.3 421.5 458 416 448.5C383.1 391.6 358.5 348.8 342 320.4C325.3 291.4 337.2 262.4 349.1 252.6C362.2 275.3 381.8 309.3 408 354.6L460 354.6C471 354.6 480 363.6 480 374.6C480 385.7 471 394.6 460 394.6z"/></svg>
+                <span class="visible-xs-inline">OpenStop im App Store</span>
+              </a>
+            </li>
+            <li>
+              <a class="svg-icon-link" target="_blank" rel="noopener" title="GitHub-Repository für OpenStop"
+                href="https://github.com/OPENER-next/OpenStop">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M237.9 461.4C237.9 463.4 235.6 465 232.7 465C229.4 465.3 227.1 463.7 227.1 461.4C227.1 459.4 229.4 457.8 232.3 457.8C235.3 457.5 237.9 459.1 237.9 461.4zM206.8 456.9C206.1 458.9 208.1 461.2 211.1 461.8C213.7 462.8 216.7 461.8 217.3 459.8C217.9 457.8 216 455.5 213 454.6C210.4 453.9 207.5 454.9 206.8 456.9zM251 455.2C248.1 455.9 246.1 457.8 246.4 460.1C246.7 462.1 249.3 463.4 252.3 462.7C255.2 462 257.2 460.1 256.9 458.1C256.6 456.2 253.9 454.9 251 455.2zM316.8 72C178.1 72 72 177.3 72 316C72 426.9 141.8 521.8 241.5 555.2C254.3 557.5 258.8 549.6 258.8 543.1C258.8 536.9 258.5 502.7 258.5 481.7C258.5 481.7 188.5 496.7 173.8 451.9C173.8 451.9 162.4 422.8 146 415.3C146 415.3 123.1 399.6 147.6 399.9C147.6 399.9 172.5 401.9 186.2 425.7C208.1 464.3 244.8 453.2 259.1 446.6C261.4 430.6 267.9 419.5 275.1 412.9C219.2 406.7 162.8 398.6 162.8 302.4C162.8 274.9 170.4 261.1 186.4 243.5C183.8 237 175.3 210.2 189 175.6C209.9 169.1 258 202.6 258 202.6C278 197 299.5 194.1 320.8 194.1C342.1 194.1 363.6 197 383.6 202.6C383.6 202.6 431.7 169 452.6 175.6C466.3 210.3 457.8 237 455.2 243.5C471.2 261.2 481 275 481 302.4C481 398.9 422.1 406.6 366.2 412.9C375.4 420.8 383.2 435.8 383.2 459.3C383.2 493 382.9 534.7 382.9 542.9C382.9 549.4 387.5 557.3 400.2 555C500.2 521.8 568 426.9 568 316C568 177.3 455.5 72 316.8 72zM169.2 416.9C167.9 417.9 168.2 420.2 169.9 422.1C171.5 423.7 173.8 424.4 175.1 423.1C176.4 422.1 176.1 419.8 174.4 417.9C172.8 416.3 170.5 415.6 169.2 416.9zM158.4 408.8C157.7 410.1 158.7 411.7 160.7 412.7C162.3 413.7 164.3 413.4 165 412C165.7 410.7 164.7 409.1 162.7 408.1C160.7 407.5 159.1 407.8 158.4 408.8zM190.8 444.4C189.2 445.7 189.8 448.7 192.1 450.6C194.4 452.9 197.3 453.2 198.6 451.6C199.9 450.3 199.3 447.3 197.3 445.4C195.1 443.1 192.1 442.8 190.8 444.4zM179.4 429.7C177.8 430.7 177.8 433.3 179.4 435.6C181 437.9 183.7 438.9 185 437.9C186.6 436.6 186.6 434 185 431.7C183.6 429.4 181 428.4 179.4 429.7z"/></svg>
+                <span class="visible-xs-inline">OpenStop bei GitHub</span></a>
+            </li>
+          </ul>
+
+          <!-- Multi-Language Support -->
+          <!-- <ul class="nav navbar-nav navbar-right">
+              <li role="separator" class="nav-divider "></li>
+              <li>
+                <a id="languageToggleElement" href="#" onclick="languageToggle()" ></a>
+              </li>
+            </ul> -->
+        </div><!-- /.navbar-collapse -->
+      </div><!-- /.container-fluid -->
+    </nav>
+    <script>
+      var currentPage = "newsPage";
+    </script>
+
+    <div class="box">
+      <div class="page-header">
+        <h1>Aktuelles</h1>
+      </div>
+
+      <span class="headline">
+        <span class="headline-text">Ankündigung: Abschlussveranstaltung</span>
+        <span class="headline-date">16. August 2024</span>
+        <div class="headline-image">
+          <img class="img-responsive" style="text-align: center;" src="img/news/projektende.png"
+            alt="Illustration der Erfassungs-App OpenStop. Im Hintergrund eine unscharf dargestellte Haltestelle.">
+          <div class="image_copyright">Illustration: OPENER next / TU Chemnitz </div>
+        </div>
+      </span>
+
+      <p>
+        Das Projekt OPENER next neigt sich dem Ende. Insgesamt 10
+        Projektpartner arbeiteten über 40 Monate daran, einen Teil dazu
+        beizutragen, den Öffentlichen Personenverkehr barrierefreier zu machen.
+        Die erzielten Projektergebnisse sollen nun in einer
+        Abschlussveranstaltung interessierten Bürgerinnen und Bürgern,
+        Interessensvertretern und Organisationen präsentiert werden.
+      </p>
+      <p>
+        Wir laden alle herzlich zu folgendem Termin zur Online-Konferenz ein:
+      </p>
+      <p style="display:inline-block; margin-left:1em; padding-left:0.5em; border-left: 4px solid #e2c304;">
+        <b>Tag:</b> 29.08. <br>
+        <b>Uhrzeit:</b> 13:00 bis 16:00 <br>
+        <b>Ort:</b> Online <br>
+      </p>
+      <p>
+        Um an der Abschlusskonferenz teilzunehmen, melden Sie sich bitte unter <a class="tucicon-link-extern"
+          href="mailto: openernext@etit.tu-chemnitz.de?subject=Anmeldung%20zur%20Abschlussveranstaltung" target="_blank"
+          rel="noopener">openernext@etit.tu-chemnitz.de</a> an. <br>
+        An alle Angemeldeten wird dann vor der Veranstaltung ein Einladungs-Link zum Online-Konferenzraum geschickt.
+      </p>
+      Wir freuen uns auf Sie.
+      <p></p>
+
+
+      <span class="headline">
+        <span class="headline-text">Vor Fahrtantritt wissen, ob man mitkommt</span>
+        <span class="headline-date">28. Juli 2023</span>
+        <div class="headline-image">
+          <img class="img-responsive" src="img/news/Multifunktionsfl%C3%A4che_hdmc.jpg"
+            alt="Foto einer leeren Multifunktionsfläche eines Busses">
+          <div class="image_copyright">Bild: hd Management Consulting GmbH </div>
+        </div>
+      </span>
+
+      <p>
+        Überfüllte Busse und Bahnen können für Rollstuhlfahrer, Personen mit
+        Kinderwagen oder Personen mit Rollator große Hürden sein. Im Rahmen des
+        Forschungsprojektes OPENER next wird eine neue Technik entwickelt und
+        in der Praxis getestet. Mit dieser Technik können
+        mobilitätseingeschränkte Personen vor Fahrtantritt die
+        Platzverfügbarkeit in Bussen und Bahnen erkennen. Die Informationen
+        werden den Fahrgästen in Echtzeit bereitgestellt.
+      </p>
+      <p>
+        Ohne große Vorbereitungen den Nahverkehr nutzen, gehört für viele
+        Personen ohne Mobilitätseinschränkungen zum Alltag. Wenn man aber
+        mehrere Koffer mitnehmen muss, kann dies bereits schon etwas schwieriger
+        sein. Für Personen mit Kinderwagen oder mit Rollstuhl hingegen, ist das
+        oftmals eine sehr große Herausforderung. So müssen diese Personen sehr
+        oft prüfen, ob es an den Haltestellen Barrieren gibt, die Ihnen das Ein-
+        und Aussteigen erschweren oder gar unmöglich machen. Sind dann die
+        Busse und Bahnen noch überfüllt, kann es sogar sein, dass sie gar nicht
+        einsteigen können. Denn im ÖPNV gibt es keine Prioritäten für bestimmte
+        Personengruppen. Ein Busfahrer oder Bahnfahrer darf die Personen die
+        sich aktuell im Fahrzeug befinden, nicht auffordern das Fahrzeug zu
+        verlassen, weil ein Rollstuhlfahrer oder eine Person mit Kinderwagen
+        einsteigen möchte und das Fahrzeug bereits überfüllt ist.
+      </p>
+      <p>
+        Zur Ermittlung des aktuellen Fahrzeugfüllgrades in Bussen und Bahnen
+        und zur Bereitstellung dieser Informationen in der
+        Echtzeitfahrplanauskunft wird im Rahmen des Forschungsprojektes OPENER
+        next, des Bundesministeriums für Digitales und Verkehr (BMDV), eine neue
+        Technik entwickelt.
+      </p>
+      <p>
+        Dazu werden in den Bussen und Bahnen Sensoren eingebaut, welche die
+        Ein- und Aussteiger zählen und diese Daten in Echtzeit an den
+        Verkehrsverbund senden. Zusätzlich werden Sensoren in den Bereichen
+        eingebaut, die für Rollstuhlfahrer, Personen mit Kinderwagen oder
+        Personen mit Rollator konzipiert wurden, die sogenannten
+        Mehrzweckflächen. Diese Sensoren erfassen, ob sich in den
+        Mehrzweckflächen Personen aufhalten oder ob diese mit Gegenständen, wie
+        beispielsweise Fahrräder zugestellt sind. Alle ermittelten Daten werden
+        zum Verkehrsverbund übertragen. Mobilitätseingeschränkte Fahrgäste sowie
+        auch alle anderen Fahrgäste können sich diese Informationen über eine
+        App abrufen.
+      </p>
+      Die neu entwickelte Technik ist aktuell in der
+      Pilotentwicklungsphase und wird ab dem 4. Quartal 2023 bei den Dessauer
+      Verkehrsgesellschaft mbH, in Zusammenarbeit mit der HaCon GmbH, der
+      Smartris Solution GmbH und der Nahverkehrsservice Sachsen-Anhalt GmbH
+      (NASA GmbH) getestet.
+      <p></p>
+
+
+      <span class="headline">
+        <span class="headline-text">Gewinner - Deutscher Mobilitätspreis 2022</span>
+        <span class="headline-date">03. November 2022</span>
+        <div class="headline-image">
+        </div>
+      </span>
+
+      <p>
+        Das Verbundprojekt „OPENER next“ unter Federführung der Professur
+        Schaltkreis- und Systementwurf (Leitung: Prof. Dr. Ulrich Heinkel) der
+        Technischen Universität Chemnitz wurde mit dem Deutschen Mobilitätspreis
+        2022 in der Kategorie „Daten und Innovationen“ ausgezeichnet. Von rund
+        300 Einreichungen wurden über mehrere Auswahlstufen zehn Gewinnerinnen
+        und Gewinner ausgewählt und am 27. Oktober 2022 vom Bundesministerium
+        für Digitales und Verkehr mit dem Deutschen Mobilitätspreis, einer der
+        wichtigsten Auszeichnungen im Bereich „Digitales und Mobilität“ in
+        Deutschland, in Berlin geehrt.
+      </p>
+      <p>
+        <a class="tucicon-link-extern" href="https://www.tu-chemnitz.de/tu/pressestelle/aktuell/11560" target="_blank"
+          rel="noopener">Hier geht's zur offiziellen Pressemitteilung</a>
+      </p>
+
+
+      <span class="headline">
+        <span class="headline-text">Abstimmung - Deutscher Mobilitätspreis 2022</span>
+        <span class="headline-date">27. September 2022</span>
+        <div class="headline-image">
+          <img class="img-responsive" src="img/news/DMP-sharepics-votingphase-32-4-1_twitter_1200.jpg"
+            alt="Banner für Deutschen Mobilitätspreis 2022">
+          <div class="image_copyright">Foto: OPENER next / TU Chemnitz + DMP</div>
+        </div>
+      </span>
+
+      <p>
+        Der Deutsche Mobilitätspreis (DMP) ist für die Entwicklung der
+        Mobilität in Deutschland zukunftsweisend. Mit dem DMP prämiert das
+        Bundesministerium für Digitales und Verkehr (BMDV) innovative Projekte
+        von Bürger*innen, Gründer*innen, Entwickler*innen und Expert*innen sowie
+        herausragende Persönlichkeiten, welche die Zukunft der Mobilität neu
+        denken und gestalten.
+      </p>
+      <p>
+        Die Longlist des Deutsche Mobilitätspreises 2022 steht nun fest.
+        Insgesamt stehen 36 Projekte in neun Kategorien zur Wahl. Alle
+        Bürgerinnen und Bürger können ab sofort abstimmen und mitbestimmen,
+        welche richtungsweisenden Projekte und Persönlichkeiten die Zukunft der
+        Mobilität in Deutschland verändern sollen!
+      </p>
+      <p>
+        <b>OPENER next</b> ist in der Kategorie <i>"Daten und Innovationen"</i>
+        nominiert, in der Projekte gewürdigt werden, die mithilfe von Daten,
+        datengesteuerten Anwendungen oder datenintensiven Vorhaben neue
+        Entwicklungen, Kooperationen und Anwendungen ermöglichen.
+      </p>
+      <p>
+        <a class="tucicon-link-extern" href="https://mobilitaetspreis.de/abstimmen/" target="_blank" rel="noopener">Hier
+          geht's zur Abstimmung</a>
+      </p>
+
+      <span class="headline">
+        <span class="headline-text">ITF Summit 2022</span>
+        <span class="headline-date">20. Mai 2022</span>
+      </span>
+
+      <p>
+        Vom 18. bis 20. Mai fand in Leipzig das International Transport
+        Forum statt. Dieses Jahr unter dem Motto "Transport for inclusive
+        Societies". Auf dem Stand des Bundesministeriums für Digitales und
+        Verkehr stellte OPENER next seinen Beitrag zu einem barrierefreien
+        Nahverkehr vor.
+      </p>
+      <p>
+        Delegierte und Fachbesucher aus aller Welt wurden über die Ziele und
+        bisher erreichten Ergebnisse im Projekt informiert. Auf großes
+        Interesse stieß auch die Präsentation des aktuellen Entwicklungsstandes
+        der im Projekt entwickelten App "OpenStop", die vor Ort direkt
+        ausprobiert werden konnte.
+      </p>
+      <p>
+        Neben der Projekt-Präsentation bot das Forum auch Gelegenheit sich
+        direkt mit Rollstuhlfahrern und -fahrerinnen auszutauschen, um in
+        Zukunft noch besser auf verschiedene Anforderungen eingehen zu können.
+      </p>
+      <p>
+        <a class="tucicon-link-extern" href="https://2022.itf-oecd.org/" target="_blank" rel="noopener">ITF Summit</a>
+      </p>
+
+      <span class="headline">
+        <span class="headline-text">Veröffentlichung von "OpenStop"</span>
+        <span class="headline-date">3. Mai 2022</span>
+        <div class="headline-image">
+          <img class="img-responsive" src="img/news/google_play_banner.png" alt="OpenStop Banner">
+          <div class="image_copyright">Illustration: OPENER next / TU Chemnitz </div>
+        </div>
+      </span>
+
+      <p>
+        Nach ca. einem Jahr Entwicklung wurde die erste Version der App
+        "OpenStop" am 3. Mai 2022 erfolgreich im Google Play Store
+        veröffentlicht.
+      </p>
+      <p>
+        Das Ziel im Projekt „OPENER next“ ist sowohl die Routenplanung für
+        Personen mit Mobilitätseinschränkungen zu verbessern, als auch den
+        Ausbau barrierefreier Haltestellen voranzutreiben.
+      </p>
+      <p>
+        Um dies zu erreichen, müssen in einem ersten Schritt detailliert die
+        Eigenschaften und (noch existierenden) Barrieren von Haltestellen
+        erfasst werden. Dazu wird im Projekt von der TU Chemnitz die App
+        „OpenStop“ entwickelt. Die App ermöglicht es, durch Beantworten kurzer
+        Fragen unkompliziert Haltestellen zu erfassen.
+      </p>
+      <p>
+        Jetzt mitmachen und „OpenStop“ aus dem <a class="tucicon-link-extern"
+          href="https://play.google.com/store/apps/details?id=de.tu_chemnitz.etit.sse.openstop" target="_blank"
+          rel="noopener">Google Play Store</a> herunterladen. Jeder Beitrag hilft.
+      </p>
+
+      <span class="headline">
+        <span class="headline-text">OPENER next auf FOSSGIS 2022</span>
+        <span class="headline-date">12. März 2022</span>
+      </span>
+
+      <p>
+        Vom 9. bis 12. März fand dieses Jahr die FOSSGIS als reine
+        Online-Veranstaltung statt und OPENER next war mit insgesamt drei
+        Beiträgen vertreten.
+      </p>
+      <p>
+        Felix Gündling hat im Rahmen seines Vortrages das an TU Darmstadt entwickelte <a class="tucicon-link-extern"
+          href="https://motis-project.de/" target="_blank" rel="noopener">MOTIS</a> vorgestellt, welches auch in OPENER
+        next zur Routenplanung eingesetzt werden soll.
+      </p>
+      <p>
+        Christian Köhler von disy ging in seinem Vortrag auf die
+        Qualitätssicherung von OSM-Daten ein, ein wesentlicher Aspekt bei einem
+        Crowdsourcing-basierten Ansatz. Darüber hinaus stellte er ein Tool vor,
+        um Haltestellen-IDs aus dem zentralen Haltestellenverzeichnis auf
+        einfache Weise nach OpenStreetMap zu überführen Dies ist eine wichtige
+        Grundlage für einen späteren Export der erfassten Barrieredaten in
+        diverse Produktivsysteme.
+      </p>
+      <p>
+        René Apitzsch stellte in seinem Vortrag OPENER next allgemein vor
+        und ging im zweiten Teil genauer auf die an der TU Chemnitz entwickelte
+        Erfassungs-App für Barrieredaten "OpenStop" ein und deren technischen
+        Hintergründe ein.
+      </p>
+      <p>
+        Die Vortäge können unter folgenden Links angeschaut werden:
+      </p>
+      <p>
+        <a class="tucicon-link-extern" href="https://pretalx.com/fossgis2022/talk/SZQT9E/" target="_blank"
+          rel="noopener">Felix Gündling - Vorstellung MOTIS Project</a>
+      </p>
+      <p>
+        <a class="tucicon-link-extern" href="https://pretalx.com/fossgis2022/talk/7QWXMG/" target="_blank"
+          rel="noopener">Christian Köhler - Qualitätssicherung von OSM Daten für Barrierefreiheit im öffentlichen
+          Personenverkehr</a>
+      </p>
+      <p>
+        <a class="tucicon-link-extern" href="https://pretalx.com/fossgis2022/talk/A3P3MB/" target="_blank"
+          rel="noopener">René Apitzsch - OPENER next - Per Crowd-Sourcing zu Barrieredaten im ÖPNV</a>
+      </p>
+
+      <span class="headline">
+        <span class="headline-text">Projektstart</span>
+        <span class="headline-date">11. Mai 2021</span>
+        <div class="headline-image">
+          <img class="img-responsive" src="img/news/projektstart.jpg" alt="Kick-off-Meeting">
+          <div class="image_copyright">Foto: OPENER next / TU Chemnitz </div>
+        </div>
+      </span>
+
+      <p>
+        Am 11. Mai 2021 fand beim virtuellen Kick-off-Treffen der offizielle
+        Startschuss zum Projekt "OPENER next" statt. Insgesamt arbeiten 10
+        Projektpartner und weitere assoziierte Partner im Zeitraum von 3 Jahren
+        daran, den Öffentlichen Personenverkehr für Personen mit
+        Mobilitätseinschränkungen zugänglicher und zu machen.
+      </p>
+      <p>
+        Erreicht werden soll dies durch die standardisierte Erfassung von
+        Barrieredaten an Haltestellen und in Transportmitteln, so dass eine
+        durchgängige barrierefreie Reisekette beauskunftet werden kann.
+        Im Projekt soll zur Dokumentation der Barrieredaten eine quelloffene
+        Smartphone-Anwendung entwickelt werden, die es allen interessierten
+        Bürgerinnen und Bürgern ermöglicht, bei der Erfassung mit zu helfen.
+      </p>
+      <p>
+        Das Projekt wird im Rahmen der Innovationsinitiative mFUND mit über
+        1,7 Millionen Euro durch das Bundesministerium für Verkehr und digitale
+        Infrastruktur (BMVI) gefördert.
+      </p>
+      <p>
+        <a class="tucicon-link-extern" href="https://www.tu-chemnitz.de/tu/pressestelle/aktuell/10664" target="_blank"
+          rel="noopener">Offizielle Pressemitteilung</a>
+      </p>
+      <p>
+        <a class="tucicon-link-extern"
+          href="https://www.bmvi.de/SharedDocs/DE/Artikel/DG/mfund-projekte/opener-next.php" target="_blank"
+          rel="noopener">Projektsteckbrief</a>
+      </p>
+
+    </div>
+
+    <div class="container-fluid">
+      <div class="row footer">
+        <div class="col-xs-12 text-center">
+          <p>
+            ©
+            <script type="text/javascript">document.write(new Date().getFullYear());</script> Technische Universität
+            Chemnitz
+          </p>
+          <p>
+            <a href="imprint.html">Impressum</a> |
+            <a href="privacy.html">Datenschutz</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- Main Container -->
+
+  <div class="container-fluid funding">
+    <div class="row_flex">
+      <div class="col-xs-6">
+        <img id="bmdv" class="img-responsive" src="img/funding/BMDV_Fz_2021_WebSVG_de.svg" alt="">
+      </div>
+      <div class="col-xs-6">
+        <img id="mfund" class="img-responsive" src="img/funding/mFUND_Logo_Claim_CMYK.svg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap-JavaScript ================================================== -->
+  <!-- Am Ende des Dokuments platziert, damit Seiten schneller laden -->
+  <script src="js/jquery-3.5.1.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/js.cookie.js"></script>
+  <script src="js/custom.js"></script>
+
+</body>
+
+</html>
